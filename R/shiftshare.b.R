@@ -47,7 +47,7 @@ shiftshareClass <- R6::R6Class(
             fin <- function(x) if (is.finite(x)) x else NaN
             for (i in seq_along(ks)) {
                 k <- ks[i]
-                tb$addRow(rowKey = i, values = list(method = names(res$se)[k], estimate = res$beta, se = fin(res$se[[k]]), p = res$p[[k]], lo = fin(res$lo[[k]]), hi = fin(res$hi[[k]])))
+                tb$addRow(rowKey = i, values = nonan(list(method = names(res$se)[k], estimate = res$beta, se = fin(res$se[[k]]), p = res$p[[k]], lo = fin(res$lo[[k]]), hi = fin(res$hi[[k]]))))
             }
             tb$setNote("a", paste0("Two-stage least squares with the shift-share instrument (the sum over sectors of share times shock) and the controls. ",
                                    "AKM standard errors allow regions with similar exposure shares to have correlated errors (Adao, Kolesar and Morales, 2019); AKM0 imposes the null value of the coefficient ",

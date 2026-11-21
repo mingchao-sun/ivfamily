@@ -19,7 +19,7 @@ ivfirstClass <- R6::R6Class(
 
             jt <- self$results$joint
             rowi <- 0
-            add <- function(stat, value, df = "", p = NaN) { rowi <<- rowi + 1; jt$addRow(rowKey = rowi, values = list(stat = stat, value = value, df = df, p = p)) }
+            add <- function(stat, value, df = "", p = NaN) { rowi <<- rowi + 1; jt$addRow(rowKey = rowi, values = nonan(list(stat = stat, value = value, df = df, p = p))) }
             cd <- iv_guard(iv_cragg_donald(res))
             add("Cragg-Donald Wald F (homoskedastic)", cd)
             if (opts$vce != "classical") {
@@ -41,8 +41,8 @@ ivfirstClass <- R6::R6Class(
             for (j in seq_along(nm)) {
                 fs <- iv_guard(iv_first_stage(pp, res, nm[j]))
                 sw <- if (length(nm) > 1) iv_guard(iv_sw_f(pp, res, j)) else NULL
-                et$addRow(rowKey = j, values = list(term = nm[j], F = fs$F, df1 = fs$df1, df2 = if (is.finite(fs$df2)) fs$df2 else NaN, p = fs$p,
-                                                   r2 = fs$partial_r2, swF = if (is.null(sw)) NaN else sw$F, swDf = if (is.null(sw)) NA_integer_ else sw$df1))
+                et$addRow(rowKey = j, values = nonan(list(term = nm[j], F = fs$F, df1 = fs$df1, df2 = if (is.finite(fs$df2)) fs$df2 else NaN, p = fs$p,
+                                                   r2 = fs$partial_r2, swF = if (is.null(sw)) NaN else sw$F, swDf = if (is.null(sw)) NA_integer_ else sw$df1)))
             }
             if (length(nm) > 1)
                 et$setNote("sw", "Conditional F: first-stage F for each regressor after removing the other endogenous regressors (Sanderson and Windmeijer 2016); it tests whether the instruments identify that regressor separately.")

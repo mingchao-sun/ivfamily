@@ -47,8 +47,8 @@ ivClass <- R6::R6Class(
             nr <- 0
             for (j in seq_along(res$endog)) {
                 fs <- iv_guard(iv_first_stage(pp, res, res$endog[j]))
-                fF$addRow(rowKey = j, values = list(term = res$endog[j], F = fs$F, df1 = fs$df1, df2 = if (is.finite(fs$df2)) fs$df2 else NaN,
-                                                    p = fs$p, r2 = fs$partial_r2))
+                fF$addRow(rowKey = j, values = nonan(list(term = res$endog[j], F = fs$F, df1 = fs$df1, df2 = if (is.finite(fs$df2)) fs$df2 else NaN,
+                                                    p = fs$p, r2 = fs$partial_r2)))
                 for (q in seq_along(fs$coef)) {
                     nr <- nr + 1
                     fc$addRow(rowKey = nr, values = list(term = res$endog[j], instrument = colnames(res$mm$Z1)[q], coef = fs$coef[[q]], se = fs$se[[q]]))

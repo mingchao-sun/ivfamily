@@ -39,3 +39,6 @@ iv_setup <- function(opts, data) {
 }
 
 iv_ready <- function(opts) !is.null(opts$outcome) && length(opts$endog) > 0 && length(opts$instruments) > 0
+
+# Drop the missing (NA or NaN) numeric entries of a row so that jamovi shows the empty cell (a dot) instead of the text "NaN".
+nonan <- function(v) v[!vapply(v, function(x) length(x) == 1L && is.numeric(x) && is.na(x), logical(1))]

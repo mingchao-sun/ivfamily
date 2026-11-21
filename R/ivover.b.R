@@ -50,7 +50,7 @@ ivoverClass <- R6::R6Class(
                 for (z in ins) {
                     rr <- tryCatch(iv_orthog_test(pp, res, z), error = function(e) NULL)
                     k <- k + 1
-                    if (is.null(rr)) tb$addRow(rowKey = k, values = list(label = z, C = NaN, df = 1L, p = NaN))
+                    if (is.null(rr)) tb$addRow(rowKey = k, values = nonan(list(label = z, C = NaN, df = 1L, p = NaN)))
                     else tb$addRow(rowKey = k, values = list(label = z, C = rr$C, df = rr$df, p = rr$p))
                 }
                 tb$setNote("n", "Not available (blank) when dropping the instrument would leave the model underidentified or, with cluster errors, when clusters are too few.")
