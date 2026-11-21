@@ -58,7 +58,7 @@ ivoverClass <- R6::R6Class(
 
             notes <- character(0)
             if (pp$n_drop > 0) notes <- c(notes, sprintf("%d observation(s) with missing values were dropped.", pp$n_drop))
-            self$results$notes$setContent(if (length(notes)) paste0("<p>", paste(notes, collapse = " "), "</p>") else "")
+            self$results$notes$setContent(if (length(notes)) paste0("<p>", paste(notes, collapse = " "), "</p>") else "<p></p>")
         }
     )
 )

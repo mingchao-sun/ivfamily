@@ -61,7 +61,7 @@ ivlateClass <- R6::R6Class(
                 tb$setNote("c", "Complier means are derived from the overall mean and the always- and never-taker means; they have no standard errors here.")
             }
             if (pp$n_drop > 0) notes <- c(notes, sprintf("%d observation(s) with missing values were dropped.", pp$n_drop))
-            self$results$notes$setContent(if (length(notes)) paste0("<p>", paste(notes, collapse = " "), "</p>") else "")
+            self$results$notes$setContent(if (length(notes)) paste0("<p>", paste(notes, collapse = " "), "</p>") else "<p></p>")
         }
     )
 )

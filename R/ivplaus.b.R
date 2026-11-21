@@ -62,7 +62,7 @@ ivplausClass <- R6::R6Class(
             if (pp$n_drop > 0) notes <- c(notes, sprintf("%d observation(s) with missing values were dropped.", pp$n_drop))
             if (length(pp$instr) == length(pp$endog))
                 notes <- c(notes, "The model is exactly identified; the exclusion restriction cannot be tested, which is when this sensitivity analysis matters most.")
-            self$results$notes$setContent(if (length(notes)) paste0("<p>", paste(notes, collapse = " "), "</p>") else "")
+            self$results$notes$setContent(if (length(notes)) paste0("<p>", paste(notes, collapse = " "), "</p>") else "<p></p>")
         },
 
         .plotPlaus = function(image, ggtheme, theme, ...) {

@@ -57,7 +57,7 @@ ivweakClass <- R6::R6Class(
             if (pp$n_drop > 0) notes <- c(notes, sprintf("%d observation(s) with missing values were dropped.", pp$n_drop))
             fs <- iv_first_stage(pp, res, res$endog)
             if (fs$F > 20) notes <- c(notes, "The instruments look strong (first-stage F above 20); the robust sets should be close to the conventional interval.")
-            self$results$notes$setContent(if (length(notes)) paste0("<p>", paste(notes, collapse = " "), "</p>") else "")
+            self$results$notes$setContent(if (length(notes)) paste0("<p>", paste(notes, collapse = " "), "</p>") else "<p></p>")
         },
 
         .plotP = function(image, ggtheme, theme, ...) {

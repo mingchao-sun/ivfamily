@@ -41,7 +41,7 @@ ivcmpClass <- R6::R6Class(
                                    "Large differences between the IV estimators point to weak or invalid instruments."))
             if (isTRUE(opts$plot) && length(rows)) self$results$cmpPlot$setState(do.call(rbind, rows))
             if (pp$n_drop > 0) notes <- c(notes, sprintf("%d observation(s) with missing values were dropped.", pp$n_drop))
-            self$results$notes$setContent(if (length(notes)) paste0("<p>", paste(notes, collapse = " "), "</p>") else "")
+            self$results$notes$setContent(if (length(notes)) paste0("<p>", paste(notes, collapse = " "), "</p>") else "<p></p>")
         },
 
         .plotCmp = function(image, ggtheme, theme, ...) {

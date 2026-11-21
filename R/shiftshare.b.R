@@ -66,7 +66,7 @@ shiftshareClass <- R6::R6Class(
             add(2, "Reduced form: instrument on the outcome", rf)
             st$setNote("f", "F (AKM) is the squared t statistic with the AKM standard error: an exposure-robust F for the strength of the instrument. The IV coefficient is the ratio of the two coefficients.")
 
-            self$results$notes$setContent(if (length(notes)) paste0("<p>", paste(notes, collapse = " "), "</p>") else "")
+            self$results$notes$setContent(if (length(notes)) paste0("<p>", paste(notes, collapse = " "), "</p>") else "<p></p>")
         }
     )
 )
