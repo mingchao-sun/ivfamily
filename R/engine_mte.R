@@ -1,3 +1,4 @@
+if (!exists("xl", mode = "function")) xl <- function(text) text   # translator; defined in common.R inside the module
 # Marginal treatment effects (Heckman and Vytlacil, 2005) by local instrumental variables with a polynomial specification, following the Stata command mtefe
 # (Andresen, 2018) in its default (non-separate, polynomial) form.
 #
@@ -13,9 +14,9 @@ mte_grid <- seq(0.01, 0.99, by = 0.01)
 mte_first <- function(d, W, link = c("probit", "logit")) {
     link <- match.arg(link)
     fit <- suppressWarnings(stats::glm.fit(W, d, family = stats::binomial(link), control = list(maxit = 100, epsilon = 1e-10)))
-    if (anyNA(fit$coefficients)) stop("The first stage has a collinear variable: remove one of the instruments or covariates that are linear combinations of the others.", call. = FALSE)
+    if (anyNA(fit$coefficients)) stop(xl("The first stage has a collinear variable: remove one of the instruments or covariates that are linear combinations of the others."), call. = FALSE)
     p <- as.numeric(fit$fitted.values)
-    if (mean(p < 1e-6 | p > 1 - 1e-6) > 0.02) stop("The instruments and covariates predict the treatment almost perfectly; the marginal treatment effect cannot be estimated.", call. = FALSE)
+    if (mean(p < 1e-6 | p > 1 - 1e-6) > 0.02) stop(xl("The instruments and covariates predict the treatment almost perfectly; the marginal treatment effect cannot be estimated."), call. = FALSE)
     list(p = p, coef = fit$coefficients)
 }
 
@@ -30,14 +31,14 @@ mte_2sls <- function(y, d, X1, W) {
 # One fit. y outcome, d 0/1, X covariates (matrix or NULL), Z instruments (matrix). L degree of the MTE in u.
 mte_fit <- function(y, d, X = NULL, Z, L = 2, link = "probit") {
     n <- length(y)
-    X1 <- if (is.null(X)) matrix(1, n, 1, dimnames = list(NULL, "Constant")) else cbind(Constant = 1, X)
+    X1 <- if (is.null(X)) matrix(1, n, 1, dimnames = list(NULL, xl("Constant"))) else cbind(Constant = 1, X)
     W <- cbind(X1, Z)
     fs <- mte_first(d, W, link)
     p <- fs$p; k <- ncol(X1)
     H <- cbind(X1, X1 * p, vapply(2:(L + 1), function(j) p^j, numeric(n)))
     colnames(H) <- c(paste0("b0:", colnames(X1)), paste0("delta:", colnames(X1)), paste0("psi", 2:(L + 1)))
     qh <- qr(H)
-    if (qh$rank < ncol(H)) stop("The second stage is not identified: the propensity score varies too little (weak instruments) for this polynomial degree or these covariates. Use a lower degree, fewer covariates or stronger instruments.", call. = FALSE)
+    if (qh$rank < ncol(H)) stop(xl("The second stage is not identified: the propensity score varies too little (weak instruments) for this polynomial degree or these covariates. Use a lower degree, fewer covariates or stronger instruments."), call. = FALSE)
     cf <- stats::lm.fit(H, y)$coefficients
     delta <- cf[k + seq_len(k)]; psi <- cf[2 * k + seq_len(L)]
     kfun <- function(u) vapply(u, function(v) sum((2:(L + 1)) * psi * v^(1:L)), numeric(1))        # k(u) = sum_j j psi_j u^(j-1)
@@ -74,7 +75,7 @@ mte_boot <- function(y, d, X = NULL, Z, L = 2, link = "probit", cluster = NULL, 
         if (!is.null(f)) B[b, ] <- c(pars(f), f$mte, f$psi, f$delta[-1])
     }
     ok <- stats::complete.cases(B)
-    if (sum(ok) < 0.5 * nboot) stop("Most bootstrap samples could not be estimated (the propensity score varies too little). Use stronger instruments or a lower polynomial degree.", call. = FALSE)
+    if (sum(ok) < 0.5 * nboot) stop(xl("Most bootstrap samples could not be estimated (the propensity score varies too little). Use stronger instruments or a lower polynomial degree."), call. = FALSE)
     B <- B[ok, , drop = FALSE]
     z <- stats::qnorm(1 - (1 - level) / 2)
     ip <- 1:4; im <- 4 + seq_along(mte_grid); ips <- 4 + length(mte_grid) + seq_along(est$psi); idl <- 4 + length(mte_grid) + length(est$psi) + seq_len(est$k - 1)

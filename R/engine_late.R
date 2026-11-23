@@ -1,3 +1,4 @@
+if (!exists("xl", mode = "function")) xl <- function(text) text   # translator; defined in common.R inside the module
 # Binary treatment and binary instrument: LATE, compliance shares and complier characteristics.
 # Under independence, the exclusion restriction and monotonicity (Imbens and Angrist 1994) the Wald ratio is the average
 # effect for compliers. The shares and group means use the raw sample (no controls).
@@ -8,7 +9,7 @@ iv_late_shares <- function(d, z) {
     pa <- p0; pn <- 1 - p1; pc <- p1 - p0
     se_a <- sqrt(p0 * (1 - p0) / n0); se_n <- sqrt(p1 * (1 - p1) / n1)
     se_c <- sqrt(p1 * (1 - p1) / n1 + p0 * (1 - p0) / n0)
-    data.frame(group = c("Always-takers", "Never-takers", "Compliers"), share = c(pa, pn, pc), se = c(se_a, se_n, se_c),
+    data.frame(group = c(xl("Always-takers"), xl("Never-takers"), xl("Compliers")), share = c(pa, pn, pc), se = c(se_a, se_n, se_c),
                stringsAsFactors = FALSE)
 }
 
@@ -30,5 +31,5 @@ iv_late_profile <- function(X, d, z) {
 iv_check_binary <- function(x, what) {
     u <- sort(unique(x))
     if (!all(u %in% c(0, 1)) || length(u) < 2)
-        stop(sprintf("%s must be a binary variable coded 0/1 with both values present.", what), call. = FALSE)
+        stop(sprintf(xl("%s must be a binary variable coded 0/1 with both values present."), what), call. = FALSE)
 }

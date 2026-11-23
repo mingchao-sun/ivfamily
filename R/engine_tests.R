@@ -1,3 +1,4 @@
+if (!exists("xl", mode = "function")) xl <- function(text) text   # translator; defined in common.R inside the module
 # Overidentification, orthogonality (C / difference-in-Hansen) and endogeneity tests.
 # All tests are differences of GMM criterion values J, so they are non-negative by construction.
 
@@ -19,18 +20,18 @@ iv_jcrit <- function(y, X, Zs, S) {
 
 iv_check_clusters <- function(res, ncolZ) {
     if (res$vce %in% c("cluster", "cluster2") && res$G <= ncolZ)
-        stop("Too few clusters for this test: it needs more clusters than instruments (including controls).", call. = FALSE)
+        stop(xl("Too few clusters for this test: it needs more clusters than instruments (including controls)."), call. = FALSE)
 }
 
 # Difference-in-Hansen (C) test that a subset of the excluded instruments is orthogonal to the error.
 iv_orthog_test <- function(pp, res, suspects) {
     mm <- res$mm; y <- mm$y; X <- mm$X
     sus <- match(suspects, colnames(mm$Z1))
-    if (anyNA(sus)) stop("The instruments to test must be among the excluded instruments.", call. = FALSE)
+    if (anyNA(sus)) stop(xl("The instruments to test must be among the excluded instruments."), call. = FALSE)
     Zf <- mm$Z
     keep <- setdiff(seq_len(ncol(Zf)), sus)
     if (length(keep) < ncol(X))
-        stop("Dropping these instruments would leave the model underidentified; test fewer instruments.", call. = FALSE)
+        stop(xl("Dropping these instruments would leave the model underidentified; test fewer instruments."), call. = FALSE)
     iv_check_clusters(res, ncol(Zf))
     u <- iv_kclass(mm, 1)$u
     S <- iv_moment_s(Zf, u, pp, res$vce)
@@ -45,11 +46,11 @@ iv_orthog_test <- function(pp, res, suspects) {
 iv_endog_test <- function(pp, res, tested) {
     mm <- res$mm; y <- mm$y; X <- mm$X
     te <- match(tested, colnames(mm$X1))
-    if (anyNA(te)) stop("The regressors to test must be among the endogenous regressors.", call. = FALSE)
+    if (anyNA(te)) stop(xl("The regressors to test must be among the endogenous regressors."), call. = FALSE)
     Zs <- mm$Z
     Zb <- cbind(mm$Z1, mm$X1[, te, drop = FALSE], mm$W)
     iv_check_clusters(res, ncol(Zb))
-    if (qr(Zb, tol = 1e-10)$rank < ncol(Zb)) stop("The tested regressors are collinear with the instruments and controls.", call. = FALSE)
+    if (qr(Zb, tol = 1e-10)$rank < ncol(Zb)) stop(xl("The tested regressors are collinear with the instruments and controls."), call. = FALSE)
     ub <- iv_kclass(list(y = y, X = X, Z = Zb), 1)$u
     S <- iv_moment_s(Zb, ub, pp, res$vce)
     small <- seq_len(ncol(Zs))                 # Zs columns are the first ones of Zb only if the order matches; rebuild explicitly

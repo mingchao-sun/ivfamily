@@ -1,3 +1,4 @@
+if (!exists("xl", mode = "function")) xl <- function(text) text   # translator; defined in common.R inside the module
 # Shift-share (Bartik) instrumental variables: estimation and the exposure-robust standard errors of
 # Adao, Kolesar and Morales (2019, QJE). Base R only. Checked against the R package ShiftShareSE and Stata ivreg_ss.
 #
@@ -13,9 +14,9 @@ iv_ss_prepare <- function(data, region, sector, share, shock, outcome, endog, co
     vars <- unique(c(region, sector, share, shock, outcome, endog, controls, weights, region_cluster, sector_cluster))
     df <- data[, vars, drop = FALSE]
     num <- function(x, nm) {
-        if (is.factor(x)) stop(sprintf("The variable '%s' must be numeric.", nm), call. = FALSE)
+        if (is.factor(x)) stop(sprintf(xl("The variable '%s' must be numeric."), nm), call. = FALSE)
         v <- as.numeric(x)
-        if (any(is.infinite(v))) stop(sprintf("The variable '%s' has infinite values.", nm), call. = FALSE)
+        if (any(is.infinite(v))) stop(sprintf(xl("The variable '%s' has infinite values."), nm), call. = FALSE)
         v
     }
     for (v in c(share, shock, outcome, endog, weights)) df[[v]] <- num(df[[v]], v)
@@ -27,21 +28,21 @@ iv_ss_prepare <- function(data, region, sector, share, shock, outcome, endog, co
     rl_vars <- c(outcome, endog, controls, weights, region_cluster)
     bad_reg <- unique(df[[region]][!stats::complete.cases(df[, rl_vars, drop = FALSE])])
     if (length(bad_reg)) df <- df[!(df[[region]] %in% bad_reg), , drop = FALSE]
-    if (nrow(df) < 10) stop("Too few complete observations.", call. = FALSE)
-    if (anyDuplicated(df[, c(region, sector)])) stop("Each region may appear only once per sector.", call. = FALSE)
-    if (any(df[[share]] < 0)) stop("Exposure shares must not be negative.", call. = FALSE)
+    if (nrow(df) < 10) stop(xl("Too few complete observations."), call. = FALSE)
+    if (anyDuplicated(df[, c(region, sector)])) stop(xl("Each region may appear only once per sector."), call. = FALSE)
+    if (any(df[[share]] < 0)) stop(xl("Exposure shares must not be negative."), call. = FALSE)
     rid <- as.character(df[[region]]); sid <- as.character(df[[sector]])
     regs <- sort(unique(rid)); secs <- sort(unique(sid))
     L <- length(regs); K <- length(secs)
-    if (L < 10) stop("Fewer than 10 regions.", call. = FALSE)
-    if (K < 2) stop("At least two sectors are needed.", call. = FALSE)
+    if (L < 10) stop(xl("Fewer than 10 regions."), call. = FALSE)
+    if (K < 2) stop(xl("At least two sectors are needed."), call. = FALSE)
     ri <- match(rid, regs); si <- match(sid, secs)
     const_by <- function(v, idx, n, what) {
         x <- df[[v]]
         if (is.factor(x)) x <- as.character(x)
         first <- x[match(seq_len(n), idx)]
         if (any(!identical(x, first[idx]) & (if (is.numeric(x)) abs(x - first[idx]) > 1e-9 * (1 + abs(first[idx])) else x != first[idx]), na.rm = TRUE))
-            stop(sprintf("The variable '%s' varies within a %s. Region-level variables must repeat the same value on every row of a region; sector-level variables on every row of a sector.", v, what), call. = FALSE)
+            stop(sprintf(xl("The variable '%s' varies within a %s. Region-level variables must repeat the same value on every row of a region; sector-level variables on every row of a sector."), v, what), call. = FALSE)
         first
     }
     reg_level <- function(v) const_by(v, ri, L, "region")
@@ -50,7 +51,7 @@ iv_ss_prepare <- function(data, region, sector, share, shock, outcome, endog, co
     g <- as.numeric(sec_level(shock))
     W <- matrix(0, L, K); W[cbind(ri, si)] <- df[[share]]
     z <- as.numeric(W %*% g)
-    w <- if (!is.null(weights)) { ww <- as.numeric(reg_level(weights)); if (any(ww <= 0)) stop("Weights must be positive.", call. = FALSE); ww } else NULL
+    w <- if (!is.null(weights)) { ww <- as.numeric(reg_level(weights)); if (any(ww <= 0)) stop(xl("Weights must be positive."), call. = FALSE); ww } else NULL
     Z <- matrix(1, L, 1, dimnames = list(NULL, "(Intercept)"))
     if (length(controls)) {
         cd <- data.frame(lapply(controls, function(v) reg_level(v)), stringsAsFactors = TRUE); names(cd) <- controls

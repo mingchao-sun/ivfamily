@@ -1,3 +1,4 @@
+if (!exists("xl", mode = "function")) xl <- function(text) text   # translator; defined in common.R inside the module
 # Sensitivity to violations of the exclusion restriction: plausibly exogenous instruments (Conley, Hansen and Rossi 2012).
 # The structural equation is y = X b + Z g + u, where g is the direct effect of the excluded instruments Z on the outcome
 # (zero under exclusion). With g known, 2SLS on y - Z g gives b(g) = b - A g, A = (X'P_Z X)^-1 X'Z with X and Z purified of the controls.

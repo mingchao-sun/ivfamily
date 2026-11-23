@@ -1,3 +1,4 @@
+if (!exists("xl", mode = "function")) xl <- function(text) text   # translator; defined in common.R inside the module
 # Weak-instrument diagnostics: Cragg-Donald Wald F, Kleibergen-Paap rk Wald F, Sanderson-Windmeijer conditional F
 # and the Montiel Olea-Pflueger effective F. Everything works on the matrices built by iv_matrices().
 

@@ -1,0 +1,2238 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0
+"
+"Content-Type: text/plain; charset=utf-8
+"
+"Content-Transfer-Encoding: 8bit
+"
+"POT-Creation-Date: 2026-11-23 00:00:00+0900
+"
+"Plural-Forms: nplurals=2; plural=(n!=1);
+"
+"Language: ja
+"
+
+#: ivplaus/options/delta.title
+msgid "Direct effect of each instrument lies in"
+msgstr "各操作変数の直接効果は次の範囲にある"
+
+#: ivplaus/results/uci.title
+msgid "Union of confidence intervals for direct effects in"
+msgstr "直接効果が範囲内にあるときの信頼区間の和集合"
+
+#: package/datasets/Familysizeandlaboursupply(AngristandEvans).description
+msgid "254,654 mothers (Fertility, AER package): outcome weeks, binary treatment morekids, binary instrument samesex, covariates age, boy1, afam, hispanic, other. Use for Binary Instrument and LATE."
+msgstr "254,654人の母親（Fertility、AERパッケージ）：結果変数weeks、2値の処置morekids、2値の操作変数samesex、共変量age、boy1、afam、hispanic、other。「2値の操作変数とLATE」で使います。"
+
+#: ivplaus/results/tip.columns.title
+msgid "2SLS estimate"
+msgstr "2SLS推定値"
+
+#: package/analyses/iv.menuSubtitle
+#: iv/options.menuSubtitle
+msgid "2SLS, LIML, Fuller, GMM"
+msgstr "2SLS、LIML、Fuller、GMM"
+
+#: package/datasets/Collegedistanceandwages.description
+msgid "4,739 high-school students (CollegeDistance, AER package). Outcome wage, endogenous regressor education, instruments distance and tuition, controls gender, ethnicity, unemp (set gender and ethnicity to Nominal)."
+msgstr "4,739人の高校生（CollegeDistance、AERパッケージ）。結果変数wage、内生変数education、操作変数distanceとtuition、統制変数gender、ethnicity、unemp（genderとethnicityは名義に設定）。"
+
+#: package/datasets/Cigarettedemand(StockandWatson).description
+msgid "48 US states in 1995 (CigarettesSW, AER package). Outcome lq (log packs per capita), endogenous regressor lp (log real price), control li (log real income), instruments tdiff (real sales tax) and tax_r (real cigarette excise tax)."
+msgstr "1995年の米国48州（CigarettesSW、AERパッケージ）。結果変数lq（1人あたりの箱数の対数）、内生変数lp（実質価格の対数）、統制変数li（実質所得の対数）、操作変数tdiff（実質売上税）とtax_r（実質たばこ個別消費税）。"
+
+#: iv/options/absorb.title
+#: ivcmp/options/absorb.title
+#: ivfirst/options/absorb.title
+#: ivover/options/absorb.title
+#: ivplaus/options/absorb.title
+#: ivweak/options/absorb.title
+msgid "Absorbed fixed effects"
+msgstr "吸収する固定効果"
+
+#: ivcmp/ui[0][4].label
+#: ivfirst/ui[0][4].label
+#: ivover/ui[0][4].label
+#: ivplaus/ui[0][4].label
+#: ivweak/ui[0][4].label
+msgid "Absorbed fixed effects (max 2)"
+msgstr "吸収する固定効果（最大2つ）"
+
+#: iv/ui[0][4].label
+msgid "Absorbed fixed effects (up to two)"
+msgstr "吸収する固定効果（2つまで）"
+
+#: ivplaus/results/ltz.columns.title
+msgid "Adjusted estimate"
+msgstr "調整後の推定値"
+
+#: ivlate/results/profile.columns.title
+msgid "All"
+msgstr "全体"
+
+#: ivlate/results/profile.columns.title
+msgid "Always-takers"
+msgstr "オールウェイズテイカー（always-takers）"
+
+#: ivlate/options/instrument.title
+#: ivlate/ui[0][2].label
+msgid "Binary instrument (0/1)"
+msgstr "2値の操作変数（0/1）"
+
+#: package/analyses/ivlate.title
+#: package/analyses/ivlate.menuTitle
+#: ivlate/options.title
+#: ivlate/options.menuTitle
+#: ivlate/ui.title
+#: ivlate/results.title
+msgid "Binary Instrument and LATE"
+msgstr "2値の操作変数とLATE"
+
+#: ivlate/options/treatment.title
+#: ivlate/ui[0][1].label
+#: ivmte/options/treat.title
+#: ivmte/ui[0][1].label
+msgid "Binary treatment (0/1)"
+msgstr "2値の処置（0/1）"
+
+#: ivmte/options/nboot.title
+#: ivmte/ui[2]/nboot.label
+msgid "Bootstrap samples"
+msgstr "ブートストラップの標本数"
+
+#: ivplaus/results/plausPlot.title
+msgid "Bounds of the union interval against delta"
+msgstr "deltaに対する和集合区間の端点"
+
+#: ivover/results/each.title
+msgid "C test dropping each excluded instrument in turn"
+msgstr "除外した操作変数を1つずつ外したC検定"
+
+#: ivmte/results/tests.columns.title
+msgid "Chi-square"
+msgstr "カイ2乗"
+
+#: iv/results/coef.columns.title
+#: ivcmp/results/est.columns.title
+#: ivlate/results/effects.columns.title
+#: ivmte/results/pars.columns.title
+#: ivmte/results/curve.columns.title
+#: ivplaus/results/ltz.columns.title
+#: shiftshare/results/iv.columns.title
+msgid "CI lower"
+msgstr "信頼区間の下限"
+
+#: iv/results/coef.columns.title
+#: ivcmp/results/est.columns.title
+#: ivlate/results/effects.columns.title
+#: ivmte/results/pars.columns.title
+#: ivmte/results/curve.columns.title
+#: ivplaus/results/ltz.columns.title
+#: shiftshare/results/iv.columns.title
+msgid "CI upper"
+msgstr "信頼区間の上限"
+
+#: iv/options/vce/classical.title
+#: ivcmp/options/vce/classical.title
+#: ivfirst/options/vce/classical.title
+#: ivlate/options/vce/classical.title
+#: ivover/options/vce/classical.title
+#: ivplaus/options/vce/classical.title
+#: ivweak/options/vce/classical.title
+msgid "Classical"
+msgstr "古典的"
+
+#: ivmte/options/cluster.title
+#: ivmte/ui[0][4].label
+msgid "Cluster (optional)"
+msgstr "クラスター（任意）"
+
+#: ivlate/options/cluster.title
+#: ivlate/ui[0][5].label
+msgid "Cluster variable"
+msgstr "クラスターの変数"
+
+#: iv/options/cluster.title
+#: ivcmp/options/cluster.title
+#: ivfirst/options/cluster.title
+#: ivover/options/cluster.title
+#: ivplaus/options/cluster.title
+#: ivweak/options/cluster.title
+msgid "Cluster variables"
+msgstr "クラスターの変数"
+
+#: ivcmp/ui[0][5].label
+#: ivfirst/ui[0][5].label
+#: ivover/ui[0][5].label
+#: ivplaus/ui[0][5].label
+#: ivweak/ui[0][5].label
+msgid "Cluster variables (max 2)"
+msgstr "クラスターの変数（最大2つ）"
+
+#: iv/ui[0][5].label
+msgid "Cluster variables (up to two)"
+msgstr "クラスターの変数（2つまで）"
+
+#: iv/options/vce/cluster.title
+#: ivcmp/options/vce/cluster.title
+#: ivfirst/options/vce/cluster.title
+#: ivlate/options/vce/cluster.title
+#: ivover/options/vce/cluster.title
+#: ivplaus/options/vce/cluster.title
+#: ivweak/options/vce/cluster.title
+msgid "Cluster-robust"
+msgstr "クラスター頑健"
+
+#: shiftshare/results/iv.columns.title
+#: shiftshare/results/stages.columns.title
+msgid "Coefficient"
+msgstr "係数"
+
+#: package/analyses/ivcmp.title
+#: package/analyses/ivcmp.menuTitle
+#: ivcmp/options.title
+#: ivcmp/options.menuTitle
+#: ivcmp/ui.title
+#: ivcmp/results.title
+msgid "Compare IV Estimators"
+msgstr "操作変数推定量の比較"
+
+#: ivlate/results/shares.title
+msgid "Compliance groups"
+msgstr "遵守のグループ"
+
+#: ivlate/results/profile.columns.title
+msgid "Compliers"
+msgstr "コンプライヤー（compliers）"
+
+#: ivlate/results/profile.columns.title
+msgid "Compliers / all"
+msgstr "コンプライヤー / 全体"
+
+#: package/analyses/ivlate.menuSubtitle
+#: ivlate/options.menuSubtitle
+msgid "Compliers, always- and never-takers"
+msgstr "コンプライヤー、オールウェイズテイカー、ネバーテイカー"
+
+#: ivfirst/results/each.columns.title
+msgid "Conditional df1"
+msgstr "条件付きdf1"
+
+#: ivfirst/results/each.columns.title
+msgid "Conditional F (Sanderson-Windmeijer)"
+msgstr "条件付きF（Sanderson-Windmeijer）"
+
+#: iv/options/level.title
+#: iv/ui[1]/level.label
+#: ivcmp/options/level.title
+#: ivcmp/ui[1]/level.label
+#: ivlate/options/level.title
+#: ivlate/ui[1]/level.label
+#: ivmte/options/level.title
+#: ivmte/ui[2]/level.label
+#: ivplaus/options/level.title
+#: ivplaus/ui[1]/level.label
+#: ivweak/options/level.title
+#: ivweak/ui[1]/level.label
+#: shiftshare/options/level.title
+#: shiftshare/ui[1]/level.label
+msgid "Confidence level (%)"
+msgstr "信頼水準（%）"
+
+#: ivweak/results/csets.title
+msgid "Confidence sets"
+msgstr "信頼集合"
+
+#: ivplaus/results/uci.columns.title
+msgid "Contains zero"
+msgstr "0を含む"
+
+#: shiftshare/options/sumShares.title
+msgid "Control for the sum of the shares"
+msgstr "シェアの合計を統制する"
+
+#: shiftshare/options/controls.title
+#: shiftshare/ui[0][6].label
+msgid "Controls (region level)"
+msgstr "統制変数（地域レベル）"
+
+#: ivlate/results/profile.columns.title
+msgid "Covariate"
+msgstr "共変量"
+
+#: ivlate/results/profile.title
+msgid "Covariate means by compliance group"
+msgstr "遵守のグループごとの共変量の平均"
+
+#: ivmte/options/covs.title
+#: ivmte/ui[0][3].label
+msgid "Covariates (optional)"
+msgstr "共変量（任意）"
+
+#: ivlate/options/profile.title
+#: ivlate/ui[0][4].label
+msgid "Covariates to compare across groups"
+msgstr "グループ間で比べる共変量"
+
+#: iv/options/showGuide.title
+#: iv/ui[3]/showGuide.label
+#: iv/results/guide.title
+#: ivcmp/options/showGuide.title
+#: ivcmp/ui[4]/showGuide.label
+#: ivcmp/results/guide.title
+#: ivfirst/options/showGuide.title
+#: ivfirst/ui[3]/showGuide.label
+#: ivfirst/results/guide.title
+#: ivlate/options/showGuide.title
+#: ivlate/ui[2]/showGuide.label
+#: ivlate/results/guide.title
+#: ivmte/options/showGuide.title
+#: ivmte/ui[3]/showGuide.label
+#: ivmte/results/guide.title
+#: ivover/options/showGuide.title
+#: ivover/ui[3]/showGuide.label
+#: ivover/results/guide.title
+#: ivplaus/options/showGuide.title
+#: ivplaus/ui[4]/showGuide.label
+#: ivplaus/results/guide.title
+#: ivweak/options/showGuide.title
+#: ivweak/ui[4]/showGuide.label
+#: ivweak/results/guide.title
+#: shiftshare/options/showGuide.title
+#: shiftshare/ui[2]/showGuide.label
+#: shiftshare/results/guide.title
+msgid "Data and setup guide"
+msgstr "データと設定のガイド"
+
+#: ivmte/options/degree.title
+#: ivmte/ui[1]/degree.label
+msgid "Degree of the polynomial in the marginal treatment effect"
+msgstr "限界処置効果の多項式の次数"
+
+#: ivplaus/ui[1]/delta.label
+msgid "delta (direct effect in [-delta, delta])"
+msgstr "delta（直接効果は[−delta, delta]の範囲）"
+
+#: package/analyses/ivfirst.menuSubgroup
+#: package/analyses/ivover.menuSubgroup
+#: package/analyses/ivweak.menuSubgroup
+#: package/analyses/ivplaus.menuSubgroup
+#: ivfirst/options.menuSubgroup
+#: ivover/options.menuSubgroup
+#: ivplaus/options.menuSubgroup
+#: ivweak/options.menuSubgroup
+msgid "Diagnostics"
+msgstr "診断"
+
+#: ivplaus/ui[1].label
+msgid "Direct effects"
+msgstr "直接効果"
+
+#: ivover/options/showEach.title
+msgid "Drop each instrument in turn"
+msgstr "操作変数を1つずつ外す"
+
+#: ivover/results/endog.title
+msgid "Endogeneity test (C test)"
+msgstr "内生性の検定（C検定）"
+
+#: iv/results/ols.columns.title
+#: iv/results/firstF.columns.title
+#: iv/results/first.columns.title
+#: ivfirst/results/each.columns.title
+#: ivplaus/results/tip.columns.title
+#: ivplaus/results/uci.columns.title
+#: ivplaus/results/ltz.columns.title
+msgid "Endogenous regressor"
+msgstr "内生変数"
+
+#: shiftshare/options/endog.title
+#: shiftshare/ui[0][1].label
+msgid "Endogenous regressor (region level)"
+msgstr "内生変数（地域レベル）"
+
+#: iv/options/endog.title
+#: iv/ui[0][1].label
+#: ivcmp/options/endog.title
+#: ivcmp/ui[0][1].label
+#: ivfirst/options/endog.title
+#: ivfirst/ui[0][1].label
+#: ivover/options/endog.title
+#: ivover/ui[0][1].label
+#: ivplaus/options/endog.title
+#: ivplaus/ui[0][1].label
+#: ivweak/options/endog.title
+#: ivweak/ui[0][1].label
+msgid "Endogenous regressors"
+msgstr "内生変数"
+
+#: iv/results/coef.columns.title
+#: iv/results/first.columns.title
+#: ivcmp/results/est.columns.title
+#: ivfirst/results/reduced.columns.title
+#: ivlate/results/effects.columns.title
+#: ivmte/results/pars.columns.title
+msgid "Estimate"
+msgstr "推定値"
+
+#: ivcmp/results/est.title
+msgid "Estimates of the endogenous regressors"
+msgstr "内生変数の推定値"
+
+#: ivcmp/results/cmpPlot.title
+msgid "Estimates with confidence intervals"
+msgstr "推定値と信頼区間"
+
+#: package/analyses/iv.menuSubgroup
+#: package/analyses/ivcmp.menuSubgroup
+#: package/analyses/ivlate.menuSubgroup
+#: package/analyses/shiftshare.menuSubgroup
+#: package/analyses/ivmte.menuSubgroup
+#: iv/options.menuSubgroup
+#: iv/ui[1].label
+#: ivcmp/options.menuSubgroup
+#: ivlate/options.menuSubgroup
+#: ivmte/options.menuSubgroup
+#: shiftshare/options.menuSubgroup
+#: shiftshare/ui[1].label
+msgid "Estimation"
+msgstr "推定"
+
+#: iv/options/method.title
+#: ivcmp/results/est.columns.title
+msgid "Estimator"
+msgstr "推定量"
+
+#: ivcmp/ui[1].label
+msgid "Estimators"
+msgstr "推定量"
+
+#: iv/options/instruments.title
+#: iv/ui[0][2].label
+#: ivcmp/options/instruments.title
+#: ivcmp/ui[0][2].label
+#: ivfirst/options/instruments.title
+#: ivfirst/ui[0][2].label
+#: ivover/options/instruments.title
+#: ivover/ui[0][2].label
+#: ivplaus/options/instruments.title
+#: ivplaus/ui[0][2].label
+#: ivweak/options/instruments.title
+#: ivweak/ui[0][2].label
+msgid "Excluded instruments"
+msgstr "除外された操作変数"
+
+#: iv/options/controls.title
+#: iv/ui[0][3].label
+#: ivcmp/options/controls.title
+#: ivcmp/ui[0][3].label
+#: ivfirst/options/controls.title
+#: ivfirst/ui[0][3].label
+#: ivlate/options/controls.title
+#: ivlate/ui[0][3].label
+#: ivover/options/controls.title
+#: ivover/ui[0][3].label
+#: ivplaus/options/controls.title
+#: ivplaus/ui[0][3].label
+#: ivweak/options/controls.title
+#: ivweak/ui[0][3].label
+msgid "Exogenous controls"
+msgstr "外生的な統制変数"
+
+#: shiftshare/options/share.title
+#: shiftshare/ui[0][4].label
+msgid "Exposure share (region by sector)"
+msgstr "曝露シェア（地域 × 部門）"
+
+#: package/analyses/shiftshare.menuSubtitle
+#: shiftshare/options.menuSubtitle
+msgid "Exposure-robust standard errors (Adao, Kolesar and Morales)"
+msgstr "曝露に頑健な標準誤差（Adao, Kolesar and Morales）"
+
+#: shiftshare/results/stages.columns.title
+msgid "F (AKM)"
+msgstr "F（AKM）"
+
+#: ivmte/options/link.title
+msgid "First stage (propensity score)"
+msgstr "第1段階（傾向スコア）"
+
+#: shiftshare/options/showStages.title
+msgid "First stage and reduced form"
+msgstr "第1段階と誘導形"
+
+#: shiftshare/results/stages.title
+msgid "First stage and reduced form (shift-share instrument)"
+msgstr "第1段階と誘導形（シフトシェア操作変数）"
+
+#: package/analyses/ivfirst.title
+#: package/analyses/ivfirst.menuTitle
+#: ivfirst/options.title
+#: ivfirst/options.menuTitle
+#: ivfirst/ui.title
+#: ivfirst/results.title
+msgid "First Stage and Weak Instruments"
+msgstr "第1段階と弱操作変数"
+
+#: iv/results/firstF.title
+msgid "First stage, excluded instruments"
+msgstr "第1段階、除外された操作変数"
+
+#: ivfirst/results/each.title
+msgid "First stage, one endogenous regressor at a time"
+msgstr "第1段階、内生変数を1つずつ"
+
+#: iv/results/first.title
+msgid "First-stage coefficients of the excluded instruments"
+msgstr "除外された操作変数の第1段階の係数"
+
+#: iv/options/showFirst.title
+msgid "First-stage regressions"
+msgstr "第1段階の回帰"
+
+#: ivcmp/options/plot.title
+msgid "Forest plot"
+msgstr "フォレストプロット"
+
+#: iv/options/method/fuller.title
+msgid "Fuller (modified LIML)"
+msgstr "Fuller（修正LIML）"
+
+#: iv/options/alpha.title
+#: iv/ui[1]/alpha.label
+#: ivcmp/options/alpha.title
+#: ivcmp/ui[1]/alpha.label
+msgid "Fuller alpha"
+msgstr "Fullerのalpha"
+
+#: ivweak/ui[1]/gridWidth.label
+msgid "Grid half-width (2SLS standard errors)"
+msgstr "格子の半幅（2SLS標準誤差）"
+
+#: ivweak/options/gridWidth.title
+msgid "Grid half-width (in 2SLS standard errors)"
+msgstr "格子の半幅（2SLS標準誤差を単位とする）"
+
+#: ivlate/results/shares.columns.title
+msgid "Group"
+msgstr "グループ"
+
+#: package/analyses/ivmte.menuSubtitle
+#: ivmte/options.menuSubtitle
+msgid "Heckman and Vytlacil: effects by resistance to treatment, ATE, ATT, ATUT"
+msgstr "Heckman and Vytlacil：処置への抵抗ごとの効果、ATE、ATT、ATUT"
+
+#: ivmte/results/support.columns.title
+msgid "Highest"
+msgstr "最高"
+
+#: ivweak/options/nullValue.title
+#: ivweak/ui[1]/nullValue.label
+msgid "Hypothesised coefficient (H0)"
+msgstr "仮説の係数（H0）"
+
+#: ivmte/ui[2].label
+msgid "Inference"
+msgstr "推測"
+
+#: iv/results/first.columns.title
+#: ivfirst/results/reduced.columns.title
+msgid "Instrument"
+msgstr "操作変数"
+
+#: ivover/results/each.columns.title
+msgid "Instrument dropped"
+msgstr "外した操作変数"
+
+#: package.title
+msgid "Instrumental Variables Family"
+msgstr "操作変数法ファミリー"
+
+#: package.description
+msgid "Instrumental-variable regression: 2SLS, LIML, Fuller, k-class and two-step GMM with classical, robust and cluster-robust standard errors, absorbed fixed effects, first-stage and weak-instrument diagnostics and overidentification tests."
+msgstr "操作変数回帰：2SLS、LIML、Fuller、k-class、2段階GMM。古典的、頑健、クラスター頑健な標準誤差、吸収する固定効果、第1段階と弱操作変数の診断、過剰識別の検定を備えています。"
+
+#: ivmte/options/instruments.title
+#: ivmte/ui[0][2].label
+msgid "Instruments (excluded from the outcome)"
+msgstr "操作変数（結果変数の式から除外）"
+
+#: ivover/results/ctest.columns.title
+msgid "Instruments tested"
+msgstr "検定した操作変数"
+
+#: ivover/options/suspects.title
+#: ivover/ui[0][7].label
+msgid "Instruments to test (also used as instruments)"
+msgstr "検定する操作変数（操作変数としても使う）"
+
+#: shiftshare/results/iv.title
+msgid "IV estimate with exposure-robust inference"
+msgstr "曝露に頑健な推測つきのIV推定"
+
+#: iv/results/ols.columns.title
+msgid "IV minus OLS"
+msgstr "IV − OLS"
+
+#: package/analyses/iv.title
+#: package/analyses/iv.menuTitle
+#: iv/options.title
+#: iv/options.menuTitle
+#: iv/ui.title
+#: iv/results.title
+msgid "IV Regression"
+msgstr "操作変数回帰"
+
+#: iv/results/ols.columns.title
+msgid "IV s.e."
+msgstr "IVの標準誤差"
+
+#: ivfirst/results/joint.title
+msgid "Joint statistics for all endogenous regressors"
+msgstr "すべての内生変数に対する結合統計量"
+
+#: ivplaus/results/ltz.title
+msgid "Local-to-zero approximation"
+msgstr "ゼロ近傍の近似（Local-to-zero）"
+
+#: ivmte/options/link/logit.title
+msgid "Logit"
+msgstr "ロジット"
+
+#: ivplaus/results/uci.columns.title
+msgid "Lower"
+msgstr "下限"
+
+#: ivmte/results/support.columns.title
+msgid "Lowest"
+msgstr "最低"
+
+#: ivplaus/ui[1]/ltzMean.label
+msgid "LTZ prior mean"
+msgstr "LTZの事前分布の平均"
+
+#: ivplaus/options/ltzMean.title
+msgid "LTZ prior mean of the direct effects"
+msgstr "直接効果のLTZの事前分布の平均"
+
+#: ivplaus/options/ltzSd.title
+msgid "LTZ prior standard deviation (0 = no LTZ)"
+msgstr "LTZの事前分布の標準偏差（0 = LTZなし）"
+
+#: ivplaus/ui[1]/ltzSd.label
+msgid "LTZ prior standard deviation (0 = off)"
+msgstr "LTZの事前分布の標準偏差（0 = オフ）"
+
+#: ivmte/results/mtePlot.title
+msgid "Marginal treatment effect"
+msgstr "限界処置効果"
+
+#: ivmte/results/curve.title
+msgid "Marginal treatment effect by resistance to treatment"
+msgstr "処置への抵抗ごとの限界処置効果"
+
+#: ivmte/options/plot.title
+msgid "Marginal treatment effect plot"
+msgstr "限界処置効果のプロット"
+
+#: package/analyses/ivmte.title
+#: package/analyses/ivmte.menuTitle
+#: ivmte/options.title
+#: ivmte/options.menuTitle
+#: ivmte/ui.title
+#: ivmte/results.title
+msgid "Marginal Treatment Effects"
+msgstr "限界処置効果（MTE）"
+
+#: ivmte/results/support.columns.title
+msgid "Mean"
+msgstr "平均"
+
+#: ivweak/results/csets.columns.title
+msgid "Method"
+msgstr "手法"
+
+#: iv/options/showHelp.title
+#: iv/ui[3]/showHelp.label
+#: iv/results/helpText.title
+#: ivcmp/options/showHelp.title
+#: ivcmp/ui[4]/showHelp.label
+#: ivcmp/results/helpText.title
+#: ivfirst/options/showHelp.title
+#: ivfirst/ui[3]/showHelp.label
+#: ivfirst/results/helpText.title
+#: ivlate/options/showHelp.title
+#: ivlate/ui[2]/showHelp.label
+#: ivlate/results/helpText.title
+#: ivmte/options/showHelp.title
+#: ivmte/ui[3]/showHelp.label
+#: ivmte/results/helpText.title
+#: ivover/options/showHelp.title
+#: ivover/ui[3]/showHelp.label
+#: ivover/results/helpText.title
+#: ivplaus/options/showHelp.title
+#: ivplaus/ui[4]/showHelp.label
+#: ivplaus/results/helpText.title
+#: ivweak/options/showHelp.title
+#: ivweak/ui[4]/showHelp.label
+#: ivweak/results/helpText.title
+#: shiftshare/options/showHelp.title
+#: shiftshare/ui[2]/showHelp.label
+#: shiftshare/results/helpText.title
+msgid "Method notes"
+msgstr "手法の注記"
+
+#: ivmte/ui[1].label
+msgid "Model"
+msgstr "モデル"
+
+#: iv/results/summary.title
+msgid "Model summary"
+msgstr "モデルの要約"
+
+#: ivlate/results/profile.columns.title
+msgid "Never-takers"
+msgstr "ネバーテイカー（never-takers）"
+
+#: iv/results/notes.title
+#: ivcmp/results/notes.title
+#: ivfirst/results/notes.title
+#: ivlate/results/notes.title
+#: ivmte/results/notes.title
+#: ivover/results/notes.title
+#: ivplaus/results/notes.title
+#: ivweak/results/notes.title
+#: shiftshare/results/notes.title
+msgid "Notes"
+msgstr "注記"
+
+#: iv/results/ols.title
+msgid "OLS compared with IV"
+msgstr "OLSとIVの比較"
+
+#: iv/options/showOls.title
+msgid "OLS comparison"
+msgstr "OLSとの比較"
+
+#: iv/results/ols.columns.title
+msgid "OLS s.e."
+msgstr "OLSの標準誤差"
+
+#: ivover/results/ctest.title
+msgid "Orthogonality of the selected instruments (C test)"
+msgstr "選んだ操作変数の直交性（C検定）"
+
+#: iv/options/outcome.title
+#: iv/ui[0][0].label
+#: ivcmp/options/outcome.title
+#: ivcmp/ui[0][0].label
+#: ivfirst/options/outcome.title
+#: ivfirst/ui[0][0].label
+#: ivlate/options/outcome.title
+#: ivlate/ui[0][0].label
+#: ivmte/options/outcome.title
+#: ivmte/ui[0][0].label
+#: ivover/options/outcome.title
+#: ivover/ui[0][0].label
+#: ivplaus/options/outcome.title
+#: ivplaus/ui[0][0].label
+#: ivweak/options/outcome.title
+#: ivweak/ui[0][0].label
+msgid "Outcome"
+msgstr "結果変数"
+
+#: shiftshare/options/outcome.title
+#: shiftshare/ui[0][0].label
+msgid "Outcome (region level)"
+msgstr "結果変数（地域レベル）"
+
+#: iv/ui[3].label
+#: ivcmp/ui[4].label
+#: ivfirst/ui[3].label
+#: ivlate/ui[2].label
+#: ivmte/ui[3].label
+#: ivover/ui[3].label
+#: ivplaus/ui[4].label
+#: ivweak/ui[4].label
+#: shiftshare/ui[2].label
+msgid "Output"
+msgstr "出力"
+
+#: ivcmp/results/est.columns.title
+msgid "Overid. test"
+msgstr "過剰識別の検定"
+
+#: package/analyses/ivover.title
+#: package/analyses/ivover.menuTitle
+#: ivover/options.title
+#: ivover/options.menuTitle
+#: ivover/ui.title
+#: ivover/results.title
+msgid "Overidentification and Endogeneity"
+msgstr "過剰識別と内生性"
+
+#: ivover/results/overid.title
+msgid "Overidentification test (Sargan / Hansen J)"
+msgstr "過剰識別の検定（Sargan / Hansen J）"
+
+#: ivweak/options/plot.title
+msgid "P-value plot"
+msgstr "p値のプロット"
+
+#: ivweak/results/pPlot.title
+msgid "P-values of the tests against the coefficient"
+msgstr "係数の値に対する検定のp値"
+
+#: ivfirst/results/each.columns.title
+#: shiftshare/results/stages.columns.title
+msgid "Partial R2"
+msgstr "偏R2"
+
+#: iv/results/firstF.columns.title
+msgid "Partial R²"
+msgstr "偏R²"
+
+#: package/analyses/ivplaus.title
+#: package/analyses/ivplaus.menuTitle
+#: ivplaus/options.title
+#: ivplaus/options.menuTitle
+#: ivplaus/ui.title
+#: ivplaus/results.title
+msgid "Plausibly Exogenous Instruments"
+msgstr "ほぼ外生とみなせる操作変数（Plausibly Exogenous）"
+
+#: ivplaus/options/plot.title
+msgid "Plot of the bounds against delta"
+msgstr "deltaに対する端点のプロット"
+
+#: ivmte/options/link/probit.title
+msgid "Probit"
+msgstr "プロビット"
+
+#: ivmte/results/support.title
+msgid "Propensity score and common support"
+msgstr "傾向スコアと共通のサポート"
+
+#: ivmte/results/psPlot.title
+msgid "Propensity score by treatment"
+msgstr "処置ごとの傾向スコア"
+
+#: ivmte/options/seed.title
+#: ivmte/ui[2]/seed.label
+msgid "Random seed"
+msgstr "乱数のシード"
+
+#: ivfirst/options/showReduced.title
+msgid "Reduced form of the outcome on the excluded instruments"
+msgstr "結果変数を除外された操作変数に回帰した誘導形"
+
+#: ivlate/results/effects.title
+msgid "Reduced form, first stage and LATE"
+msgstr "誘導形、第1段階、LATE"
+
+#: ivfirst/results/reduced.title
+msgid "Reduced form: outcome on the excluded instruments"
+msgstr "誘導形：結果変数を除外された操作変数に回帰"
+
+#: shiftshare/options/region.title
+#: shiftshare/ui[0][2].label
+msgid "Region"
+msgstr "地域"
+
+#: shiftshare/options/regionCluster.title
+#: shiftshare/ui[0][8].label
+msgid "Region cluster (for example state)"
+msgstr "地域のクラスター（例：州）"
+
+#: ivover/results/endog.columns.title
+msgid "Regressors tested"
+msgstr "検定した内生変数"
+
+#: ivover/options/endogTest.title
+#: ivover/ui[0][8].label
+msgid "Regressors to test (also endogenous; empty = all)"
+msgstr "検定する変数（内生変数でもある。空欄 = すべて）"
+
+#: ivmte/results/curve.columns.title
+msgid "Resistance u"
+msgstr "抵抗u"
+
+#: iv/options/vce/robust.title
+#: ivcmp/options/vce/robust.title
+#: ivfirst/options/vce/robust.title
+#: ivlate/options/vce/robust.title
+#: ivover/options/vce/robust.title
+#: ivplaus/options/vce/robust.title
+#: ivweak/options/vce/robust.title
+msgid "Robust (HC1)"
+msgstr "頑健（HC1）"
+
+#: iv/results/coef.columns.title
+msgid "Role"
+msgstr "役割"
+
+#: shiftshare/results/stages.columns.title
+msgid "S.e. (AKM)"
+msgstr "標準誤差（AKM）"
+
+#: shiftshare/results/stages.columns.title
+msgid "S.e. (robust)"
+msgstr "標準誤差（頑健）"
+
+#: shiftshare/results/info.title
+msgid "Sample and instrument"
+msgstr "標本と操作変数"
+
+#: iv/results/coef.title
+msgid "Second-stage estimates"
+msgstr "第2段階の推定値"
+
+#: shiftshare/options/sector.title
+#: shiftshare/ui[0][3].label
+msgid "Sector (shock)"
+msgstr "部門（ショック）"
+
+#: shiftshare/options/sectorCluster.title
+#: shiftshare/ui[0][9].label
+msgid "Sector cluster (for example industry group)"
+msgstr "部門のクラスター（例：産業グループ）"
+
+#: ivweak/results/csets.columns.title
+msgid "Set"
+msgstr "集合"
+
+#: ivlate/results/shares.columns.title
+msgid "Share of the population"
+msgstr "母集団に占める割合"
+
+#: package/analyses/shiftshare.title
+#: package/analyses/shiftshare.menuTitle
+#: shiftshare/options.title
+#: shiftshare/options.menuTitle
+#: shiftshare/ui.title
+#: shiftshare/results.title
+msgid "Shift-Share (Bartik) IV"
+msgstr "シフトシェア（Bartik）操作変数"
+
+#: shiftshare/options/shock.title
+#: shiftshare/ui[0][5].label
+msgid "Shock (sector level)"
+msgstr "ショック（部門レベル）"
+
+#: iv/options/showControls.title
+msgid "Show coefficients of controls"
+msgstr "統制変数の係数を表示"
+
+#: package/datasets/Simulatedtwoendogenousregressors.description
+msgid "Simulated, 2,000 rows and 100 clusters (g): outcome y, endogenous regressors x1 and x2, control w, instruments z1 to z4 (z3 is mildly invalid and, with z4, drives x2). Heteroskedastic errors. Use for First Stage and Weak Instruments and for Overidentification and Endogeneity."
+msgstr "シミュレーション：2,000行、100クラスター（g）。結果変数y、内生変数x1とx2、統制変数w、操作変数z1〜z4（z3はやや妥当でなく、z4とともにx2を動かします）。不均一分散の誤差。「第1段階と弱操作変数」と「過剰識別と内生性」で使います。"
+
+#: package/datasets/Simulatedshift-sharedesign.description
+msgid "Simulated, 4,000 rows: 500 regions, 40 sectors, 8 sectors per region, in long form. Outcome y, endogenous regressor d (true coefficient 0.5), region, sector, share, shock, control x1, weights pop, region cluster state, sector cluster sector_group. Use for Shift-Share (Bartik) IV."
+msgstr "シミュレーション：4,000行、500地域、40部門、地域あたり8部門（long形式）。結果変数y、内生変数d（真の係数0.5）、地域region、部門sector、シェアshare、ショックshock、統制変数x1、重みpop、地域のクラスターstate、部門のクラスターsector_group。「シフトシェア（Bartik）操作変数」で使います。"
+
+#: package/datasets/Simulatedweakinstruments.description
+msgid "Simulated, 500 rows and 50 clusters (g): outcome y, one endogenous regressor x (true coefficient 0.5), control w, three weak instruments z1, z2, z3 (first-stage F about 5). Use for Weak-Instrument-Robust Inference."
+msgstr "シミュレーション：500行、50クラスター（g）。結果変数y、内生変数x（真の係数0.5）、統制変数w、3つの弱操作変数z1、z2、z3（第1段階のFは約5）。「弱操作変数に頑健な推測」で使います。"
+
+#: package/datasets/Simulatedschoolingchoice(marginaltreatmenteffects).description
+msgid "Simulated, 6,000 people: logwage, college (yes or no), score, female and the instruments distance and tuition. Returns to college fall with the unobserved resistance to going: the marginal treatment effect is 0.45 + 0.10 score - 0.30 times the normal quantile of u. Use for Marginal Treatment Effects."
+msgstr "シミュレーション：6,000人。logwage、college（進学したか）、score、female、操作変数distanceとtuition。大学進学の収益は、進学への観測されない抵抗が大きいほど下がります。限界処置効果は 0.45 + 0.10 score − 0.30 × uの正規分位点です。「限界処置効果」で使います。"
+
+#: iv/options/small.title
+#: ivcmp/options/small.title
+#: ivfirst/options/small.title
+#: ivlate/options/small.title
+#: ivover/options/small.title
+#: ivplaus/options/small.title
+#: ivweak/options/small.title
+msgid "Small-sample corrections (t and F distributions)"
+msgstr "小標本の補正（t分布とF分布）"
+
+#: iv/options/vce.title
+#: ivcmp/options/vce.title
+#: ivcmp/ui[2].label
+#: ivfirst/options/vce.title
+#: ivfirst/ui[1].label
+#: ivlate/options/vce.title
+#: ivlate/ui[1].label
+#: ivover/options/vce.title
+#: ivover/ui[1].label
+#: ivplaus/options/vce.title
+#: ivplaus/ui[2].label
+#: ivweak/options/vce.title
+#: ivweak/ui[2].label
+#: shiftshare/results/iv.columns.title
+msgid "Standard errors"
+msgstr "標準誤差"
+
+#: ivfirst/results/joint.columns.title
+#: ivover/results/overid.columns.title
+#: ivweak/results/tests.columns.title
+msgid "Statistic"
+msgstr "統計量"
+
+#: iv/results/coef.columns.title
+#: iv/results/first.columns.title
+#: ivcmp/results/est.columns.title
+#: ivfirst/results/reduced.columns.title
+#: ivlate/results/effects.columns.title
+#: ivlate/results/shares.columns.title
+#: ivmte/results/pars.columns.title
+#: ivmte/results/curve.columns.title
+#: ivplaus/results/ltz.columns.title
+#: shiftshare/results/iv.columns.title
+msgid "Std. error"
+msgstr "標準誤差"
+
+#: iv/ui[2].label
+#: ivcmp/ui[3].label
+#: ivfirst/ui[2].label
+#: ivover/ui[2].label
+#: ivplaus/ui[3].label
+#: ivweak/ui[3].label
+msgid "Tables"
+msgstr "表"
+
+#: ivweak/results/tests.columns.title
+msgid "Test"
+msgstr "検定"
+
+#: ivweak/ui[1].label
+msgid "Tests"
+msgstr "検定"
+
+#: ivmte/results/tests.title
+msgid "Tests of heterogeneity"
+msgstr "異質性の検定"
+
+#: ivweak/results/tests.title
+msgid "Tests of the hypothesised coefficient"
+msgstr "仮説の係数の検定"
+
+#: ivplaus/results/tip.columns.title
+msgid "Tipping delta"
+msgstr "転換点のdelta"
+
+#: ivplaus/results/tip.title
+msgid "Tipping point: smallest delta whose union interval contains zero"
+msgstr "転換点：和集合区間が0を含む最小のdelta"
+
+#: ivmte/results/pars.title
+msgid "Treatment effect parameters"
+msgstr "処置効果のパラメータ"
+
+#: iv/options/method/gmm.title
+msgid "Two-step GMM"
+msgstr "2段階GMM"
+
+#: ivcmp/options/showGmm.title
+msgid "Two-step GMM (robust or cluster errors only)"
+msgstr "2段階GMM（頑健またはクラスター誤差のみ）"
+
+#: iv/options/vce/cluster2.title
+#: ivcmp/options/vce/cluster2.title
+#: ivfirst/options/vce/cluster2.title
+#: ivover/options/vce/cluster2.title
+#: ivplaus/options/vce/cluster2.title
+#: ivweak/options/vce/cluster2.title
+msgid "Two-way cluster-robust"
+msgstr "2方向のクラスター頑健"
+
+#: ivplaus/results/uci.columns.title
+msgid "Upper"
+msgstr "上限"
+
+#: ivfirst/results/joint.columns.title
+#: ivover/results/overid.columns.title
+msgid "Value"
+msgstr "値"
+
+#: shiftshare/options/h0.title
+#: shiftshare/ui[1]/h0.label
+msgid "Value of the coefficient under the null"
+msgstr "帰無仮説での係数の値"
+
+#: iv/results/coef.columns.title
+#: ivcmp/results/est.columns.title
+msgid "Variable"
+msgstr "変数"
+
+#: package/analyses/ivweak.title
+#: package/analyses/ivweak.menuTitle
+#: ivweak/options.title
+#: ivweak/options.menuTitle
+#: ivweak/ui.title
+#: ivweak/results.title
+msgid "Weak-Instrument-Robust Inference"
+msgstr "弱操作変数に頑健な推測"
+
+#: iv/options/weights.title
+#: iv/ui[0][6].label
+#: ivcmp/options/weights.title
+#: ivcmp/ui[0][6].label
+#: ivfirst/options/weights.title
+#: ivfirst/ui[0][6].label
+#: ivover/options/weights.title
+#: ivover/ui[0][6].label
+#: ivplaus/options/weights.title
+#: ivplaus/ui[0][6].label
+#: ivweak/options/weights.title
+#: ivweak/ui[0][6].label
+msgid "Weights"
+msgstr "重み"
+
+#: shiftshare/options/weights.title
+#: shiftshare/ui[0][7].label
+msgid "Weights (region level)"
+msgstr "重み（地域レベル）"
+
+#: R code
+msgid "LIML (k = %s)"
+msgstr "LIML（k = %s）"
+
+#: R code
+msgid "Fuller (k = %s)"
+msgstr "Fuller（k = %s）"
+
+#: R code
+msgid "k-class (k = %s)"
+msgstr "k-class（k = %s）"
+
+#: R code
+msgid "Classical standard errors."
+msgstr "古典的な標準誤差。"
+
+#: R code
+msgid "Heteroskedasticity-robust (HC1) standard errors."
+msgstr "不均一分散に頑健な（HC1）標準誤差。"
+
+#: R code
+msgid "Cluster-robust standard errors."
+msgstr "クラスター頑健な標準誤差。"
+
+#: R code
+msgid "Two-way cluster-robust standard errors."
+msgstr "2方向のクラスター頑健な標準誤差。"
+
+#: R code
+msgid "Small-sample corrections applied."
+msgstr "小標本の補正を適用しています。"
+
+#: R code
+msgid "Two-way clustering needs two cluster variables."
+msgstr "2方向のクラスタリングには、クラスターの変数が2つ必要です。"
+
+#: R code
+msgid "Select a cluster variable for cluster-robust standard errors."
+msgstr "クラスター頑健な標準誤差には、クラスターの変数を選んでください。"
+
+#: R code
+msgid "The weak-instrument-robust tests are available for one endogenous regressor."
+msgstr "弱操作変数に頑健な検定は、内生変数が1つの場合に使えます。"
+
+#: R code
+msgid " U "
+msgstr " ∪ "
+
+#: R code
+msgid "Select at least one endogenous regressor."
+msgstr "内生変数を1つ以上選んでください。"
+
+#: R code
+msgid "The model is underidentified: %d endogenous regressor(s) but only %d excluded instrument(s)."
+msgstr "モデルは不足識別です：内生変数が%d個あるのに、除外された操作変数は%d個しかありません。"
+
+#: R code
+msgid "A variable appears in more than one role (outcome, endogenous, instrument, control)."
+msgstr "1つの変数が複数の役割（結果変数、内生変数、操作変数、統制変数）に入っています。"
+
+#: R code
+msgid "Fewer than 10 complete observations."
+msgstr "欠測のない観測が10未満です。"
+
+#: R code
+msgid "Weights must be positive."
+msgstr "重みは正でなければなりません。"
+
+#: R code
+msgid "A cluster variable needs at least two clusters."
+msgstr "クラスターの変数には、2つ以上のクラスターが必要です。"
+
+#: R code
+msgid "The instruments and controls are perfectly collinear."
+msgstr "操作変数と統制変数が完全な共線になっています。"
+
+#: R code
+msgid "The regressors are perfectly collinear."
+msgstr "説明変数が完全な共線になっています。"
+
+#: R code
+msgid "The instruments do not identify the endogenous regressors (the first stage has deficient rank)."
+msgstr "操作変数では内生変数が識別できません（第1段階のランクが不足しています）。"
+
+#: R code
+msgid "Two-step GMM needs a robust or cluster-robust variance estimator."
+msgstr "2段階GMMには、頑健またはクラスター頑健な分散の推定が必要です。"
+
+#: R code
+msgid "Two-step GMM needs more clusters than instruments (including controls)."
+msgstr "2段階GMMには、操作変数（統制変数を含む）より多くのクラスターが必要です。"
+
+#: R code
+msgid "Endogenous"
+msgstr "内生"
+
+#: R code
+msgid "Control"
+msgstr "統制"
+
+#: R code
+msgid "%s must be a binary variable coded 0/1 with both values present."
+msgstr "%sは、0/1で表した2値の変数で、両方の値がなければなりません。"
+
+#: R code
+msgid "The first stage has a collinear variable: remove one of the instruments or covariates that are linear combinations of the others."
+msgstr "第1段階に共線の変数があります。ほかの操作変数や共変量の1次結合になっているものを取り除いてください。"
+
+#: R code
+msgid "The instruments and covariates predict the treatment almost perfectly; the marginal treatment effect cannot be estimated."
+msgstr "操作変数と共変量が処置をほぼ完全に予測するため、限界処置効果を推定できません。"
+
+#: R code
+msgid "Constant"
+msgstr "定数項"
+
+#: R code
+msgid "The second stage is not identified: the propensity score varies too little (weak instruments) for this polynomial degree or these covariates. Use a lower degree, fewer covariates or stronger instruments."
+msgstr "第2段階が識別できません：この多項式の次数や共変量では、傾向スコアの変動が小さすぎます（操作変数が弱い）。次数を下げるか、共変量を減らすか、より強い操作変数を使ってください。"
+
+#: R code
+msgid "Most bootstrap samples could not be estimated (the propensity score varies too little). Use stronger instruments or a lower polynomial degree."
+msgstr "ほとんどのブートストラップ標本で推定できませんでした（傾向スコアの変動が小さすぎます）。より強い操作変数か、より低い多項式の次数を使ってください。"
+
+#: R code
+msgid "The variable '%s' must be numeric."
+msgstr "変数「%s」は数値でなければなりません。"
+
+#: R code
+msgid "The variable '%s' has infinite values."
+msgstr "変数「%s」に無限大の値があります。"
+
+#: R code
+msgid "Too few complete observations."
+msgstr "欠測のない観測が少なすぎます。"
+
+#: R code
+msgid "Each region may appear only once per sector."
+msgstr "各地域は、部門ごとに1回しか現れてはいけません。"
+
+#: R code
+msgid "Exposure shares must not be negative."
+msgstr "曝露シェアは負であってはなりません。"
+
+#: R code
+msgid "Fewer than 10 regions."
+msgstr "地域が10未満です。"
+
+#: R code
+msgid "At least two sectors are needed."
+msgstr "部門が2つ以上必要です。"
+
+#: R code
+msgid "The variable '%s' varies within a %s. Region-level variables must repeat the same value on every row of a region; sector-level variables on every row of a sector."
+msgstr "変数「%s」が、1つの%sの中で変化しています。地域レベルの変数は地域のすべての行で同じ値、部門レベルの変数は部門のすべての行で同じ値でなければなりません。"
+
+#: R code
+msgid "Too few clusters for this test: it needs more clusters than instruments (including controls)."
+msgstr "この検定にはクラスターが少なすぎます。操作変数（統制変数を含む）より多くのクラスターが必要です。"
+
+#: R code
+msgid "The instruments to test must be among the excluded instruments."
+msgstr "検定する操作変数は、除外された操作変数の中になければなりません。"
+
+#: R code
+msgid "Dropping these instruments would leave the model underidentified; test fewer instruments."
+msgstr "これらの操作変数を外すと、モデルが不足識別になります。検定する操作変数を減らしてください。"
+
+#: R code
+msgid "The regressors to test must be among the endogenous regressors."
+msgstr "検定する変数は、内生変数の中になければなりません。"
+
+#: R code
+msgid "The tested regressors are collinear with the instruments and controls."
+msgstr "検定する変数が、操作変数や統制変数と共線になっています。"
+
+#: R code
+msgid "<p>Select an outcome, at least one endogenous regressor and at least as many excluded instruments.</p>"
+msgstr "<p>結果変数、内生変数を1つ以上、内生変数と同数以上の除外された操作変数を選んでください。</p>"
+
+#: R code
+msgid "Two-step GMM needs robust or cluster-robust standard errors; change Standard errors."
+msgstr "2段階GMMには、頑健またはクラスター頑健な標準誤差が必要です。標準誤差を変更してください。"
+
+#: R code
+msgid " Test statistics are t with %s degrees of freedom."
+msgstr " 検定統計量は、自由度%sのt分布に従います。"
+
+#: R code
+msgid " Test statistics are normal."
+msgstr " 検定統計量は正規分布に従います。"
+
+#: R code
+msgid "F tests that the excluded instruments are jointly zero in the first stage, using the chosen standard errors (with robust or cluster-robust errors this is the Wald F, not the Kleibergen-Paap statistic). A common rule of thumb is F above 10 for a single endogenous regressor."
+msgstr "Fは、選んだ標準誤差を使って、第1段階で除外された操作変数が同時に0かを検定します（頑健またはクラスター頑健な誤差では、Kleibergen-Paapの統計量ではなくWaldのFです）。内生変数が1つのときの目安は、Fが10を超えることです。"
+
+#: R code
+msgid "Observations"
+msgstr "観測数"
+
+#: R code
+msgid "Dropped for missing values"
+msgstr "欠測のため除いた数"
+
+#: R code
+msgid "Endogenous regressors / excluded instruments"
+msgstr "内生変数 / 除外された操作変数"
+
+#: R code
+msgid "Clusters"
+msgstr "クラスター数"
+
+#: R code
+msgid "Overidentification test"
+msgstr "過剰識別の検定"
+
+#: R code
+msgid "not available with this estimator or too few clusters"
+msgstr "この推定量では使えない、またはクラスターが少なすぎる"
+
+#: R code
+msgid "%d observation(s) with missing values were dropped."
+msgstr "欠測のある%d個の観測を除きました。"
+
+#: R code
+msgid "Only %d clusters: cluster-robust standard errors can be unreliable with fewer than about 30 clusters."
+msgstr "クラスターが%dしかありません。クラスターが約30より少ないと、クラスター頑健な標準誤差は信頼できないことがあります。"
+
+#: R code
+msgid "Fuller (alpha = %s)"
+msgstr "Fuller（alpha = %s）"
+
+#: R code
+msgid "Two-step GMM was skipped: it needs robust or cluster-robust standard errors."
+msgstr "2段階GMMは省略しました：頑健またはクラスター頑健な標準誤差が必要です。"
+
+#: R code
+msgid "%s could not be estimated: %s"
+msgstr "%sを推定できませんでした：%s"
+
+#: R code
+msgid " OLS treats the endogenous regressors as exogenous. LIML and Fuller are less biased than 2SLS with many or weak instruments. Large differences between the IV estimators point to weak or invalid instruments."
+msgstr " OLSは内生変数を外生として扱います。操作変数が多い、または弱いとき、LIMLとFullerは2SLSよりバイアスが小さくなります。操作変数の推定量の間で大きな違いがあれば、操作変数が弱いか妥当でないことを示唆します。"
+
+#: R code
+msgid "Estimate and confidence interval"
+msgstr "推定値と信頼区間"
+
+#: R code
+msgid "Cragg-Donald Wald F (homoskedastic)"
+msgstr "Cragg-Donald Wald F（均一分散）"
+
+#: R code
+msgid "Kleibergen-Paap rk Wald F"
+msgstr "Kleibergen-Paap rk Wald F"
+
+#: R code
+msgid "Kleibergen-Paap rk Wald chi-square (H0: underidentified)"
+msgstr "Kleibergen-Paap rk Waldカイ2乗（H0：不足識別）"
+
+#: R code
+msgid "Montiel Olea-Pflueger effective F (robust)"
+msgstr "Montiel Olea-Pflueger 有効F（頑健）"
+
+#: R code
+msgid "  critical value, bias threshold %s (5%% level)"
+msgstr "  臨界値、バイアスの閾値%s（5%%水準）"
+
+#: R code
+msgid "With a single endogenous regressor the rule of thumb is F above 10; the effective F and the Stock-Yogo and Montiel Olea-Pflueger critical values give sharper guidance. The effective F is compared with the simplified Montiel Olea-Pflueger critical values, which hold for 2SLS and LIML and are conservative: reject weak instruments for a given bias threshold when F exceeds the value. Kleibergen-Paap statistics allow robust and cluster errors."
+msgstr "内生変数が1つのときの目安はFが10を超えることで、有効FとStock-Yogo、Montiel Olea-Pfluegerの臨界値は、より精密な指針を与えます。有効Fは、2SLSとLIMLに成り立つ簡略化したMontiel Olea-Pfluegerの臨界値と比べます。これは保守的で、与えたバイアスの閾値のもとで、Fがその値を超えれば弱操作変数を棄却します。Kleibergen-Paapの統計量は、頑健な誤差とクラスター誤差に対応します。"
+
+#: R code
+msgid "Conditional F: first-stage F for each regressor after removing the other endogenous regressors (Sanderson and Windmeijer 2016); it tests whether the instruments identify that regressor separately."
+msgstr "条件付きF：他の内生変数を除いたあとの、各内生変数の第1段階のF（Sanderson and Windmeijer 2016）。操作変数がその変数を単独で識別するかを検定します。"
+
+#: R code
+msgid "Joint F for the excluded instruments in the reduced form: %s (p = %s)."
+msgstr "誘導形での、除外された操作変数の結合F：%s（p = %s）。"
+
+#: R code
+msgid "The model is exactly identified: there are as many instruments as endogenous regressors."
+msgstr "モデルは丁度識別です：操作変数の数が内生変数の数と同じです。"
+
+#: R code
+msgid "<p>Select an outcome, a binary treatment and a binary instrument.</p>"
+msgstr "<p>結果変数、2値の処置、2値の操作変数を選んでください。</p>"
+
+#: R code
+msgid "%s must have exactly two values."
+msgstr "%sには、ちょうど2つの値が必要です。"
+
+#: R code
+msgid "%s: '%s' is coded 0 and '%s' is coded 1."
+msgstr "%s：「%s」が0、「%s」が1として扱われます。"
+
+#: R code
+msgid "Reduced form: effect of the instrument on the outcome"
+msgstr "誘導形：操作変数の結果変数への効果"
+
+#: R code
+msgid "First stage: effect of the instrument on the treatment"
+msgstr "第1段階：操作変数の処置への効果"
+
+#: R code
+msgid "LATE: effect of the treatment for compliers (Wald / 2SLS)"
+msgstr "LATE：コンプライヤーに対する処置の効果（Wald / 2SLS）"
+
+#: R code
+msgid "LATE = reduced form / first stage, the 2SLS estimate with a binary treatment and a binary instrument. It describes compliers, the people whose treatment is moved by the instrument."
+msgstr "LATE = 誘導形 / 第1段階。2値の処置と2値の操作変数のときの2SLS推定値です。操作変数によって処置が動かされる人々、つまりコンプライヤーを表します。"
+
+#: R code
+msgid "Shares use the raw sample (no controls) and assume monotonicity: the instrument never pushes anyone out of treatment."
+msgstr "割合は元の標本（統制変数なし）にもとづき、単調性を仮定します。操作変数が誰かを処置から外すことはない、という仮定です。"
+
+#: R code
+msgid "The estimated share of compliers is not positive: the instrument has no first stage or monotonicity fails."
+msgstr "推定したコンプライヤーの割合が正ではありません。操作変数に第1段階がないか、単調性が成り立っていません。"
+
+#: R code
+msgid "A group share is negative, which contradicts monotonicity."
+msgstr "あるグループの割合が負になっていて、単調性と矛盾します。"
+
+#: R code
+msgid "Fewer than 5% compliers: the instrument is weak and the LATE is imprecise."
+msgstr "コンプライヤーが5%未満です。操作変数が弱く、LATEの精度が低くなります。"
+
+#: R code
+msgid "Complier means are derived from the overall mean and the always- and never-taker means; they have no standard errors here."
+msgstr "コンプライヤーの平均は、全体の平均とオールウェイズテイカー、ネバーテイカーの平均から導いたもので、ここでは標準誤差がありません。"
+
+#: R code
+msgid "<p>Select the outcome, a binary treatment and at least one instrument to begin. Covariates are optional.</p>"
+msgstr "<p>結果変数、2値の処置、操作変数を1つ以上選ぶと始まります。共変量は任意です。</p>"
+
+#: R code
+msgid "A variable can sit in one box only."
+msgstr "1つの変数は、1つのボックスにしか入れられません。"
+
+#: R code
+msgid "A nominal treatment must have exactly two levels (the second level is treated)."
+msgstr "名義の処置には、ちょうど2つの水準が必要です（2番目の水準が処置を受けた側）。"
+
+#: R code
+msgid "The treatment must be binary (0/1)."
+msgstr "処置は2値（0/1）でなければなりません。"
+
+#: R code
+msgid "The outcome must be numeric (set its type to Continuous in the Data tab)."
+msgstr "結果変数は数値でなければなりません（データタブで種類を連続に設定してください）。"
+
+#: R code
+msgid "Each treatment group needs at least 30 units."
+msgstr "処置のグループごとに、30個体以上が必要です。"
+
+#: R code
+msgid "Treated"
+msgstr "処置あり"
+
+#: R code
+msgid "Untreated"
+msgstr "処置なし"
+
+#: R code
+msgid "The marginal treatment effect is identified only where the propensity score varies; between the lowest and the highest score above the curve is an extrapolation of the polynomial. %s%% of the units have a score below 0.01 or above 0.99."
+msgstr "限界処置効果は、傾向スコアが変動する範囲でのみ識別されます。最も低いスコアと最も高いスコアの間より外では、曲線は多項式の外挿です。%s%%の個体で、スコアが0.01未満または0.99超です。"
+
+#: R code
+msgid "Average treatment effect (ATE)"
+msgstr "平均処置効果（ATE）"
+
+#: R code
+msgid "Effect on the treated (ATT)"
+msgstr "処置を受けた人への効果（ATT）"
+
+#: R code
+msgid "Effect on the untreated (ATUT)"
+msgstr "処置を受けなかった人への効果（ATUT）"
+
+#: R code
+msgid "2SLS estimate (a weighted average of marginal effects)"
+msgstr "2SLS推定値（限界効果の加重平均）"
+
+#: R code
+msgid "Standard errors and intervals from %d bootstrap samples that repeat the first stage and the second stage. The parameters average the marginal effect over the resistance to treatment u = 0.01, ..., 0.99, with the weights of Heckman and Vytlacil as in Stata mtefe."
+msgstr "標準誤差と区間は、第1段階と第2段階を繰り返す%d回のブートストラップ標本から求めています。パラメータは、処置への抵抗u = 0.01, ..., 0.99にわたる限界効果の平均で、Stataのmtefeと同じく、Heckman and Vytlacilの重みを使います。"
+
+#: R code
+msgid "Essential heterogeneity: does the effect vary with the unobserved resistance u?"
+msgstr "本質的な異質性：効果は、観測されない抵抗uによって変わるか？"
+
+#: R code
+msgid "Observed heterogeneity: does the effect vary with the covariates?"
+msgstr "観測された異質性：効果は、共変量によって変わるか？"
+
+#: R code
+msgid "Wald tests with the bootstrap covariance matrix. If the first is not rejected the marginal effect is flat in u: the effect does not depend on how reluctant people are, and ATE, ATT, ATUT and the 2SLS estimate coincide."
+msgstr "ブートストラップの共分散行列を使ったWald検定。最初の検定が棄却されなければ、限界効果はuについて一定です。効果は、人々がどれだけ消極的かに依存せず、ATE、ATT、ATUT、2SLS推定値は一致します。"
+
+#: R code
+msgid "The effect at the mean of the covariates for people who are just indifferent between treatment and no treatment when their resistance to treatment is u: small u means those who take the treatment even when it is unattractive to most."
+msgstr "共変量の平均での効果で、処置を受けるかどうかちょうど無差別な人々について、その処置への抵抗がuのときのものです。uが小さいのは、多くの人にとって魅力がなくても処置を受ける人々です。"
+
+#: R code
+msgid "%d units (%d treated). Polynomial of degree %d in u (the outcome equation has the propensity score up to the power %d); %s first stage."
+msgstr "%d個体（処置%d）。uの%d次多項式（結果の式には、傾向スコアの%d乗までが入ります）；第1段階は%s。"
+
+#: R code
+msgid "Many scores are close to 0 or 1: the instruments are very strong or the model separates the groups, which makes the extremes of the curve rely on few units."
+msgstr "多くのスコアが0または1に近くなっています。操作変数が非常に強いか、モデルがグループを分離しているため、曲線の両端は少数の個体に頼ることになります。"
+
+#: R code
+msgid "Resistance to treatment u"
+msgstr "処置への抵抗u"
+
+#: R code
+msgid "Solid: within the range of the propensity score; dashed: extrapolated. Orange: ATE"
+msgstr "実線：傾向スコアの範囲内、破線：外挿。オレンジ：ATE"
+
+#: R code
+msgid "Count"
+msgstr "度数"
+
+#: R code
+msgid "The marginal effect is identified where both groups are present"
+msgstr "限界効果は、両方のグループが存在する範囲で識別されます"
+
+#: R code
+msgid "<p>Select an outcome, at least one endogenous regressor and at least as many excluded instruments (instruments to test count as instruments).</p>"
+msgstr "<p>結果変数、内生変数を1つ以上、内生変数と同数以上の除外された操作変数を選んでください（検定する操作変数も操作変数として数えます）。</p>"
+
+#: R code
+msgid "H0: all excluded instruments are valid (uncorrelated with the error). Rejection means at least one instrument is invalid or effects differ across instruments."
+msgstr "H0：除外された操作変数はすべて妥当である（誤差と無相関）。棄却は、少なくとも1つの操作変数が妥当でないか、操作変数によって効果が違うことを意味します。"
+
+#: R code
+msgid "The model is exactly identified: validity of the instruments cannot be tested."
+msgstr "モデルは丁度識別なので、操作変数の妥当性は検定できません。"
+
+#: R code
+msgid "Not available: too few clusters for the cluster-robust weight matrix."
+msgstr "使えません：クラスター頑健なウェイト行列に対して、クラスターが少なすぎます。"
+
+#: R code
+msgid "C = difference between the Hansen J of the full instrument set and of the set without the tested instruments. H0: the tested instruments are valid, given that the others are."
+msgstr "C = 操作変数の全体でのHansen Jと、検定する操作変数を除いた集合でのHansen Jの差。H0：ほかの操作変数が妥当であるとき、検定する操作変数も妥当である。"
+
+#: R code
+msgid "H0: the tested regressors can be treated as exogenous (OLS is consistent). Rejection supports instrumenting them. Valid only if the remaining instruments are valid."
+msgstr "H0：検定する変数は外生として扱える（OLSが一致性を持つ）。棄却は、それらを操作変数で扱うことを支持します。残りの操作変数が妥当な場合にのみ有効です。"
+
+#: R code
+msgid "Not available (blank) when dropping the instrument would leave the model underidentified or, with cluster errors, when clusters are too few."
+msgstr "その操作変数を外すとモデルが不足識別になる場合や、クラスター誤差でクラスターが少なすぎる場合は、使えません（空欄）。"
+
+#: R code
+msgid "All excluded instruments are allowed a direct effect on the outcome between -delta and delta (in outcome units per unit of the instrument). At the tipping delta the union of confidence intervals just reaches zero; a zero tipping value means the ordinary interval already contains zero. A direct effect of this size, relative to what you consider plausible, tells you how fragile the result is."
+msgstr "除外されたすべての操作変数に、結果変数への直接効果が−deltaからdeltaの範囲で許されます（操作変数1単位あたりの結果変数の単位）。転換点のdeltaでは、信頼区間の和集合がちょうど0に届きます。転換点が0なら、通常の区間がすでに0を含んでいます。この大きさの直接効果が、あなたが妥当と考えるものと比べてどうかによって、結果がどれだけ脆いかが分かります。"
+
+#: R code
+msgid "Conley, Hansen and Rossi (2012): the union, over all direct effects in the box, of the confidence intervals of the 2SLS coefficient; 2SLS and its standard errors are recomputed at every corner of the box. delta = 0 is the conventional interval (normal critical values)."
+msgstr "Conley, Hansen and Rossi (2012)：2SLS係数の信頼区間の、範囲内のすべての直接効果にわたる和集合。範囲の各頂点で、2SLSとその標準誤差を計算し直します。delta = 0は通常の区間（正規分布の臨界値）です。"
+
+#: R code
+msgid "Direct effects are assumed to be normal with the given mean and standard deviation, the same for every instrument and independent; the estimate shifts by the implied bias and the variance grows."
+msgstr "直接効果は、与えた平均と標準偏差の正規分布に従い、操作変数ごとに同じで、互いに独立と仮定します。推定値は、それに対応するバイアスだけずれ、分散は大きくなります。"
+
+#: R code
+msgid "The model is exactly identified; the exclusion restriction cannot be tested, which is when this sensitivity analysis matters most."
+msgstr "モデルは丁度識別なので、除外制約は検定できません。この感度分析が最も重要になるのは、こういう場合です。"
+
+#: R code
+msgid "delta: largest direct effect of an instrument on the outcome"
+msgstr "delta：操作変数の結果変数への直接効果の最大値"
+
+#: R code
+msgid "Union interval for"
+msgstr "和集合区間："
+
+#: R code
+msgid "<p>Select an outcome, one endogenous regressor and at least one excluded instrument.</p>"
+msgstr "<p>結果変数、内生変数を1つ、除外された操作変数を1つ以上選んでください。</p>"
+
+#: R code
+msgid "Anderson-Rubin (AR)"
+msgstr "Anderson-Rubin（AR）"
+
+#: R code
+msgid "Kleibergen (K)"
+msgstr "Kleibergen（K）"
+
+#: R code
+msgid "Conditional likelihood ratio (CLR)"
+msgstr "条件付き尤度比（CLR）"
+
+#: R code
+msgid "H0: the coefficient of %s equals %s. AR is chi-square with %d df; K with 1 df; the CLR p-value is conditional on the rank statistic (rk = %s)."
+msgstr "H0：%sの係数は%sに等しい。ARは自由度%dのカイ2乗、Kは自由度1、CLRのp値はランク統計量（rk = %s）を条件とします。"
+
+#: R code
+msgid "Wald (2SLS, not robust to weak instruments)"
+msgstr "Wald（2SLS、弱操作変数には頑健でない）"
+
+#: R code
+msgid "Sets of coefficients not rejected at the %s%% level, found by inverting the tests on a grid of %s to %s (2SLS estimate +/- %s standard errors). "
+msgstr "%s%%水準で棄却されない係数の集合。検定を反転して、%sから%s（2SLS推定値 ± %s標準誤差）の格子上で求めています。"
+
+#: R code
+msgid "A bound shown as -Inf or Inf means the set reaches the edge of the grid and may be unbounded; widen the grid to check. A set can consist of several intervals."
+msgstr "端点が−Infまたは Infと表示されたら、集合が格子の端に届いていて、上限や下限がない可能性があります。格子を広げて確かめてください。集合は、複数の区間からなることもあります。"
+
+#: R code
+msgid "The instruments look strong (first-stage F above 20); the robust sets should be close to the conventional interval."
+msgstr "操作変数は強いようです（第1段階のFが20超）。頑健な集合は、従来の区間に近くなるはずです。"
+
+#: R code
+msgid "Hypothesised coefficient of"
+msgstr "仮説の係数："
+
+#: R code
+msgid "<p>Select the outcome, the endogenous regressor, the region, the sector, the exposure share and the shock. The data are in long form: one row per region and sector, with region-level variables repeated on every row of a region and the shock repeated on every row of a sector.</p>"
+msgstr "<p>結果変数、内生変数、地域、部門、曝露シェア、ショックを選んでください。データはlong形式で、地域と部門ごとに1行とします。地域レベルの変数は地域のすべての行で、ショックは部門のすべての行で繰り返します。</p>"
+
+#: R code
+msgid "Regions"
+msgstr "地域の数"
+
+#: R code
+msgid "Sectors"
+msgstr "部門の数"
+
+#: R code
+msgid "Effective number of sectors"
+msgstr "部門の有効な数"
+
+#: R code
+msgid "Sum of shares per region: mean (min to max)"
+msgstr "地域ごとのシェアの合計：平均（最小〜最大）"
+
+#: R code
+msgid "Region clusters"
+msgstr "地域のクラスター数"
+
+#: R code
+msgid "Sector clusters"
+msgstr "部門のクラスター数"
+
+#: R code
+msgid "%d row(s) with missing values were dropped%s."
+msgstr "欠測のある%d行を除きました%s。"
+
+#: R code
+msgid ", including %d region(s) with a missing region-level value"
+msgstr "（地域レベルの値が欠測している地域%d個を含む）"
+
+#: R code
+msgid "The shares do not add up to the same number in every region. The instrument is then also driven by the sum of the shares; tick 'Control for the sum of the shares' to hold it fixed."
+msgstr "シェアの合計が、地域によって同じ数になっていません。そのため、操作変数はシェアの合計にも左右されます。「シェアの合計を統制する」にチェックを入れて、固定してください。"
+
+#: R code
+msgid "The effective number of sectors is only %s: the exposure-robust standard errors rely on many sectors and can be unreliable with so few."
+msgstr "部門の有効な数が%sしかありません。曝露に頑健な標準誤差は部門が多いことに頼っており、こんなに少ないと信頼できないことがあります。"
+
+#: R code
+msgid "Two-stage least squares with the shift-share instrument (the sum over sectors of share times shock) and the controls. AKM standard errors allow regions with similar exposure shares to have correlated errors (Adao, Kolesar and Morales, 2019); AKM0 imposes the null value of the coefficient and has better coverage when the instrument is weak. Only AKM and AKM0 should be used for inference; the others treat regions as independent."
+msgstr "シフトシェア操作変数（部門ごとのシェア × ショックの合計）と統制変数を使った、2段階最小二乗法です。AKM標準誤差は、曝露シェアが似た地域どうしで誤差が相関することを許します（Adao, Kolesar and Morales, 2019）。AKM0は、係数の帰無値を課すもので、操作変数が弱いときに被覆率が高くなります。推測に使うのはAKMとAKM0だけで、ほかは地域が独立だとみなしています。"
+
+#: R code
+msgid "The AKM0 confidence set is unbounded or empty, which signals a weak instrument at this level."
+msgstr "AKM0の信頼集合に上限・下限がないか、空集合です。この水準では操作変数が弱いことを示します。"
+
+#: R code
+msgid "First stage: instrument on the regressor"
+msgstr "第1段階：操作変数の内生変数への効果"
+
+#: R code
+msgid "Reduced form: instrument on the outcome"
+msgstr "誘導形：操作変数の結果変数への効果"
+
+#: R code
+msgid "F (AKM) is the squared t statistic with the AKM standard error: an exposure-robust F for the strength of the instrument. The IV coefficient is the ratio of the two coefficients."
+msgstr "F（AKM）は、AKM標準誤差を使ったt統計量の2乗で、操作変数の強さについての、曝露に頑健なFです。IVの係数は、2つの係数の比です。"
+
+#: R code
+msgid "The model could not be estimated; the variables may be perfectly collinear or have no variation."
+msgstr "モデルを推定できませんでした。変数が完全な共線になっているか、変動がない可能性があります。"
+
+#: guide
+msgid "<h3>IV Regression: data and setup</h3>"
+msgstr "<h3>操作変数回帰：データと設定</h3>"
+
+#: guide
+msgid "<p>Estimates the effect of one or more endogenous regressors on an outcome, using excluded instruments that move the regressors but affect the outcome only through them.</p>"
+msgstr "<p>1つ以上の内生変数が結果変数に与える効果を、内生変数を動かすが、結果変数にはそれらを通してしか影響しない、除外された操作変数を使って推定します。</p>"
+
+#: guide
+msgid "<h4>Sample data 1: cigarette demand</h4>"
+msgstr "<h4>サンプルデータ1：たばこの需要</h4>"
+
+#: guide
+msgid "<p>Expected: the price elasticity is -1.277 with robust s.e. 0.250, the robust first-stage F is about 210, and the overidentification test does not reject (Hansen J = 0.361, p = 0.548).</p>"
+msgstr "<p>期待される結果：価格弾力性は−1.277（頑健標準誤差0.250）、頑健な第1段階のFは約210で、過剰識別の検定は棄却されません（Hansen J = 0.361、p = 0.548）。</p>"
+
+#: guide
+msgid "<h4>Sample data 2: returns to schooling</h4>"
+msgstr "<h4>サンプルデータ2：教育の収益率</h4>"
+
+#: guide
+msgid "gender, ethnicity (Nominal), unemp"
+msgstr "gender、ethnicity（名義）、unemp"
+
+#: guide
+msgid "<p>Expected: the IV estimate of the return to a year of education is 0.915 (robust s.e. 0.163) against 0.0055 for OLS, and the Hansen J test rejects strongly (J = 111.6): at least one of the two instruments is not valid for this outcome.</p>"
+msgstr "<p>期待される結果：教育1年あたりの収益率のIV推定値は0.915（頑健標準誤差0.163）で、OLSの0.0055と大きく異なります。Hansen J検定は強く棄却されます（J = 111.6）。2つの操作変数の少なくとも一方は、この結果変数に対して妥当ではありません。</p>"
+
+#: guide
+msgid "<h4>Data layout</h4><p>One row per observation. Outcome, endogenous regressors and instruments must be numeric. Controls may be numeric or nominal (nominal variables become dummies). Absorbed fixed effects and cluster variables may be nominal, ID or numeric.</p>"
+msgstr "<h4>データの構造</h4><p>観測ごとに1行です。結果変数、内生変数、操作変数は数値でなければなりません。統制変数は数値でも名義でもよく（名義の変数はダミー変数になります）、吸収する固定効果とクラスターの変数は、名義、ID、数値のどれでもかまいません。</p>"
+
+#: guide
+msgid "<ul><li>You need at least as many excluded instruments as endogenous regressors.</li>"
+msgstr "<ul><li>除外された操作変数は、内生変数と同数以上が必要です。</li>"
+
+#: guide
+msgid "<li>Rows with a missing value in any used variable are dropped and counted.</li>"
+msgstr "<li>使う変数のどれかに欠測のある行は除かれ、その数が表示されます。</li>"
+
+#: guide
+msgid "<li>Weights are analytic weights (as in Stata's <i>aweight</i>): rescaling them changes nothing.</li></ul>"
+msgstr "<li>重みは分析用の重み（Stataの<i>aweight</i>と同じ）です。重みの尺度を変えても、結果は変わりません。</li></ul>"
+
+#: guide
+msgid "<h3>First Stage and Weak Instruments: data and setup</h3>"
+msgstr "<h3>第1段階と弱操作変数：データと設定</h3>"
+
+#: guide
+msgid "<p>Checks whether the excluded instruments are strong enough to identify the endogenous regressors.</p>"
+msgstr "<p>除外された操作変数が、内生変数を識別できるだけ強いかを確かめます。</p>"
+
+#: guide
+msgid "<h4>Sample data</h4>"
+msgstr "<h4>サンプルデータ</h4>"
+
+#: guide
+msgid "<p>Same variable roles as IV Regression. Rows with missing values are dropped.</p>"
+msgstr "<p>変数の役割は、操作変数回帰と同じです。欠測のある行は除かれます。</p>"
+
+#: guide
+msgid "<h3>Weak-Instrument-Robust Inference: data and setup</h3>"
+msgstr "<h3>弱操作変数に頑健な推測：データと設定</h3>"
+
+#: guide
+msgid "<p>Tests and confidence sets for the coefficient of one endogenous regressor that stay valid when the instruments are weak.</p>"
+msgstr "<p>操作変数が弱くても妥当性を保つ、1つの内生変数の係数についての検定と信頼集合です。</p>"
+
+#: guide
+msgid "<p>The first-stage F is about 5. The true coefficient is 0.5; the conventional 2SLS interval is too narrow, the robust sets are wider.</p>"
+msgstr "<p>第1段階のFは約5です。真の係数は0.5で、従来の2SLSの区間は狭すぎ、頑健な集合はそれより広くなります。</p>"
+
+#: guide
+msgid "<h3>Compare IV Estimators: data and setup</h3>"
+msgstr "<h3>操作変数推定量の比較：データと設定</h3>"
+
+#: guide
+msgid "<p>Runs several estimators on the same data and shows them side by side.</p>"
+msgstr "<p>同じデータに複数の推定量を実行し、並べて示します。</p>"
+
+#: guide
+msgid "<p>With weak instruments 2SLS is pulled towards OLS and LIML and Fuller differ from it; with the true coefficient 0.5 the estimators spread out.</p>"
+msgstr "<p>操作変数が弱いと、2SLSはOLSに引き寄せられ、LIMLやFullerはそれと違う値になります。真の係数は0.5で、推定量の間で値が散らばります。</p>"
+
+#: guide
+msgid "<h3>Binary Instrument and LATE: data and setup</h3>"
+msgstr "<h3>2値の操作変数とLATE：データと設定</h3>"
+
+#: guide
+msgid "<p>For a binary treatment moved by a binary instrument: the local average treatment effect for compliers, the shares of always-takers, never-takers and compliers, and how they differ in covariates.</p>"
+msgstr "<p>2値の操作変数が2値の処置を動かす場合の、コンプライヤーに対する局所平均処置効果、オールウェイズテイカー、ネバーテイカー、コンプライヤーの割合、そして共変量での違いを求めます。</p>"
+
+#: guide
+msgid "morekids (more than two children)"
+msgstr "morekids（子どもが3人以上）"
+
+#: guide
+msgid "samesex (first two children of the same sex)"
+msgstr "samesex（最初の2人の子どもが同性）"
+
+#: guide
+msgid "<p>Expected: LATE -6.31 weeks (robust s.e. 1.27); first stage 0.0675, so 6.8% compliers, 34.6% always-takers and 58.6% never-takers; OLS would give -5.39.</p>"
+msgstr "<p>期待される結果：LATEは−6.31週（頑健標準誤差1.27）、第1段階は0.0675なので、コンプライヤーは6.8%、オールウェイズテイカーは34.6%、ネバーテイカーは58.6%です。OLSでは−5.39になります。</p>"
+
+#: guide
+msgid "<p>Treatment and instrument must be coded 0/1. A variable with two named levels is recoded with the second level as 1.</p>"
+msgstr "<p>処置と操作変数は0/1でなければなりません。名前のついた2つの水準を持つ変数は、2番目の水準が1に変換されます。</p>"
+
+#: guide
+msgid "<h3>Plausibly Exogenous Instruments: data and setup</h3>"
+msgstr "<h3>ほぼ外生とみなせる操作変数：データと設定</h3>"
+
+#: guide
+msgid "<p>Shows how far the exclusion restriction can fail before the conclusion changes.</p>"
+msgstr "<p>除外制約がどこまで成り立たなくても、結論が変わらないかを示します。</p>"
+
+#: guide
+msgid "<p>Expected: the 2SLS estimate is -1.277; with direct effects up to 0.05 per instrument the union interval is [-7.00, 4.76]; the tipping delta is 0.0074.</p>"
+msgstr "<p>期待される結果：2SLS推定値は−1.277で、操作変数1つあたりの直接効果が0.05までなら、和集合区間は [−7.00, 4.76]、転換点のdeltaは0.0074です。</p>"
+
+#: guide
+msgid "<h3>Overidentification and Endogeneity: data and setup</h3>"
+msgstr "<h3>過剰識別と内生性：データと設定</h3>"
+
+#: guide
+msgid "<p>Tests whether the instruments are valid and whether the regressors need instrumenting at all.</p>"
+msgstr "<p>操作変数が妥当か、そもそも内生変数を操作変数で扱う必要があるかを検定します。</p>"
+
+#: guide
+msgid "<p>A variable can be in one box only: put the instruments you trust under Excluded instruments and the ones you want to test under Instruments to test; both groups are used as instruments. The same holds for Regressors to test.</p>"
+msgstr "<p>1つの変数は、1つのボックスにしか入れられません。信頼できる操作変数は「除外された操作変数」に、検定したいものは「検定する操作変数」に入れてください。どちらのグループも操作変数として使われます。「検定する変数」でも同じです。</p>"
+
+#: guide
+msgid "<p>The simulated instrument z3 is correlated with the error, so the overidentification test should reject and the C test for z3 should flag it.</p>"
+msgstr "<p>シミュレーションの操作変数z3は誤差と相関しているので、過剰識別の検定は棄却されるはずで、z3のC検定がそれを指摘するはずです。</p>"
+
+#: guide
+msgid "<h3>Marginal Treatment Effects: data and setup</h3>"
+msgstr "<h3>限界処置効果：データと設定</h3>"
+
+#: guide
+msgid "<p>When people choose the treatment, the effect differs between people and the ones at the margin of choosing differ from the rest. The marginal treatment effect (MTE; Heckman and Vytlacil, 2005) is the average effect for people who are just indifferent between treatment and no treatment, as a function of their unobserved <i>resistance</i> u to treatment (u near 0: those who take the treatment even if it is unattractive to most). It needs a binary treatment and instruments that move the propensity to take it over a wide range. The treatment effect parameters (ATE, ATT, ATUT) are averages of the MTE.</p>"
+msgstr "<p>人々が処置を自分で選ぶとき、効果は人によって違い、選ぶかどうかの境目にいる人は、ほかの人と異なります。限界処置効果（MTE；Heckman and Vytlacil, 2005）は、処置を受けるかどうかちょうど無差別な人々の平均効果を、観測されない処置への<i>抵抗</i>uの関数として表したものです（uが0に近いのは、多くの人にとって魅力がなくても処置を受ける人々）。2値の処置と、処置を受ける確率を広い範囲で動かす操作変数が必要です。処置効果のパラメータ（ATE、ATT、ATUT）は、MTEの平均です。</p>"
+
+#: guide
+msgid "<p>6,000 people, 54% go to college; returns fall with the unobserved resistance to going (the true marginal effect is 0.45 + 0.10 score - 0.30 times the normal quantile of u, so the true ATE is 0.453, the ATT about 0.65 and the ATUT about 0.22). Expected: the propensity score has mean 0.540 (treated 0.660, untreated 0.398) and ranges from 0.000 to 0.995. ATE 0.455 (s.e. 0.041, interval 0.376 to 0.535), ATT 0.610 (0.068), ATUT 0.274 (0.091), 2SLS 0.498 (0.044). The marginal effect falls from 0.762 at u = 0.05 to 0.626 at 0.25, 0.455 at 0.50, 0.285 at 0.75 and 0.149 at 0.95. Test of essential heterogeneity: chi-square 4.14, p 0.042; of observed heterogeneity: p 0.001. With the degree 2 polynomial: ATE 0.440 (s.e. 0.070), ATT 0.601, ATUT 0.251 and the test of essential heterogeneity has p 0.12: higher degrees are less precise and need more data.</p>"
+msgstr "<p>6,000人で、54%が大学に進学します。収益は、進学への観測されない抵抗が大きいほど下がります（真の限界効果は 0.45 + 0.10 score − 0.30 × uの正規分位点で、真のATEは0.453、ATTは約0.65、ATUTは約0.22）。期待される結果：傾向スコアの平均は0.540（処置あり0.660、処置なし0.398）で、範囲は0.000〜0.995です。ATEは0.455（標準誤差0.041、区間0.376〜0.535）、ATTは0.610（0.068）、ATUTは0.274（0.091）、2SLSは0.498（0.044）です。限界効果は、u = 0.05で0.762、0.25で0.626、0.50で0.455、0.75で0.285、0.95で0.149と下がります。本質的な異質性の検定：カイ2乗4.14、p 0.042。観測された異質性の検定：p 0.001。2次の多項式では、ATEは0.440（標準誤差0.070）、ATTは0.601、ATUTは0.251で、本質的な異質性の検定はp 0.12です。次数が高いほど精度が下がり、より多くのデータが必要になります。</p>"
+
+#: guide
+msgid "<h4>Data layout</h4><p>One row per person. The treatment is 0/1 (or two-level text, the second level being treated). Instruments must not affect the outcome except through the treatment and must be unrelated to the unobserved resistance, given the covariates. Rows with missing values are dropped.</p>"
+msgstr "<h4>データの構造</h4><p>個人ごとに1行です。処置は0/1（または2水準のテキストで、2番目の水準が処置を受けた側）です。操作変数は、処置を通してしか結果変数に影響しない必要があり、共変量を与えたうえで、観測されない抵抗とは無関係でなければなりません。欠測のある行は除かれます。</p>"
+
+#: guide
+msgid "<h3>Shift-Share (Bartik) IV: data and setup</h3>"
+msgstr "<h3>シフトシェア（Bartik）操作変数：データと設定</h3>"
+
+#: guide
+msgid "<p>IV regression where the instrument is built from sector-level shocks and each region's exposure to them, with standard errors that allow for the correlation this creates between regions that have similar exposure (Adao, Kolesar and Morales, 2019).</p>"
+msgstr "<p>部門レベルのショックと、各地域のそれらへの曝露から操作変数を作る操作変数回帰です。曝露が似た地域の間にこれが作り出す相関を許す標準誤差を使います（Adao, Kolesar and Morales, 2019）。</p>"
+
+#: guide
+msgid "<h4>Sample data: simulated regions and sectors</h4>"
+msgstr "<h4>サンプルデータ：シミュレーションの地域と部門</h4>"
+
+#: guide
+msgid "<p>500 regions, 40 sectors, 8 sectors per region (4,000 rows); the true coefficient is 0.5. Expected: IV coefficient 0.513; standard errors 0.124 (homoskedastic), 0.145 (robust), 0.104 (state clusters), 0.188 (AKM, 8 sector groups) and AKM0 confidence set 0.046 to 1.583; first stage coefficient 0.938 with AKM s.e. 0.065 (F 207); the effective number of sectors is 39.2. OLS is -0.20 because the unobserved regional factor drives both regressor and outcome. The standard errors that ignore the shift-share structure are too small.</p>"
+msgstr "<p>500地域、40部門、地域あたり8部門（4,000行）で、真の係数は0.5です。期待される結果：IV係数0.513、標準誤差は0.124（均一分散）、0.145（頑健）、0.104（州でクラスタリング）、0.188（AKM、8つの部門グループ）、AKM0の信頼集合は0.046〜1.583、第1段階の係数は0.938（AKM標準誤差0.065、F 207）、部門の有効な数は39.2です。OLSは−0.20で、観測されない地域の要因が、内生変数と結果変数の両方を動かしているためです。シフトシェアの構造を無視した標準誤差は、小さすぎます。</p>"
+
+#: guide
+msgid "<h4>Data layout</h4><p><b>Long form: one row per region and sector</b> that has a positive exposure share. Illustrative example:</p>"
+msgstr "<h4>データの構造</h4><p><b>long形式：地域と部門ごとに1行</b>で、曝露シェアが正のものだけを入れます。例：</p>"
+
+#: guide
+msgid "<ul><li>Region-level variables (outcome, regressor, controls, weights, region cluster) repeat on every row of a region; the shock and the sector cluster repeat on every row of a sector. The module checks this.</li>"
+msgstr "<ul><li>地域レベルの変数（結果変数、内生変数、統制変数、重み、地域のクラスター）は地域のすべての行で、ショックと部門のクラスターは部門のすべての行で、同じ値を繰り返します。モジュールがこれを確認します。</li>"
+
+#: guide
+msgid "<li>The instrument of region l is the sum over its sectors of share times shock. Sectors with no exposure need no row.</li>"
+msgstr "<li>地域lの操作変数は、その部門にわたる「シェア × ショック」の合計です。曝露のない部門に行は要りません。</li>"
+
+#: guide
+msgid "<li>If the shares do not add up to the same number in every region, tick <i>Control for the sum of the shares</i>.</li>"
+msgstr "<li>シェアの合計が地域によって同じ数にならないときは、<i>シェアの合計を統制する</i>にチェックを入れます。</li>"
+
+#: guide
+msgid "<li>Rows with missing values are dropped; a region with a missing region-level value is dropped whole.</li></ul>"
+msgstr "<li>欠測のある行は除かれます。地域レベルの値が欠測している地域は、その地域全体が除かれます。</li></ul>"
+
+#: guide
+msgid "<h3>IV Regression: method notes</h3>"
+msgstr "<h3>操作変数回帰：手法の注記</h3>"
+
+#: guide
+msgid "<h4>What it does</h4><p>Instrumental-variable regression estimates the coefficients of endogenous regressors using excluded instruments. The table of second-stage estimates shows the endogenous regressors and, if ticked, the controls. With one binary instrument for a binary treatment, the estimate is a local average treatment effect for compliers.</p>"
+msgstr "<h4>何をするか</h4><p>操作変数回帰は、除外された操作変数を使って、内生変数の係数を推定します。第2段階の推定値の表には、内生変数が示され、チェックを入れれば統制変数も示されます。2値の処置に2値の操作変数が1つあるときは、推定値はコンプライヤーに対する局所平均処置効果です。</p>"
+
+#: guide
+msgid "<h4>Options</h4><ul>"
+msgstr "<h4>オプション</h4><ul>"
+
+#: guide
+msgid "<li><b>Estimator</b>: 2SLS; LIML (less biased with many or weak instruments); Fuller with parameter alpha (alpha = 1 is the usual choice); a general k-class (k = 1 is 2SLS, k = 0 is OLS); two-step efficient GMM (needs robust or cluster-robust errors).</li>"
+msgstr "<li><b>推定量</b>：2SLS、LIML（操作変数が多い、または弱いときにバイアスが小さい）、パラメータalphaを持つFuller（通常はalpha = 1）、一般のk-class（k = 1が2SLS、k = 0がOLS）、2段階の効率的GMM（頑健またはクラスター頑健な誤差が必要）。</li>"
+
+#: guide
+msgid "<li><b>Standard errors</b>: classical; robust (HC1); cluster-robust on the first cluster variable; two-way cluster-robust using both. With few clusters (about 30 or fewer) cluster-robust errors can be unreliable.</li>"
+msgstr "<li><b>標準誤差</b>：古典的、頑健（HC1）、最初のクラスターの変数でのクラスター頑健、2つのクラスターの変数を使う2方向のクラスター頑健。クラスターが少ない（約30以下）と、クラスター頑健な誤差は信頼できないことがあります。</li>"
+
+#: guide
+msgid "<li><b>Small-sample corrections</b>: on, the variance is scaled as in Stata's <i>small</i> option and tests use t and F distributions; off, large-sample normal and chi-square.</li>"
+msgstr "<li><b>小標本の補正</b>：オンなら、分散をStataの<i>small</i>オプションと同じく調整し、検定にt分布とF分布を使います。オフなら、大標本の正規分布とカイ2乗分布です。</li>"
+
+#: guide
+msgid "<li><b>Absorbed fixed effects</b>: one or two sets, removed by within transformation; their degrees of freedom are counted except when nested in the first cluster variable.</li>"
+msgstr "<li><b>吸収する固定効果</b>：1組または2組を、個体内変換で除きます。最初のクラスターの変数に入れ子になっている場合を除いて、その自由度が数えられます。</li>"
+
+#: guide
+msgid "<li><b>Weights</b>: analytic weights.</li></ul>"
+msgstr "<li><b>重み</b>：分析用の重み。</li></ul>"
+
+#: guide
+msgid "<h4>How to read the results</h4><ul>"
+msgstr "<h4>結果の読み方</h4><ul>"
+
+#: guide
+msgid "<li><b>OLS compared with IV</b>: a large difference suggests the regressor is endogenous (or the instrument is weak or invalid).</li>"
+msgstr "<li><b>OLSとIVの比較</b>：大きな違いがあれば、その変数が内生であること（または操作変数が弱いか妥当でないこと）を示唆します。</li>"
+
+#: guide
+msgid "<li><b>First stage</b>: F tests the excluded instruments jointly. Below about 10 the instruments are weak and 2SLS can be badly biased; use the weak-instrument-robust analyses (planned) or LIML/Fuller.</li>"
+msgstr "<li><b>第1段階</b>：Fは、除外された操作変数が同時に0かを検定します。約10を下回ると操作変数は弱く、2SLSは大きくバイアスを受けることがあります。その場合は、弱操作変数に頑健な分析（予定）か、LIML/Fullerを使ってください。</li>"
+
+#: guide
+msgid "<li><b>Overidentification test</b>: Sargan with classical errors, Hansen J with robust or cluster errors. Rejection says that at least one instrument is invalid or the effects differ across instruments; it cannot say which. It is shown only when there are more instruments than endogenous regressors and, for cluster errors, more clusters than instruments.</li></ul>"
+msgstr "<li><b>過剰識別の検定</b>：古典的な誤差ではSargan、頑健またはクラスター誤差ではHansen J。棄却は、少なくとも1つの操作変数が妥当でないか、操作変数によって効果が違うことを意味しますが、どれかは分かりません。操作変数が内生変数より多く、クラスター誤差ではクラスターが操作変数より多いときだけ、表示されます。</li></ul>"
+
+#: guide
+msgid "<h4>Limits</h4><p>Instrument validity (independence and the exclusion restriction) cannot be tested, only probed. Not included yet: weak-instrument-robust confidence sets, Kleibergen-Paap and effective F statistics, endogeneity tests and sensitivity to exclusion-restriction violations.</p>"
+msgstr "<h4>限界</h4><p>操作変数の妥当性（独立性と除外制約）は、検定できず、確かめてみることしかできません。まだ含まれていないもの：弱操作変数に頑健な信頼集合、Kleibergen-Paapと有効Fの統計量、内生性の検定、除外制約の違反に対する感度。</p>"
+
+#: guide
+msgid "<h3>First Stage and Weak Instruments: method notes</h3>"
+msgstr "<h3>第1段階と弱操作変数：手法の注記</h3>"
+
+#: guide
+msgid "<h4>What it does</h4><p>Instruments are weak when they explain little of the endogenous regressors once the controls are removed. Weak instruments make 2SLS biased towards OLS and its standard errors and tests unreliable.</p>"
+msgstr "<h4>何をするか</h4><p>操作変数が弱いとは、統制変数を除いたあとに、内生変数をほとんど説明しないことです。操作変数が弱いと、2SLSはOLSの方向にバイアスを受け、標準誤差と検定は信頼できなくなります。</p>"
+
+#: guide
+msgid "<h4>Statistics</h4><ul>"
+msgstr "<h4>統計量</h4><ul>"
+
+#: guide
+msgid "<li><b>F (one regressor at a time)</b>: Wald test that the excluded instruments are jointly zero in the first stage, using the chosen standard errors. <b>Partial R2</b> is the share of the regressor's variation explained by the excluded instruments after the controls.</li>"
+msgstr "<li><b>F（内生変数を1つずつ）</b>：選んだ標準誤差を使って、第1段階で除外された操作変数が同時に0かを検定するWald検定。<b>偏R2</b>は、統制変数を除いたあとの内生変数の変動のうち、除外された操作変数が説明する割合です。</li>"
+
+#: guide
+msgid "<li><b>Conditional F (Sanderson-Windmeijer)</b>: with several endogenous regressors a large joint statistic can hide a regressor that is not separately identified; this F removes the other regressors first.</li>"
+msgstr "<li><b>条件付きF（Sanderson-Windmeijer）</b>：内生変数が複数あると、大きな結合統計量が、単独では識別されていない変数を隠すことがあります。このFは、先にほかの内生変数を除きます。</li>"
+
+#: guide
+msgid "<li><b>Cragg-Donald Wald F</b>: the smallest eigenvalue of the first-stage F matrix under homoskedastic errors; equals the first-stage F with one regressor.</li>"
+msgstr "<li><b>Cragg-Donald Wald F</b>：均一分散の誤差のもとでの、第1段階のF行列の最小固有値。内生変数が1つのときは、第1段階のFと一致します。</li>"
+
+#: guide
+msgid "<li><b>Kleibergen-Paap rk Wald F</b>: the analogue allowing heteroskedastic or cluster errors (shown with robust or cluster standard errors). The chi-square version tests underidentification.</li>"
+msgstr "<li><b>Kleibergen-Paap rk Wald F</b>：不均一分散やクラスター誤差を許す対応物です（頑健またはクラスター頑健な標準誤差のときに表示）。カイ2乗版は、不足識別を検定します。</li>"
+
+#: guide
+msgid "<li><b>Effective F (Montiel Olea and Pflueger)</b>: a heteroskedasticity-robust F for one endogenous regressor whose critical values do not depend on the error structure. The simplified critical values (valid for 2SLS and LIML, 5% level, bias thresholds 5, 10, 20 and 30% of the benchmark) are shown; the sharper 2SLS- and LIML-specific values are not computed.</li></ul>"
+msgstr "<li><b>有効F（Montiel Olea and Pflueger）</b>：内生変数が1つのときの、不均一分散に頑健なFで、臨界値が誤差の構造に依存しません。簡略化した臨界値（2SLSとLIMLに成り立ち、5%水準、バイアスの閾値は基準の5、10、20、30%）を示します。2SLS用、LIML用のより精密な値は計算しません。</li></ul>"
+
+#: guide
+msgid "<h4>Reduced form</h4><p>The outcome regressed on the excluded instruments and controls. If the reduced form is weak or zero, an IV estimate is not informative.</p>"
+msgstr "<h4>誘導形</h4><p>結果変数を、除外された操作変数と統制変数に回帰したものです。誘導形が弱いか0なら、IV推定値は役に立ちません。</p>"
+
+#: guide
+msgid "<h4>Limits</h4><p>Stock-Yogo critical values and weak-instrument-robust confidence sets (Anderson-Rubin, CLR) are not part of this analysis.</p>"
+msgstr "<h4>限界</h4><p>Stock-Yogoの臨界値と、弱操作変数に頑健な信頼集合（Anderson-Rubin、CLR）は、この分析には含まれません。</p>"
+
+#: guide
+msgid "<h3>Weak-Instrument-Robust Inference: method notes</h3>"
+msgstr "<h3>弱操作変数に頑健な推測：手法の注記</h3>"
+
+#: guide
+msgid "<h4>What it does</h4><p>With weak instruments the usual 2SLS t test and interval are unreliable. The tests here keep their size whatever the instrument strength. The confidence set is every coefficient value that the test does not reject.</p>"
+msgstr "<h4>何をするか</h4><p>操作変数が弱いと、通常の2SLSのt検定と区間は信頼できません。ここでの検定は、操作変数の強さによらず、有意水準を保ちます。信頼集合は、検定が棄却しない係数の値すべてです。</p>"
+
+#: guide
+msgid "<h4>Tests</h4><ul>"
+msgstr "<h4>検定</h4><ul>"
+
+#: guide
+msgid "<li><b>Anderson-Rubin (AR)</b>: tests that the instruments are uncorrelated with y - b x. Valid under weak identification and robust to which instruments are weak, but loses power when there are many instruments.</li>"
+msgstr "<li><b>Anderson-Rubin（AR）</b>：操作変数が y − b x と無相関かを検定します。弱い識別のもとでも妥当で、どの操作変数が弱いかにも頑健ですが、操作変数が多いと検出力が下がります。</li>"
+
+#: guide
+msgid "<li><b>Kleibergen (K)</b>: a score test with one degree of freedom; more powerful than AR with many instruments but can lose power at some coefficient values, producing odd sets.</li>"
+msgstr "<li><b>Kleibergen（K）</b>：自由度1のスコア検定です。操作変数が多いときはARより検出力が高いですが、係数の値によっては検出力を失い、奇妙な集合になることがあります。</li>"
+
+#: guide
+msgid "<li><b>Conditional likelihood ratio (CLR)</b>: combines AR and K; its p-value is computed conditional on the rank statistic. It is the usual recommendation with heteroskedastic or clustered errors as well, using the same conditional p-value function as an approximation.</li></ul>"
+msgstr "<li><b>条件付き尤度比（CLR）</b>：ARとKを組み合わせたもので、p値はランク統計量を条件として計算します。不均一分散やクラスター誤差でも、同じ条件付きp値の関数を近似として使うのが、通常の推奨です。</li></ul>"
+
+#: guide
+msgid "<li><b>Hypothesised coefficient</b>: the value tested in the first table.</li>"
+msgstr "<li><b>仮説の係数</b>：最初の表で検定する値。</li>"
+
+#: guide
+msgid "<li><b>Standard errors</b>: classical, robust or cluster-robust moment covariances (the small-sample option affects only the 2SLS Wald interval).</li>"
+msgstr "<li><b>標準誤差</b>：古典的、頑健、クラスター頑健のモーメントの共分散（小標本のオプションは、2SLSのWald区間にだけ影響します）。</li>"
+
+#: guide
+msgid "<li><b>Grid half-width</b>: the sets are found by evaluating the tests on a grid around the 2SLS estimate; widen the grid if a bound is shown as Inf.</li></ul>"
+msgstr "<li><b>格子の半幅</b>：集合は、2SLS推定値のまわりの格子上で検定を評価して求めます。端点がInfと表示されたら、格子を広げてください。</li></ul>"
+
+#: guide
+msgid "<h4>Limits</h4><p>One endogenous regressor only. The sets can be wide, disjoint or unbounded; that is information about weak identification, not an error. tF adjustments are not included.</p>"
+msgstr "<h4>限界</h4><p>内生変数は1つだけです。集合は、広く、離れ離れで、上限・下限がないことがありますが、それは弱い識別についての情報であり、誤りではありません。tFの調整は含まれません。</p>"
+
+#: guide
+msgid "<h3>Compare IV Estimators: method notes</h3>"
+msgstr "<h3>操作変数推定量の比較：手法の注記</h3>"
+
+#: guide
+msgid "<h4>What it does</h4><p>Estimates the same equation with OLS, 2SLS, LIML, Fuller (modified LIML) and optionally two-step GMM, with the chosen standard errors, and reports the endogenous coefficients and intervals in a table and a forest plot.</p>"
+msgstr "<h4>何をするか</h4><p>同じ式を、OLS、2SLS、LIML、Fuller（修正LIML）、任意で2段階GMMで、選んだ標準誤差を使って推定し、内生変数の係数と区間を、表とフォレストプロットで示します。</p>"
+
+#: guide
+msgid "<h4>How to read it</h4><ul><li>OLS versus IV: a large gap suggests endogeneity (or invalid or weak instruments).</li>"
+msgstr "<h4>読み方</h4><ul><li>OLSとIV：大きな差があれば、内生性（または操作変数が妥当でない、弱い）を示唆します。</li>"
+
+#: guide
+msgid "<li>2SLS versus LIML and Fuller: LIML and Fuller are less biased with many or weak instruments; a large gap warns that the instruments are weak.</li>"
+msgstr "<li>2SLSとLIML・Fuller：操作変数が多い、または弱いとき、LIMLとFullerはバイアスが小さくなります。大きな差は、操作変数が弱いという警告です。</li>"
+
+#: guide
+msgid "<li>The last column gives the overidentification test of each IV estimator where it is defined (2SLS and two-step GMM).</li></ul>"
+msgstr "<li>最後の列には、各IV推定量の過剰識別の検定が、定義されている場合に示されます（2SLSと2段階GMM）。</li></ul>"
+
+#: guide
+msgid "<h3>Binary Instrument and LATE: method notes</h3>"
+msgstr "<h3>2値の操作変数とLATE：手法の注記</h3>"
+
+#: guide
+msgid "<h4>What it does</h4><p>With a binary treatment D and a binary instrument Z, the Wald ratio (reduced form / first stage), which equals the 2SLS estimate, is the average effect for compliers if the instrument is as good as randomly assigned, affects the outcome only through the treatment, and never pushes anyone out of treatment (monotonicity).</p>"
+msgstr "<h4>何をするか</h4><p>2値の処置Dと2値の操作変数Zがあるとき、Wald比（誘導形 / 第1段階）は2SLS推定値に等しく、操作変数がランダムに割り当てられたも同然で、処置を通してしか結果変数に影響せず、誰も処置から押し出さない（単調性）なら、コンプライヤーに対する平均効果です。</p>"
+
+#: guide
+msgid "<h4>Groups</h4><ul><li><b>Always-takers</b> are treated whatever the instrument; their share is the treatment rate when the instrument is off.</li>"
+msgstr "<h4>グループ</h4><ul><li><b>オールウェイズテイカー</b>は、操作変数によらず処置を受ける人で、その割合は、操作変数がオフのときの処置率です。</li>"
+
+#: guide
+msgid "<li><b>Never-takers</b> are untreated whatever the instrument; their share is the untreated rate when the instrument is on.</li>"
+msgstr "<li><b>ネバーテイカー</b>は、操作変数によらず処置を受けない人で、その割合は、操作変数がオンのときの未処置率です。</li>"
+
+#: guide
+msgid "<li><b>Compliers</b> are treated only when the instrument is on; their share is the first-stage effect.</li></ul>"
+msgstr "<li><b>コンプライヤー</b>は、操作変数がオンのときだけ処置を受ける人で、その割合は第1段階の効果です。</li></ul>"
+
+#: guide
+msgid "<h4>Covariate means</h4><p>Always- and never-taker means are observed directly; complier means follow from the overall mean (Abadie 2003). They show whom the LATE speaks for. Controls change the reduced form, first stage and LATE, but not the shares and means.</p>"
+msgstr "<h4>共変量の平均</h4><p>オールウェイズテイカーとネバーテイカーの平均は直接観測され、コンプライヤーの平均は全体の平均から導かれます（Abadie 2003）。LATEが誰について語っているかが分かります。統制変数は、誘導形、第1段階、LATEを変えますが、割合と平均は変えません。</p>"
+
+#: guide
+msgid "<h4>Limits</h4><p>Monotonicity and the exclusion restriction cannot be tested here. A negative estimated share points to a violation.</p>"
+msgstr "<h4>限界</h4><p>単調性と除外制約は、ここでは検定できません。推定した割合が負なら、違反を示します。</p>"
+
+#: guide
+msgid "<h3>Plausibly Exogenous Instruments: method notes</h3>"
+msgstr "<h3>ほぼ外生とみなせる操作変数：手法の注記</h3>"
+
+#: guide
+msgid "<h4>What it does</h4><p>The exclusion restriction says the instruments affect the outcome only through the endogenous regressors. If each instrument instead has a direct effect g, the 2SLS coefficient shifts by a known amount per unit of g. Following Conley, Hansen and Rossi (2012) this shows how conclusions change when g is allowed to be non-zero.</p>"
+msgstr "<h4>何をするか</h4><p>除外制約は、操作変数が内生変数を通してしか結果変数に影響しない、というものです。各操作変数に直接効果gがあるとすると、2SLS係数は、gの1単位あたり決まった量だけずれます。Conley, Hansen and Rossi (2012)に従い、gが0でないことを許したときに、結論がどう変わるかを示します。</p>"
+
+#: guide
+msgid "<h4>Results</h4><ul><li><b>Tipping delta</b>: the smallest bound on the direct effects (every instrument between -delta and delta) for which the union of confidence intervals contains zero. Judge it against the size of a direct effect you think plausible.</li>"
+msgstr "<h4>結果</h4><ul><li><b>転換点のdelta</b>：信頼区間の和集合が0を含むような、直接効果の範囲（どの操作変数も−deltaからdeltaの間）の、最小の上限。あなたが妥当と考える直接効果の大きさと比べて判断してください。</li>"
+
+#: guide
+msgid "<li><b>Union of confidence intervals</b>: the union over all direct effects in the box of the confidence intervals, computed at the corners of the box with the chosen standard errors (as the Stata command plausexog does); it widens roughly linearly with delta.</li>"
+msgstr "<li><b>信頼区間の和集合</b>：範囲内のすべての直接効果にわたる信頼区間の和集合を、選んだ標準誤差で、範囲の頂点で計算します（Stataのplausexogコマンドと同じ）。deltaとともに、おおよそ線形に広がります。</li>"
+
+#: guide
+msgid "<li><b>Local-to-zero approximation</b>: direct effects are treated as normal with a given mean and standard deviation; the estimate is shifted by the implied bias and the variance is enlarged. It gives a narrower interval than the union when the prior is informative.</li></ul>"
+msgstr "<li><b>ゼロ近傍の近似</b>：直接効果を、与えた平均と標準偏差の正規分布に従うものとして扱い、推定値をそれに対応するバイアスだけずらし、分散を大きくします。事前分布に情報があるときは、和集合より狭い区間になります。</li></ul>"
+
+#: guide
+msgid "<h4>Limits</h4><p>Normal critical values are used. All excluded instruments share the same bound; one endogenous regressor is the usual case but several are reported separately.</p>"
+msgstr "<h4>限界</h4><p>正規分布の臨界値を使います。除外されたすべての操作変数が同じ上限を共有します。内生変数が1つの場合が通常ですが、複数あるときは別々に報告します。</p>"
+
+#: guide
+msgid "<h3>Overidentification and Endogeneity: method notes</h3>"
+msgstr "<h3>過剰識別と内生性：手法の注記</h3>"
+
+#: guide
+msgid "<h4>What it does</h4><ul>"
+msgstr "<h4>何をするか</h4><ul>"
+
+#: guide
+msgid "<li><b>Sargan / Hansen J</b>: with more instruments than endogenous regressors, tests that all instruments are valid. Sargan under classical errors, Hansen J (robust to heteroskedasticity or clusters) otherwise.</li>"
+msgstr "<li><b>Sargan / Hansen J</b>：操作変数が内生変数より多いとき、すべての操作変数が妥当かを検定します。古典的な誤差ではSargan、それ以外（不均一分散やクラスターに頑健）ではHansen Jです。</li>"
+
+#: guide
+msgid "<li><b>C test (difference in Hansen)</b>: tests the instruments listed under Instruments to test (they are used as instruments as well) while assuming the others are valid. It needs enough remaining instruments to identify the model.</li>"
+msgstr "<li><b>C検定（Hansenの差）</b>：「検定する操作変数」に入れた操作変数（それらも操作変数として使われます）を、ほかの操作変数が妥当だと仮定して検定します。モデルを識別するのに、残りの操作変数が足りている必要があります。</li>"
+
+#: guide
+msgid "<li><b>Endogeneity test</b>: compares the model that treats the chosen regressors as endogenous with one that treats them as exogenous. Rejection says OLS and IV differ systematically. It is the heteroskedasticity-robust version of the Durbin-Wu-Hausman test.</li>"
+msgstr "<li><b>内生性の検定</b>：選んだ変数を内生として扱うモデルと、外生として扱うモデルを比べます。棄却は、OLSとIVが系統的に異なることを意味します。Durbin-Wu-Hausman検定の、不均一分散に頑健な版です。</li>"
+
+#: guide
+msgid "<li><b>Drop each instrument in turn</b>: a C test per instrument, useful to spot a single suspect instrument.</li></ul>"
+msgstr "<li><b>操作変数を1つずつ外す</b>：操作変数ごとのC検定で、疑わしい操作変数が1つだけのときに見つけるのに役立ちます。</li></ul>"
+
+#: guide
+msgid "<h4>How to read the results</h4><p>All tests are chi-square tests built as differences of Hansen J statistics and so are never negative. They need the remaining instruments to be valid; a rejection says something is wrong, not which instrument. A test that does not reject is weak evidence of validity, because these tests have low power when the instruments are weak.</p>"
+msgstr "<h4>結果の読み方</h4><p>すべての検定は、Hansen Jの統計量の差として作ったカイ2乗検定なので、負にはなりません。残りの操作変数が妥当であることが必要で、棄却は何かがおかしいことを示しますが、どの操作変数かは分かりません。棄却されなくても、妥当性の弱い証拠にしかなりません。操作変数が弱いと、これらの検定は検出力が低いからです。</p>"
+
+#: guide
+msgid "<h3>Marginal Treatment Effects: method notes</h3>"
+msgstr "<h3>限界処置効果：手法の注記</h3>"
+
+#: guide
+msgid "<h4>The model</h4><p>The treatment is taken when the propensity score P(Z, X) exceeds an unobserved resistance U uniformly distributed on (0, 1). The marginal treatment effect MTE(x, u) is the average effect for people with covariates x and resistance u. Under the instrument assumptions it is the derivative of the mean outcome with respect to the propensity score (local instrumental variables). Following the Stata command mtefe, the mean outcome is modelled as E[Y | X, P = p] = X b0 + p X (b1 - b0) + K(p), K(p) a polynomial in p from the power 2 to the power L + 1, so that MTE(x, u) = x (b1 - b0) + k(u) is a polynomial of degree L in u that is the same for all x (separability).</p>"
+msgstr "<h4>モデル</h4><p>傾向スコアP(Z, X)が、(0, 1)の一様分布に従う観測されない抵抗Uを超えると、処置を受けます。限界処置効果MTE(x, u)は、共変量x、抵抗uを持つ人々の平均効果です。操作変数の仮定のもとでは、平均結果変数を傾向スコアで微分したものです（局所操作変数法）。Stataのコマンドmtefeに従い、平均結果変数を E[Y | X, P = p] = X b0 + p X (b1 − b0) + K(p) とモデル化します。K(p)は、pの2乗からL + 1乗までの多項式で、MTE(x, u) = x (b1 − b0) + k(u) は、すべてのxで共通のuのL次多項式になります（分離可能性）。</p>"
+
+#: guide
+msgid "<h4>Parameters</h4><ul><li><b>ATE</b>: the average of the MTE over u from 0.01 to 0.99 at the mean of the covariates. <b>ATT</b> and <b>ATUT</b>: averages with weights Pr(P &gt; u) / E[P] and Pr(P &le; u) / (1 - E[P]) at the mean of the covariates among the treated and the untreated (weights p and 1 - p).</li>"
+msgstr "<h4>パラメータ</h4><ul><li><b>ATE</b>：共変量の平均でのMTEを、uが0.01から0.99にわたって平均したもの。<b>ATT</b>と<b>ATUT</b>：処置を受けた人、受けなかった人での共変量の平均で、重みPr(P &gt; u) / E[P]とPr(P &le; u) / (1 − E[P])を使った平均です（重みはpと1 − p）。</li>"
+
+#: guide
+msgid "<li><b>2SLS</b> is shown for comparison: it is a weighted average of the marginal effects, with weights that depend on the instruments, and generally differs from the ATE.</li></ul>"
+msgstr "<li><b>2SLS</b>は比較のために示します。操作変数に依存する重みでの限界効果の加重平均で、一般にATEとは異なります。</li></ul>"
+
+#: guide
+msgid "<h4>Inference</h4><p>A bootstrap of units (or of clusters) repeats the first stage and the second stage; standard errors and normal intervals come from it. The tests are Wald tests with the bootstrap covariance matrix: essential heterogeneity (the coefficients of the polynomial K(p)) and observed heterogeneity (the covariates in b1 - b0). A flat MTE means that all parameters coincide with the 2SLS estimate.</p>"
+msgstr "<h4>推測</h4><p>個体（またはクラスター）のブートストラップで、第1段階と第2段階を繰り返し、標準誤差と正規近似の区間を求めます。検定は、ブートストラップの共分散行列を使ったWald検定で、本質的な異質性（多項式K(p)の係数）と、観測された異質性（b1 − b0の共変量）を調べます。MTEが平らなら、すべてのパラメータが2SLS推定値と一致します。</p>"
+
+#: guide
+msgid "<h4>Limits</h4><p>The MTE is identified only over the range of the propensity score; outside the range the curve extrapolates the polynomial (dashed in the plot), and the ATE, ATT and ATUT rely on that extrapolation when the instruments are not strong enough to push the scores close to 0 and 1. Higher degrees are more flexible and less precise. Use strong, valid instruments with a continuous component; the method does not test their validity. Binary treatment only; no sampling weights. The point estimates are those of mtefe for the polynomial model (probit first stage by default); bootstrap standard errors differ from its robust ones, which ignore the first stage.</p>"
+msgstr "<h4>限界</h4><p>MTEは、傾向スコアの範囲でのみ識別されます。範囲の外では、曲線は多項式を外挿したもの（プロットの破線）で、操作変数がスコアを0や1の近くまで動かせるほど強くないと、ATE、ATT、ATUTはその外挿に頼ります。次数が高いほど柔軟ですが、精度は下がります。連続の成分を持つ、強く妥当な操作変数を使ってください。この方法は、妥当性を検定しません。2値の処置のみで、標本の重みは使えません。点推定値は、多項式モデル（既定は第1段階がプロビット）でのmtefeと同じで、ブートストラップ標準誤差は、第1段階を無視するmtefeの頑健標準誤差とは異なります。</p>"
+
+#: guide
+msgid "<h3>Shift-Share (Bartik) IV: method notes</h3>"
+msgstr "<h3>シフトシェア（Bartik）操作変数：手法の注記</h3>"
+
+#: guide
+msgid "<h4>What it does</h4><p>A shift-share instrument combines sector-level shocks g(k) with the exposure shares s(l,k) of each region l: z(l) = sum over k of s(l,k) g(k). The coefficient is estimated by two-stage least squares with z as the instrument for the endogenous regressor, with the controls (and the weights) in both stages. Identification comes either from the exogeneity of the shares (Goldsmith-Pinkham, Sorkin and Swift, 2020) or from the quasi-random assignment of the shocks (Borusyak, Hull and Jaravel, 2022).</p>"
+msgstr "<h4>何をするか</h4><p>シフトシェア操作変数は、部門レベルのショックg(k)と、各地域lの曝露シェアs(l,k)を組み合わせます：z(l) = kにわたる s(l,k) g(k) の和。係数は、zを内生変数の操作変数とし、統制変数（と重み）を両方の段階に入れた2段階最小二乗法で推定します。識別は、シェアの外生性（Goldsmith-Pinkham, Sorkin and Swift, 2020）か、ショックの準ランダムな割り当て（Borusyak, Hull and Jaravel, 2022）のどちらかから得られます。</p>"
+
+#: guide
+msgid "<h4>Standard errors</h4><ul>"
+msgstr "<h4>標準誤差</h4><ul>"
+
+#: guide
+msgid "<li><b>Homoskedastic, robust, region cluster</b>: treat regions (or clusters of regions) as independent. Regions that load on the same sectors share the same shocks, so their errors are correlated and these standard errors are typically too small.</li>"
+msgstr "<li><b>均一分散、頑健、地域のクラスター</b>：地域（または地域のクラスター）を独立とみなします。同じ部門に曝露した地域は同じショックを共有するので、誤差が相関し、これらの標準誤差は通常、小さすぎます。</li>"
+
+#: guide
+msgid "<li><b>AKM</b> (Adao, Kolesar and Morales, 2019): the variance is built from sums over sectors of the share-weighted residuals, so it allows the errors of regions with similar exposure to be correlated. Use it for inference. If you give a <b>sector cluster</b> (for example a broader industry group), the sums are taken over the groups, which also allows the shock errors of related sectors to be correlated.</li>"
+msgstr "<li><b>AKM</b>（Adao, Kolesar and Morales, 2019）：シェアで重みづけした残差の、部門にわたる和から分散を作るので、曝露が似た地域の誤差が相関することを許します。推測にはこれを使います。<b>部門のクラスター</b>（例：より広い産業グループ）を指定すると、和はグループにわたってとられ、関連する部門のショックの誤差が相関することも許します。</li>"
+
+#: guide
+msgid "<li><b>AKM0</b>: the confidence set that imposes the null value of the coefficient in the variance; it has better coverage when the instrument is weak and can be unbounded.</li></ul>"
+msgstr "<li><b>AKM0</b>：分散に係数の帰無値を課した信頼集合です。操作変数が弱いときに被覆率が高くなりますが、上限・下限がないこともあります。</li></ul>"
+
+#: guide
+msgid "<li><b>Control for the sum of the shares</b>: when shares do not add up to one (or to the same number) the instrument also moves with the total exposure; Borusyak et al. recommend controlling for it.</li>"
+msgstr "<li><b>シェアの合計を統制する</b>：シェアの合計が1（または同じ数）にならないと、操作変数は総曝露量にも連動します。Borusyak et al.は、それを統制することを勧めています。</li>"
+
+#: guide
+msgid "<li><b>Value of the coefficient under the null</b>: the p-values test this value (default 0); AKM0 imposes it.</li>"
+msgstr "<li><b>帰無仮説での係数の値</b>：p値はこの値（既定は0）を検定します。AKM0はこれを課します。</li>"
+
+#: guide
+msgid "<li><b>First stage and reduced form</b>: the regressions of the endogenous regressor and of the outcome on the instrument, with robust and AKM standard errors; F (AKM) is the squared t statistic of the first stage with the AKM s.e.</li></ul>"
+msgstr "<li><b>第1段階と誘導形</b>：内生変数と結果変数を操作変数に回帰したもので、頑健標準誤差とAKM標準誤差を併記します。F（AKM）は、第1段階のt統計量（AKM標準誤差を使用）の2乗です。</li></ul>"
+
+#: guide
+msgid "<li>Compare the AKM s.e. with the robust s.e.: a much larger AKM s.e. means the shift-share structure matters.</li>"
+msgstr "<li>AKM標準誤差と頑健標準誤差を比べてください。AKM標準誤差がずっと大きければ、シフトシェアの構造が効いています。</li>"
+
+#: guide
+msgid "<li>The <b>effective number of sectors</b> is the inverse Herfindahl index of the sector exposure weights. Few effective sectors (say below 20) means the asymptotic approximations may be poor.</li></ul>"
+msgstr "<li><b>部門の有効な数</b>は、部門の曝露の重みの、逆ハーフィンダール指数です。有効な部門が少ない（20未満など）と、漸近近似がよくないことがあります。</li></ul>"
+
+#: guide
+msgid "<h4>Limits</h4><p>One endogenous regressor and one shift-share instrument. Sector-level shocks must be exogenous (or the shares must be); the module does not test this. Results equal the R package ShiftShareSE and the Stata command ivreg_ss.</p>"
+msgstr "<h4>限界</h4><p>内生変数1つとシフトシェア操作変数1つのみです。部門レベルのショックが外生（またはシェアが外生）である必要があり、モジュールはこれを検定しません。結果は、RパッケージShiftShareSEとStataのコマンドivreg_ssと一致します。</p>"
+
+#: guide
+msgid "Dataset"
+msgstr "データセット"
+
+#: guide
+msgid "Field"
+msgstr "項目"
+
+#: guide
+msgid "Set to"
+msgstr "設定値"
+
+#: guide
+msgid "Binary treatment"
+msgstr "2値の処置"
+
+#: guide
+msgid "Binary instrument"
+msgstr "2値の操作変数"
+
+#: guide
+msgid "Covariates to compare"
+msgstr "比べる共変量"
+
+#: guide
+msgid "Instruments to test"
+msgstr "検定する操作変数"
+
+#: guide
+msgid "Instruments"
+msgstr "操作変数"
+
+#: guide
+msgid "Covariates"
+msgstr "共変量"
+
+#: guide
+msgid "Degree of the polynomial"
+msgstr "多項式の次数"
+
+#: guide
+msgid "First stage"
+msgstr "第1段階"
+
+#: guide
+msgid "Exposure share"
+msgstr "曝露シェア"
+
+#: guide
+msgid "Shock"
+msgstr "ショック"
+
+#: guide
+msgid "Controls"
+msgstr "統制変数"
+
+#: guide
+msgid "Region cluster"
+msgstr "地域のクラスター"
+
+#: guide
+msgid "Sector cluster"
+msgstr "部門のクラスター"
+
+#: guide
+msgid "<p><i>Open the sample data from File &gt; Open &gt; Data Library &gt; Instrumental Variables Family; the library lists each data set by the bold name below.</i></p>"
+msgstr "<p><i>サンプルデータは、ファイル ＞ 開く ＞ データライブラリ ＞ Instrumental Variables Family から開きます。ライブラリでは、各データセットが下の太字の名前で並んでいます。</i></p>"
+

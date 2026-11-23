@@ -1,3 +1,4 @@
+if (!exists("xl", mode = "function")) xl <- function(text) text   # translator; defined in common.R inside the module
 # Instrumental-variable estimation engine: OLS, 2SLS, LIML, Fuller, k-class and two-step GMM,
 # with classical, robust (HC1), cluster and two-way cluster variance estimators.
 # Base R only; nothing here depends on jamovi, so it can be tested from a plain R session.
@@ -35,25 +36,25 @@ iv_demean <- function(M, fes, w = NULL, tol = 1e-10, maxit = 5000) {
 
 # Build the estimation sample from a data frame. Rows with a missing value in any used variable are dropped.
 iv_prepare <- function(data, y, endog, instr, exog = NULL, absorb = NULL, cluster = NULL, weights = NULL, extra = NULL) {
-    if (length(endog) < 1) stop("Select at least one endogenous regressor.", call. = FALSE)
+    if (length(endog) < 1) stop(xl("Select at least one endogenous regressor."), call. = FALSE)
     if (length(instr) < length(endog))
-        stop(sprintf("The model is underidentified: %d endogenous regressor(s) but only %d excluded instrument(s).",
+        stop(sprintf(xl("The model is underidentified: %d endogenous regressor(s) but only %d excluded instrument(s)."),
                      length(endog), length(instr)), call. = FALSE)
     if (any(duplicated(c(y, endog, instr, exog))))
-        stop("A variable appears in more than one role (outcome, endogenous, instrument, control).", call. = FALSE)
+        stop(xl("A variable appears in more than one role (outcome, endogenous, instrument, control)."), call. = FALSE)
     used <- unique(c(y, endog, instr, exog, absorb, cluster, weights, extra))
     keep <- stats::complete.cases(data[, used, drop = FALSE])
     for (v in c(y, endog, instr, weights, extra)) keep <- keep & is.finite(iv_num(data[[v]]))
     n_drop <- sum(!keep)
     d <- data[keep, , drop = FALSE]
-    if (nrow(d) < 10) stop("Fewer than 10 complete observations.", call. = FALSE)
+    if (nrow(d) < 10) stop(xl("Fewer than 10 complete observations."), call. = FALSE)
     n <- nrow(d)
     yv <- iv_num(d[[y]])
     X1 <- matrix(vapply(endog, function(v) iv_num(d[[v]]), numeric(n)), n, dimnames = list(NULL, endog))
     Zx <- matrix(vapply(instr, function(v) iv_num(d[[v]]), numeric(n)), n, dimnames = list(NULL, instr))
     W <- iv_design(d, exog)
     w <- if (!is.null(weights)) iv_num(d[[weights]]) else rep(1, n)
-    if (any(w <= 0)) stop("Weights must be positive.", call. = FALSE)
+    if (any(w <= 0)) stop(xl("Weights must be positive."), call. = FALSE)
     fes <- lapply(absorb, function(a) as.character(d[[a]]))
     names(fes) <- absorb
     cl <- if (length(cluster)) lapply(cluster, function(a) as.character(d[[a]])) else NULL
@@ -127,16 +128,16 @@ iv_vcov <- function(fit, mm, pp, vce, small = TRUE, extra_df = 0L) {
         out$df <- if (small) N - K else Inf
     } else {
         ncl <- length(pp$cl)
-        if (ncl < 1) stop("Select a cluster variable for cluster-robust standard errors.", call. = FALSE)
+        if (ncl < 1) stop(xl("Select a cluster variable for cluster-robust standard errors."), call. = FALSE)
         S <- fit$Xk * fit$u
         raw <- function(g) {
-            if (length(unique(g)) < 2) stop("A cluster variable needs at least two clusters.", call. = FALSE)
+            if (length(unique(g)) < 2) stop(xl("A cluster variable needs at least two clusters."), call. = FALSE)
             Ainv %*% crossprod(rowsum(S, g)) %*% Ainv
         }
         G1 <- length(unique(pp$cl[[1]]))
         V <- raw(pp$cl[[1]]); G <- G1
         if (vce == "cluster2") {
-            if (ncl < 2) stop("Two-way clustering needs two cluster variables.", call. = FALSE)
+            if (ncl < 2) stop(xl("Two-way clustering needs two cluster variables."), call. = FALSE)
             V <- V + raw(pp$cl[[2]]) - raw(interaction(pp$cl[[1]], pp$cl[[2]], drop = TRUE))
             G <- min(G1, length(unique(pp$cl[[2]])))
         }
@@ -165,10 +166,10 @@ iv_fit <- function(pp, method = c("2sls", "liml", "fuller", "kclass", "gmm", "ol
     mm <- iv_matrices(pp)
     N <- length(mm$y)
     X <- mm$X; Z <- mm$Z
-    if (qr(Z, tol = 1e-10)$rank < ncol(Z)) stop("The instruments and controls are perfectly collinear.", call. = FALSE)
-    if (qr(X, tol = 1e-10)$rank < ncol(X)) stop("The regressors are perfectly collinear.", call. = FALSE)
+    if (qr(Z, tol = 1e-10)$rank < ncol(Z)) stop(xl("The instruments and controls are perfectly collinear."), call. = FALSE)
+    if (qr(X, tol = 1e-10)$rank < ncol(X)) stop(xl("The regressors are perfectly collinear."), call. = FALSE)
     if (qr(cbind(iv_qr_fit(Z, mm$X1), mm$W), tol = 1e-8)$rank < ncol(mm$X1) + ncol(mm$W))
-        stop("The instruments do not identify the endogenous regressors (the first stage has deficient rank).", call. = FALSE)
+        stop(xl("The instruments do not identify the endogenous regressors (the first stage has deficient rank)."), call. = FALSE)
     efd <- iv_fe_df(pp)
     k <- switch(method, ols = 0, `2sls` = 1, gmm = 1, kclass = kvalue, liml = iv_liml_k(mm),
                 fuller = iv_liml_k(mm) - alpha / (N - ncol(Z)))
@@ -178,9 +179,9 @@ iv_fit <- function(pp, method = c("2sls", "liml", "fuller", "kclass", "gmm", "ol
     nov <- ncol(pp$Z1) - ncol(pp$X1)
     J <- NULL
     if (method == "gmm") {
-        if (vce == "classical") stop("Two-step GMM needs a robust or cluster-robust variance estimator.", call. = FALSE)
+        if (vce == "classical") stop(xl("Two-step GMM needs a robust or cluster-robust variance estimator."), call. = FALSE)
         if (vce %in% c("cluster", "cluster2") && vc$G <= ncol(Z))
-            stop("Two-step GMM needs more clusters than instruments (including controls).", call. = FALSE)
+            stop(xl("Two-step GMM needs more clusters than instruments (including controls)."), call. = FALSE)
         Wg <- solve(iv_moment_cov(Z, fit$u, pp, vce))
         XZ <- crossprod(X, Z) / N
         Vb <- solve(XZ %*% Wg %*% t(XZ)) / N
@@ -216,7 +217,7 @@ iv_coef_table <- function(res, level = 95) {
     q <- if (is.finite(df)) stats::qt(1 - (1 - level / 100) / 2, df) else stats::qnorm(1 - (1 - level / 100) / 2)
     data.frame(term = names(res$beta), estimate = unname(res$beta), se = unname(res$se), stat = unname(stat),
                p = unname(p), lo = unname(res$beta - q * res$se), hi = unname(res$beta + q * res$se),
-               type = ifelse(names(res$beta) %in% res$endog, "Endogenous", "Control"), stringsAsFactors = FALSE)
+               type = ifelse(names(res$beta) %in% res$endog, xl("Endogenous"), xl("Control")), stringsAsFactors = FALSE)
 }
 
 # First-stage regression of one endogenous regressor on the excluded instruments and controls,

@@ -1,3 +1,4 @@
+if (!exists("xl", mode = "function")) xl <- function(text) text   # translator; defined in common.R inside the module
 # Weak-instrument-robust inference for one endogenous regressor: Anderson-Rubin (AR), Kleibergen (K) and the
 # conditional likelihood ratio (CLR) tests, with homoskedastic, heteroskedasticity-robust and cluster-robust
 # moment covariances, and confidence sets obtained by inverting the tests.
@@ -5,7 +6,7 @@
 
 iv_ar_setup <- function(pp, res, vce = res$vce) {
     if (length(res$endog) != 1)
-        stop("The weak-instrument-robust tests are available for one endogenous regressor.", call. = FALSE)
+        stop(xl("The weak-instrument-robust tests are available for one endogenous regressor."), call. = FALSE)
     mm <- res$mm
     pw <- function(M) if (ncol(mm$W)) M - iv_qr_fit(mm$W, M) else M
     yt <- drop(pw(matrix(mm$y, ncol = 1))); xt <- drop(pw(mm$X1)); Zt <- pw(mm$Z1)
@@ -102,5 +103,5 @@ iv_cset <- function(pfun, grid, alpha = 0.05) {
 iv_cset_text <- function(cs, d = 3) {
     if (nrow(cs) == 0) return("empty")
     f <- function(x) if (is.infinite(x)) (if (x < 0) "-Inf" else "Inf") else formatC(x, format = "f", digits = d, drop0trailing = TRUE)
-    paste(sprintf("[%s, %s]", vapply(cs$lo, f, ""), vapply(cs$hi, f, "")), collapse = " U ")
+    paste(sprintf("[%s, %s]", vapply(cs$lo, f, ""), vapply(cs$hi, f, "")), collapse = xl(" U "))
 }
