@@ -18,9 +18,7 @@ ivweakOptions <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
             nullValue = 0,
             level = 95,
             gridWidth = 30,
-            plot = TRUE,
-            showHelp = FALSE,
-            showGuide = FALSE, ...) {
+            plot = TRUE, ...) {
 
             super$initialize(
                 package="ivfamily",
@@ -105,14 +103,6 @@ ivweakOptions <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
                 "plot",
                 plot,
                 default=TRUE)
-            private$..showHelp <- jmvcore::OptionBool$new(
-                "showHelp",
-                showHelp,
-                default=FALSE)
-            private$..showGuide <- jmvcore::OptionBool$new(
-                "showGuide",
-                showGuide,
-                default=FALSE)
 
             self$.addOption(private$..outcome)
             self$.addOption(private$..endog)
@@ -127,8 +117,6 @@ ivweakOptions <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
             self$.addOption(private$..level)
             self$.addOption(private$..gridWidth)
             self$.addOption(private$..plot)
-            self$.addOption(private$..showHelp)
-            self$.addOption(private$..showGuide)
         }),
     active = list(
         outcome = function() private$..outcome$value,
@@ -143,9 +131,7 @@ ivweakOptions <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
         nullValue = function() private$..nullValue$value,
         level = function() private$..level$value,
         gridWidth = function() private$..gridWidth$value,
-        plot = function() private$..plot$value,
-        showHelp = function() private$..showHelp$value,
-        showGuide = function() private$..showGuide$value),
+        plot = function() private$..plot$value),
     private = list(
         ..outcome = NA,
         ..endog = NA,
@@ -159,17 +145,13 @@ ivweakOptions <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
         ..nullValue = NA,
         ..level = NA,
         ..gridWidth = NA,
-        ..plot = NA,
-        ..showHelp = NA,
-        ..showGuide = NA)
+        ..plot = NA)
 )
 
 ivweakResults <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
     "ivweakResults",
     inherit = jmvcore::Group,
     active = list(
-        guide = function() private$.items[["guide"]],
-        helpText = function() private$.items[["helpText"]],
         notes = function() private$.items[["notes"]],
         tests = function() private$.items[["tests"]],
         csets = function() private$.items[["csets"]],
@@ -183,23 +165,13 @@ ivweakResults <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
                 title="Weak-Instrument-Robust Inference")
             self$add(jmvcore::Html$new(
                 options=options,
-                name="guide",
-                title="Data and setup guide",
-                visible="(showGuide)"))
-            self$add(jmvcore::Html$new(
-                options=options,
-                name="helpText",
-                title="Method notes",
-                visible="(showHelp)"))
-            self$add(jmvcore::Html$new(
-                options=options,
                 name="notes",
                 title="Notes",
                 visible=TRUE))
             self$add(jmvcore::Table$new(
                 options=options,
                 name="tests",
-                title="Tests of the hypothesised coefficient",
+                title="Tests of the Hypothesised Coefficient",
                 visible=TRUE,
                 clearWith=list(
                     "outcome",
@@ -233,7 +205,7 @@ ivweakResults <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
             self$add(jmvcore::Table$new(
                 options=options,
                 name="csets",
-                title="Confidence sets",
+                title="Confidence Sets",
                 visible=TRUE,
                 clearWith=list(
                     "outcome",
@@ -259,7 +231,7 @@ ivweakResults <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
             self$add(jmvcore::Image$new(
                 options=options,
                 name="pPlot",
-                title="P-values of the tests against the coefficient",
+                title="P-values of the Tests against the Coefficient",
                 width=640,
                 height=420,
                 renderFun=".plotP",
@@ -275,7 +247,9 @@ ivweakResults <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
                     "vce",
                     "small",
                     "level",
-                    "gridWidth")))}))
+                    "gridWidth",
+                    "nullValue",
+                    "plot")))}))
 
 ivweakBase <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
     "ivweakBase",
@@ -285,7 +259,7 @@ ivweakBase <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
             super$initialize(
                 package = "ivfamily",
                 name = "ivweak",
-                version = c(0,1,0),
+                version = c(1,0,0),
                 options = options,
                 results = ivweakResults$new(options=options),
                 data = data,
@@ -315,12 +289,8 @@ ivweakBase <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
 #' @param level .
 #' @param gridWidth .
 #' @param plot .
-#' @param showHelp .
-#' @param showGuide .
 #' @return A results object containing:
 #' \tabular{llllll}{
-#'   \code{results$guide} \tab \tab \tab \tab \tab a html \cr
-#'   \code{results$helpText} \tab \tab \tab \tab \tab a html \cr
 #'   \code{results$notes} \tab \tab \tab \tab \tab a html \cr
 #'   \code{results$tests} \tab \tab \tab \tab \tab a table \cr
 #'   \code{results$csets} \tab \tab \tab \tab \tab a table \cr
@@ -348,9 +318,7 @@ ivweak <- function(
     nullValue = 0,
     level = 95,
     gridWidth = 30,
-    plot = TRUE,
-    showHelp = FALSE,
-    showGuide = FALSE) {
+    plot = TRUE) {
 
     if ( ! requireNamespace("jmvcore", quietly=TRUE))
         stop("ivweak requires jmvcore to be installed (restart may be required)")
@@ -387,9 +355,7 @@ ivweak <- function(
         nullValue = nullValue,
         level = level,
         gridWidth = gridWidth,
-        plot = plot,
-        showHelp = showHelp,
-        showGuide = showGuide)
+        plot = plot)
 
     analysis <- ivweakClass$new(
         options = options,

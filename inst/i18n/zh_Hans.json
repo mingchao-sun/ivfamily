@@ -8,14 +8,11 @@
                 "lang": "zh_Hans",
                 "plural_forms": "nplurals=2; plural=(n!=1);"
             },
-            "Direct effect of each instrument lies in": [
-                "各工具变量的直接效应位于以下范围内"
-            ],
-            "Union of confidence intervals for direct effects in": [
-                "直接效应在该范围内时的置信区间并集"
-            ],
             "254,654 mothers (Fertility, AER package): outcome weeks, binary treatment morekids, binary instrument samesex, covariates age, boy1, afam, hispanic, other. Use for Binary Instrument and LATE.": [
                 "254,654 位母亲（Fertility，AER 包）：结果变量 weeks，二元处理 morekids，二元工具变量 samesex，协变量 age、boy1、afam、hispanic、other。用于“二元工具变量与 LATE”。"
+            ],
+            "2SLS": [
+                "2SLS"
             ],
             "2SLS estimate": [
                 "2SLS 估计值"
@@ -29,13 +26,13 @@
             "48 US states in 1995 (CigarettesSW, AER package). Outcome lq (log packs per capita), endogenous regressor lp (log real price), control li (log real income), instruments tdiff (real sales tax) and tax_r (real cigarette excise tax).": [
                 "1995 年美国 48 个州（CigarettesSW，AER 包）。结果变量 lq（人均销量对数），内生变量 lp（实际价格对数），控制变量 li（实际收入对数），工具变量 tdiff（实际销售税）和 tax_r（实际卷烟消费税）。"
             ],
-            "Absorbed fixed effects": [
+            "Absorbed Fixed Effects": [
                 "吸收的固定效应"
             ],
-            "Absorbed fixed effects (max 2)": [
+            "Absorbed Fixed Effects (max 2)": [
                 "吸收的固定效应（最多 2 个）"
             ],
-            "Absorbed fixed effects (up to two)": [
+            "Absorbed Fixed Effects (up to two)": [
                 "吸收的固定效应（最多两个）"
             ],
             "Adjusted estimate": [
@@ -47,32 +44,29 @@
             "Always-takers": [
                 "始终接受者（always-takers）"
             ],
-            "Binary instrument (0/1)": [
+            "Binary Instrument (0/1)": [
                 "二元工具变量（0/1）"
             ],
             "Binary Instrument and LATE": [
                 "二元工具变量与 LATE"
             ],
-            "Binary treatment (0/1)": [
+            "Binary Treatment (0/1)": [
                 "二元处理（0/1）"
             ],
-            "Bootstrap samples": [
+            "Bootstrap Samples": [
                 "自助法样本数"
             ],
-            "Bounds of the union interval against delta": [
+            "Bounds of the Union Interval against Delta": [
                 "并集区间的端点随 delta 的变化"
             ],
-            "C test dropping each excluded instrument in turn": [
+            "C Test Dropping Each Excluded Instrument in Turn": [
                 "逐个去掉被排除的工具变量后的 C 检验"
             ],
             "Chi-square": [
                 "卡方"
             ],
-            "CI lower": [
-                "置信区间下限"
-            ],
-            "CI upper": [
-                "置信区间上限"
+            "Cigarette demand (Stock and Watson)": [
+                "香烟需求（Stock and Watson）"
             ],
             "Classical": [
                 "经典"
@@ -80,16 +74,16 @@
             "Cluster (optional)": [
                 "聚类（可选）"
             ],
-            "Cluster variable": [
+            "Cluster Variable": [
                 "聚类变量"
             ],
-            "Cluster variables": [
+            "Cluster Variables": [
                 "聚类变量"
             ],
-            "Cluster variables (max 2)": [
+            "Cluster Variables (max 2)": [
                 "聚类变量（最多 2 个）"
             ],
-            "Cluster variables (up to two)": [
+            "Cluster Variables (up to two)": [
                 "聚类变量（最多两个）"
             ],
             "Cluster-robust": [
@@ -98,10 +92,13 @@
             "Coefficient": [
                 "系数"
             ],
+            "College distance and wages": [
+                "大学距离与工资"
+            ],
             "Compare IV Estimators": [
                 "比较工具变量估计量"
             ],
-            "Compliance groups": [
+            "Compliance Groups": [
                 "依从分组"
             ],
             "Compliers": [
@@ -119,16 +116,16 @@
             "Conditional F (Sanderson-Windmeijer)": [
                 "条件 F（Sanderson-Windmeijer）"
             ],
-            "Confidence level (%)": [
+            "Confidence Level (%)": [
                 "置信水平（%）"
             ],
-            "Confidence sets": [
+            "Confidence Sets": [
                 "置信集"
             ],
             "Contains zero": [
                 "包含零"
             ],
-            "Control for the sum of the shares": [
+            "Control for the Sum of the Shares": [
                 "控制份额之和"
             ],
             "Controls (region level)": [
@@ -137,52 +134,64 @@
             "Covariate": [
                 "协变量"
             ],
-            "Covariate means by compliance group": [
+            "Covariate Means by Compliance Group": [
                 "各依从分组的协变量均值"
             ],
             "Covariates (optional)": [
                 "协变量（可选）"
             ],
-            "Covariates to compare across groups": [
+            "Covariates to Compare Across Groups": [
                 "要在各组之间比较的协变量"
             ],
-            "Data and setup guide": [
-                "数据与设置指南"
-            ],
-            "Degree of the polynomial in the marginal treatment effect": [
+            "Degree of the Polynomial in the Marginal Treatment Effect": [
                 "边际处理效应的多项式次数"
             ],
-            "delta (direct effect in [-delta, delta])": [
-                "delta（直接效应落在 [−delta, delta] 内）"
+            "delta": [
+                "delta"
+            ],
+            "Delta (Direct Effect Within ±delta)": [
+                "delta（直接效应在 ±delta 范围内）"
+            ],
+            "df": [
+                "df"
+            ],
+            "df1": [
+                "df1"
+            ],
+            "df2": [
+                "df2"
             ],
             "Diagnostics": [
                 "诊断"
             ],
-            "Direct effects": [
+            "Direct Effect of Each Instrument Within ±Delta": [
+                "每个工具变量的直接效应在 ±delta 范围内"
+            ],
+            "Direct Effects": [
                 "直接效应"
             ],
-            "Drop each instrument in turn": [
+            "Drop Each Instrument in Turn": [
                 "逐个去掉工具变量"
             ],
-            "Endogeneity test (C test)": [
+            "Endogeneity Test (C test)": [
                 "内生性检验（C 检验）"
             ],
             "Endogenous regressor": [
                 "内生变量"
             ],
-            "Endogenous regressor (region level)": [
+            "Endogenous Regressor (region level)": [
                 "内生变量（地区层面）"
             ],
-            "Endogenous regressors": [
+            "Endogenous Regressors": [
                 "内生变量"
             ],
             "Estimate": [
                 "估计值"
             ],
-            "Estimates of the endogenous regressors": [
+            "Estimates of the Endogenous Regressors": [
                 "内生变量的估计值"
             ],
-            "Estimates with confidence intervals": [
+            "Estimates with Confidence Intervals": [
                 "估计值与置信区间"
             ],
             "Estimation": [
@@ -194,13 +203,13 @@
             "Estimators": [
                 "估计量"
             ],
-            "Excluded instruments": [
+            "Excluded Instruments": [
                 "被排除的工具变量"
             ],
-            "Exogenous controls": [
+            "Exogenous Controls": [
                 "外生控制变量"
             ],
-            "Exposure share (region by sector)": [
+            "Exposure Share (region by sector)": [
                 "暴露份额（地区 × 部门）"
             ],
             "Exposure-robust standard errors (Adao, Kolesar and Morales)": [
@@ -209,37 +218,43 @@
             "F (AKM)": [
                 "F（AKM）"
             ],
-            "First stage (propensity score)": [
+            "Family size and labour supply (Angrist and Evans)": [
+                "家庭规模与劳动供给（Angrist and Evans）"
+            ],
+            "First Stage (propensity score)": [
                 "第一阶段（倾向得分）"
             ],
-            "First stage and reduced form": [
+            "First Stage and Reduced Form": [
                 "第一阶段与简约式（reduced form）"
             ],
-            "First stage and reduced form (shift-share instrument)": [
+            "First Stage and Reduced Form (shift-share instrument)": [
                 "第一阶段与简约式（移位-份额工具变量）"
             ],
             "First Stage and Weak Instruments": [
                 "第一阶段与弱工具变量"
             ],
-            "First stage, excluded instruments": [
+            "First Stage, Excluded Instruments": [
                 "第一阶段，被排除的工具变量"
             ],
-            "First stage, one endogenous regressor at a time": [
+            "First Stage, One Endogenous Regressor at a Time": [
                 "第一阶段，逐个内生变量"
             ],
-            "First-stage coefficients of the excluded instruments": [
+            "First-stage Coefficients of the Excluded Instruments": [
                 "被排除工具变量的第一阶段系数"
             ],
-            "First-stage regressions": [
+            "First-stage Regressions": [
                 "第一阶段回归"
             ],
-            "Forest plot": [
+            "Forest Plot": [
                 "森林图"
+            ],
+            "Fuller": [
+                "Fuller"
             ],
             "Fuller (modified LIML)": [
                 "Fuller（修正的 LIML）"
             ],
-            "Fuller alpha": [
+            "Fuller Alpha": [
                 "Fuller 的 alpha"
             ],
             "Grid half-width (2SLS standard errors)": [
@@ -257,7 +272,7 @@
             "Highest": [
                 "最高"
             ],
-            "Hypothesised coefficient (H0)": [
+            "Hypothesised Coefficient (H0)": [
                 "假设的系数（H0）"
             ],
             "Inference": [
@@ -281,10 +296,13 @@
             "Instruments tested": [
                 "被检验的工具变量"
             ],
-            "Instruments to test (also used as instruments)": [
+            "Instruments to Test (also used as instruments)": [
                 "要检验的工具变量（同时也作为工具变量使用）"
             ],
-            "IV estimate with exposure-robust inference": [
+            "IV": [
+                "IV"
+            ],
+            "IV Estimate with exposure-robust Inference": [
                 "带暴露稳健推断的 IV 估计"
             ],
             "IV minus OLS": [
@@ -296,11 +314,20 @@
             "IV s.e.": [
                 "IV 标准误"
             ],
-            "Joint statistics for all endogenous regressors": [
+            "Joint Statistics for All Endogenous Regressors": [
                 "所有内生变量的联合统计量"
             ],
-            "Local-to-zero approximation": [
+            "k-class": [
+                "k-class"
+            ],
+            "LIML": [
+                "LIML"
+            ],
+            "Local-to-zero Approximation": [
                 "局部趋零近似（Local-to-zero）"
+            ],
+            "Logit": [
+                "Logit"
             ],
             "Lower": [
                 "下限"
@@ -308,25 +335,25 @@
             "Lowest": [
                 "最低"
             ],
-            "LTZ prior mean": [
+            "LTZ Prior Mean": [
                 "LTZ 先验均值"
             ],
-            "LTZ prior mean of the direct effects": [
+            "LTZ Prior Mean of the Direct Effects": [
                 "直接效应的 LTZ 先验均值"
             ],
-            "LTZ prior standard deviation (0 = no LTZ)": [
+            "LTZ Prior Standard Deviation (0 = no LTZ)": [
                 "LTZ 先验标准差（0 = 不用 LTZ）"
             ],
-            "LTZ prior standard deviation (0 = off)": [
+            "LTZ Prior Standard Deviation (0 = off)": [
                 "LTZ 先验标准差（0 = 关闭）"
             ],
-            "Marginal treatment effect": [
+            "Marginal Treatment Effect": [
                 "边际处理效应"
             ],
-            "Marginal treatment effect by resistance to treatment": [
+            "Marginal Treatment Effect by Resistance to Treatment": [
                 "按处理阻力划分的边际处理效应"
             ],
-            "Marginal treatment effect plot": [
+            "Marginal Treatment Effect Plot": [
                 "边际处理效应图"
             ],
             "Marginal Treatment Effects": [
@@ -338,14 +365,14 @@
             "Method": [
                 "方法"
             ],
-            "Method notes": [
-                "方法说明"
-            ],
             "Model": [
                 "模型"
             ],
-            "Model summary": [
+            "Model Summary": [
                 "模型汇总"
+            ],
+            "MTE": [
+                "MTE"
             ],
             "Never-takers": [
                 "从不接受者（never-takers）"
@@ -353,16 +380,19 @@
             "Notes": [
                 "说明"
             ],
-            "OLS compared with IV": [
+            "OLS": [
+                "OLS"
+            ],
+            "OLS Compared with IV": [
                 "OLS 与 IV 的比较"
             ],
-            "OLS comparison": [
+            "OLS Comparison": [
                 "与 OLS 比较"
             ],
             "OLS s.e.": [
                 "OLS 标准误"
             ],
-            "Orthogonality of the selected instruments (C test)": [
+            "Orthogonality of the Selected Instruments (C test)": [
                 "所选工具变量的正交性（C 检验）"
             ],
             "Outcome": [
@@ -371,22 +401,19 @@
             "Outcome (region level)": [
                 "结果变量（地区层面）"
             ],
-            "Output": [
-                "输出"
-            ],
             "Overid. test": [
                 "过度识别检验"
             ],
             "Overidentification and Endogeneity": [
                 "过度识别与内生性"
             ],
-            "Overidentification test (Sargan / Hansen J)": [
+            "Overidentification Test (Sargan / Hansen J)": [
                 "过度识别检验（Sargan / Hansen J）"
             ],
-            "P-value plot": [
+            "P-value Plot": [
                 "p 值图"
             ],
-            "P-values of the tests against the coefficient": [
+            "P-values of the Tests against the Coefficient": [
                 "针对各系数取值的检验的 p 值"
             ],
             "Partial R2": [
@@ -398,37 +425,43 @@
             "Plausibly Exogenous Instruments": [
                 "近似外生工具变量（Plausibly Exogenous）"
             ],
-            "Plot of the bounds against delta": [
+            "Plot of the Bounds against Delta": [
                 "端点随 delta 变化的图"
             ],
-            "Propensity score and common support": [
+            "Plots": [
+                "图形"
+            ],
+            "Probit": [
+                "Probit"
+            ],
+            "Propensity Score and Common Support": [
                 "倾向得分与共同支撑"
             ],
-            "Propensity score by treatment": [
+            "Propensity Score by Treatment": [
                 "按处理分组的倾向得分"
             ],
-            "Random seed": [
+            "Random Seed": [
                 "随机种子"
             ],
-            "Reduced form of the outcome on the excluded instruments": [
+            "Reduced Form of the Outcome on the Excluded Instruments": [
                 "结果变量对被排除工具变量的简约式"
             ],
-            "Reduced form, first stage and LATE": [
+            "Reduced Form, First Stage and LATE": [
                 "简约式、第一阶段与 LATE"
             ],
-            "Reduced form: outcome on the excluded instruments": [
+            "Reduced Form: Outcome on the Excluded Instruments": [
                 "简约式：结果变量对被排除工具变量的回归"
             ],
             "Region": [
                 "地区"
             ],
-            "Region cluster (for example state)": [
+            "Region Cluster (for example state)": [
                 "地区聚类（例如州）"
             ],
             "Regressors tested": [
                 "被检验的变量"
             ],
-            "Regressors to test (also endogenous; empty = all)": [
+            "Regressors to Test (also endogenous; empty = all)": [
                 "要检验的变量（同样是内生变量；留空 = 全部）"
             ],
             "Resistance u": [
@@ -446,16 +479,16 @@
             "S.e. (robust)": [
                 "标准误（稳健）"
             ],
-            "Sample and instrument": [
+            "Sample and Instrument": [
                 "样本与工具变量"
             ],
-            "Second-stage estimates": [
+            "Second-stage Estimates": [
                 "第二阶段的估计值"
             ],
             "Sector (shock)": [
                 "部门（冲击）"
             ],
-            "Sector cluster (for example industry group)": [
+            "Sector Cluster (for example industry group)": [
                 "部门聚类（例如行业组）"
             ],
             "Set": [
@@ -470,8 +503,20 @@
             "Shock (sector level)": [
                 "冲击（部门层面）"
             ],
-            "Show coefficients of controls": [
+            "Show Coefficients of Controls": [
                 "显示控制变量的系数"
+            ],
+            "Simulated schooling choice (marginal treatment effects)": [
+                "模拟数据：升学选择（边际处理效应）"
+            ],
+            "Simulated shift-share design": [
+                "模拟数据：移动份额设计"
+            ],
+            "Simulated two endogenous regressors": [
+                "模拟数据：两个内生回归元"
+            ],
+            "Simulated weak instruments": [
+                "模拟数据：弱工具变量"
             ],
             "Simulated, 2,000 rows and 100 clusters (g): outcome y, endogenous regressors x1 and x2, control w, instruments z1 to z4 (z3 is mildly invalid and, with z4, drives x2). Heteroskedastic errors. Use for First Stage and Weak Instruments and for Overidentification and Endogeneity.": [
                 "模拟数据，2,000 行、100 个聚类（g）：结果变量 y，内生变量 x1 和 x2，控制变量 w，工具变量 z1 至 z4（z3 略微无效，并与 z4 一起决定 x2）。误差存在异方差。用于“第一阶段与弱工具变量”和“过度识别与内生性”。"
@@ -485,10 +530,13 @@
             "Simulated, 6,000 people: logwage, college (yes or no), score, female and the instruments distance and tuition. Returns to college fall with the unobserved resistance to going: the marginal treatment effect is 0.45 + 0.10 score - 0.30 times the normal quantile of u. Use for Marginal Treatment Effects.": [
                 "模拟数据，6,000 人：logwage、college（是否上大学）、score、female，以及工具变量 distance 和 tuition。上大学的收益随着不可观测的上学阻力上升而下降：边际处理效应为 0.45 + 0.10 score − 0.30 乘以 u 的正态分位数。用于“边际处理效应”。"
             ],
-            "Small-sample corrections (t and F distributions)": [
+            "Small-sample Corrections (t and F distributions)": [
                 "小样本修正（t 分布和 F 分布）"
             ],
             "Standard errors": [
+                "标准误"
+            ],
+            "Standard Errors": [
                 "标准误"
             ],
             "Statistic": [
@@ -496,6 +544,12 @@
             ],
             "Std. error": [
                 "标准误"
+            ],
+            "t (AKM)": [
+                "t (AKM)"
+            ],
+            "t / z": [
+                "t / z"
             ],
             "Tables": [
                 "表"
@@ -506,19 +560,19 @@
             "Tests": [
                 "检验"
             ],
-            "Tests of heterogeneity": [
+            "Tests of Heterogeneity": [
                 "异质性检验"
             ],
-            "Tests of the hypothesised coefficient": [
+            "Tests of the Hypothesised Coefficient": [
                 "对假设系数的检验"
             ],
             "Tipping delta": [
                 "临界 delta"
             ],
-            "Tipping point: smallest delta whose union interval contains zero": [
+            "Tipping Point: Smallest Delta Whose Union Interval Contains Zero": [
                 "临界点：使并集区间包含零的最小 delta"
             ],
-            "Treatment effect parameters": [
+            "Treatment Effect Parameters": [
                 "处理效应参数"
             ],
             "Two-step GMM": [
@@ -530,13 +584,16 @@
             "Two-way cluster-robust": [
                 "双向聚类稳健"
             ],
+            "Union of Confidence Intervals for Direct Effects Within ±Delta": [
+                "直接效应在 ±delta 范围内时的置信区间并集"
+            ],
             "Upper": [
                 "上限"
             ],
             "Value": [
                 "值"
             ],
-            "Value of the coefficient under the null": [
+            "Value of the Coefficient Under the Null": [
                 "原假设下的系数取值"
             ],
             "Variable": [
@@ -550,6 +607,9 @@
             ],
             "Weights (region level)": [
                 "权重（地区层面）"
+            ],
+            "The model could not be estimated; the variables may be perfectly collinear or have no variation.": [
+                "无法估计模型；变量可能完全共线，或没有变化。"
             ],
             "LIML (k = %s)": [
                 "LIML（k = %s）"
@@ -580,6 +640,9 @@
             ],
             "Select a cluster variable for cluster-robust standard errors.": [
                 "使用聚类稳健标准误需要选择一个聚类变量。"
+            ],
+            "%s%% Confidence Interval": [
+                "%s%% 置信区间"
             ],
             "The weak-instrument-robust tests are available for one endogenous regressor.": [
                 "弱工具变量稳健检验只适用于一个内生变量的情形。"
@@ -710,6 +773,9 @@
             "Clusters": [
                 "聚类数"
             ],
+            "Absorbed fixed effects": [
+                "吸收的固定效应"
+            ],
             "Overidentification test": [
                 "过度识别检验"
             ],
@@ -767,12 +833,6 @@
             "<p>Select an outcome, a binary treatment and a binary instrument.</p>": [
                 "<p>请选择结果变量、二元处理和二元工具变量。</p>"
             ],
-            "%s must have exactly two values.": [
-                "%s 必须恰好有两个取值。"
-            ],
-            "%s: '%s' is coded 0 and '%s' is coded 1.": [
-                "%s：“%s”编码为 0，“%s”编码为 1。"
-            ],
             "Reduced form: effect of the instrument on the outcome": [
                 "简约式：工具变量对结果变量的效应"
             ],
@@ -781,6 +841,12 @@
             ],
             "LATE: effect of the treatment for compliers (Wald / 2SLS)": [
                 "LATE：处理对依从者的效应（Wald / 2SLS）"
+            ],
+            "%s must have exactly two values.": [
+                "%s 必须恰好有两个取值。"
+            ],
+            "%s: '%s' is coded 0 and '%s' is coded 1.": [
+                "%s：“%s”编码为 0，“%s”编码为 1。"
             ],
             "LATE = reduced form / first stage, the 2SLS estimate with a binary treatment and a binary instrument. It describes compliers, the people whose treatment is moved by the instrument.": [
                 "LATE = 简约式 / 第一阶段，即二元处理与二元工具变量下的 2SLS 估计值。它描述的是依从者，即处理会被工具变量改变的那部分人。"
@@ -863,6 +929,9 @@
             "Resistance to treatment u": [
                 "处理阻力 u"
             ],
+            "Marginal treatment effect": [
+                "边际处理效应"
+            ],
             "Solid: within the range of the propensity score; dashed: extrapolated. Orange: ATE": [
                 "实线：倾向得分范围之内；虚线：外推；橙色：ATE"
             ],
@@ -923,11 +992,11 @@
             "Conditional likelihood ratio (CLR)": [
                 "条件似然比（CLR）"
             ],
-            "H0: the coefficient of %s equals %s. AR is chi-square with %d df; K with 1 df; the CLR p-value is conditional on the rank statistic (rk = %s).": [
-                "H0：%s 的系数等于 %s。AR 服从自由度为 %d 的卡方分布，K 的自由度为 1，CLR 的 p 值以秩统计量（rk = %s）为条件。"
-            ],
             "Wald (2SLS, not robust to weak instruments)": [
                 "Wald（2SLS，对弱工具变量不稳健）"
+            ],
+            "H0: the coefficient of %s equals %s. AR is chi-square with %d df; K with 1 df; the CLR p-value is conditional on the rank statistic (rk = %s).": [
+                "H0：%s 的系数等于 %s。AR 服从自由度为 %d 的卡方分布，K 的自由度为 1，CLR 的 p 值以秩统计量（rk = %s）为条件。"
             ],
             "Sets of coefficients not rejected at the %s%% level, found by inverting the tests on a grid of %s to %s (2SLS estimate +/- %s standard errors). ": [
                 "在 %s%% 水平上不被拒绝的系数集合，通过在 %s 到 %s（2SLS 估计值 ± %s 个标准误）的网格上反转检验得到。"
@@ -989,431 +1058,11 @@
             "F (AKM) is the squared t statistic with the AKM standard error: an exposure-robust F for the strength of the instrument. The IV coefficient is the ratio of the two coefficients.": [
                 "F（AKM）是用 AKM 标准误算出的 t 统计量的平方，是衡量工具变量强度的、对暴露稳健的 F。IV 系数是两个系数之比。"
             ],
-            "The model could not be estimated; the variables may be perfectly collinear or have no variation.": [
-                "无法估计模型；变量可能完全共线，或没有变化。"
-            ],
-            "<h3>IV Regression: data and setup</h3>": [
-                "<h3>工具变量回归：数据与设置</h3>"
-            ],
-            "<p>Estimates the effect of one or more endogenous regressors on an outcome, using excluded instruments that move the regressors but affect the outcome only through them.</p>": [
-                "<p>利用只影响内生变量、而只通过内生变量影响结果变量的被排除工具变量，估计一个或多个内生变量对结果变量的效应。</p>"
-            ],
-            "<h4>Sample data 1: cigarette demand</h4>": [
-                "<h4>示例数据 1：卷烟需求</h4>"
-            ],
-            "<p>Expected: the price elasticity is -1.277 with robust s.e. 0.250, the robust first-stage F is about 210, and the overidentification test does not reject (Hansen J = 0.361, p = 0.548).</p>": [
-                "<p>预期结果：价格弹性为 −1.277（稳健标准误 0.250），稳健的第一阶段 F 约为 210，过度识别检验不拒绝（Hansen J = 0.361，p = 0.548）。</p>"
-            ],
-            "<h4>Sample data 2: returns to schooling</h4>": [
-                "<h4>示例数据 2：教育回报</h4>"
-            ],
-            "gender, ethnicity (Nominal), unemp": [
-                "gender、ethnicity（名义）、unemp"
-            ],
-            "<p>Expected: the IV estimate of the return to a year of education is 0.915 (robust s.e. 0.163) against 0.0055 for OLS, and the Hansen J test rejects strongly (J = 111.6): at least one of the two instruments is not valid for this outcome.</p>": [
-                "<p>预期结果：多受一年教育的回报的 IV 估计值为 0.915（稳健标准误 0.163），而 OLS 仅为 0.0055；Hansen J 检验强烈拒绝（J = 111.6）：两个工具变量中至少有一个对该结果变量并不有效。</p>"
-            ],
-            "<h4>Data layout</h4><p>One row per observation. Outcome, endogenous regressors and instruments must be numeric. Controls may be numeric or nominal (nominal variables become dummies). Absorbed fixed effects and cluster variables may be nominal, ID or numeric.</p>": [
-                "<h4>数据布局</h4><p>每个观测一行。结果变量、内生变量和工具变量必须是数值型；控制变量可以是数值型或名义变量（名义变量会转成虚拟变量）；吸收的固定效应和聚类变量可以是名义、ID 或数值型。</p>"
-            ],
-            "<ul><li>You need at least as many excluded instruments as endogenous regressors.</li>": [
-                "<ul><li>被排除的工具变量的个数至少要与内生变量的个数相同。</li>"
-            ],
-            "<li>Rows with a missing value in any used variable are dropped and counted.</li>": [
-                "<li>所用变量中任一变量有缺失值的行会被剔除，并给出个数。</li>"
-            ],
-            "<li>Weights are analytic weights (as in Stata's <i>aweight</i>): rescaling them changes nothing.</li></ul>": [
-                "<li>权重是分析权重（与 Stata 的 <i>aweight</i> 相同）：把权重成比例缩放不会改变结果。</li></ul>"
-            ],
-            "<h3>First Stage and Weak Instruments: data and setup</h3>": [
-                "<h3>第一阶段与弱工具变量：数据与设置</h3>"
-            ],
-            "<p>Checks whether the excluded instruments are strong enough to identify the endogenous regressors.</p>": [
-                "<p>检查被排除的工具变量是否强到足以识别内生变量。</p>"
-            ],
-            "<h4>Sample data</h4>": [
-                "<h4>示例数据</h4>"
-            ],
-            "<p>Same variable roles as IV Regression. Rows with missing values are dropped.</p>": [
-                "<p>变量的角色与工具变量回归相同。有缺失值的行会被剔除。</p>"
-            ],
-            "<h3>Weak-Instrument-Robust Inference: data and setup</h3>": [
-                "<h3>弱工具变量稳健推断：数据与设置</h3>"
-            ],
-            "<p>Tests and confidence sets for the coefficient of one endogenous regressor that stay valid when the instruments are weak.</p>": [
-                "<p>针对一个内生变量系数的检验和置信集，在工具变量较弱时仍然有效。</p>"
-            ],
-            "<p>The first-stage F is about 5. The true coefficient is 0.5; the conventional 2SLS interval is too narrow, the robust sets are wider.</p>": [
-                "<p>第一阶段 F 约为 5。真实系数为 0.5；常规的 2SLS 区间太窄，稳健集合则更宽。</p>"
-            ],
-            "<h3>Compare IV Estimators: data and setup</h3>": [
-                "<h3>比较工具变量估计量：数据与设置</h3>"
-            ],
-            "<p>Runs several estimators on the same data and shows them side by side.</p>": [
-                "<p>在同一份数据上运行多个估计量，并把结果并排展示。</p>"
-            ],
-            "<p>With weak instruments 2SLS is pulled towards OLS and LIML and Fuller differ from it; with the true coefficient 0.5 the estimators spread out.</p>": [
-                "<p>工具变量较弱时，2SLS 会被拉向 OLS，LIML 和 Fuller 则与它不同；真实系数为 0.5 时，各估计量会散开。</p>"
-            ],
-            "<h3>Binary Instrument and LATE: data and setup</h3>": [
-                "<h3>二元工具变量与 LATE：数据与设置</h3>"
-            ],
-            "<p>For a binary treatment moved by a binary instrument: the local average treatment effect for compliers, the shares of always-takers, never-takers and compliers, and how they differ in covariates.</p>": [
-                "<p>针对由二元工具变量改变的二元处理：给出依从者的局部平均处理效应，始终接受者、从不接受者和依从者的比例，以及它们在协变量上的差异。</p>"
-            ],
-            "morekids (more than two children)": [
-                "morekids（孩子多于两个）"
-            ],
-            "samesex (first two children of the same sex)": [
-                "samesex（前两个孩子性别相同）"
-            ],
-            "<p>Expected: LATE -6.31 weeks (robust s.e. 1.27); first stage 0.0675, so 6.8% compliers, 34.6% always-takers and 58.6% never-takers; OLS would give -5.39.</p>": [
-                "<p>预期结果：LATE 为 −6.31 周（稳健标准误 1.27）；第一阶段为 0.0675，所以依从者占 6.8%，始终接受者占 34.6%，从不接受者占 58.6%；OLS 给出 −5.39。</p>"
-            ],
-            "<p>Treatment and instrument must be coded 0/1. A variable with two named levels is recoded with the second level as 1.</p>": [
-                "<p>处理和工具变量必须编码为 0/1；有两个命名水平的变量会把第二个水平记为 1。</p>"
-            ],
-            "<h3>Plausibly Exogenous Instruments: data and setup</h3>": [
-                "<h3>近似外生工具变量：数据与设置</h3>"
-            ],
-            "<p>Shows how far the exclusion restriction can fail before the conclusion changes.</p>": [
-                "<p>展示排他性约束可以在多大程度上失效，而结论仍不改变。</p>"
-            ],
-            "<p>Expected: the 2SLS estimate is -1.277; with direct effects up to 0.05 per instrument the union interval is [-7.00, 4.76]; the tipping delta is 0.0074.</p>": [
-                "<p>预期结果：2SLS 估计值为 −1.277；每个工具变量的直接效应不超过 0.05 时，并集区间为 [−7.00, 4.76]，临界 delta 为 0.0074。</p>"
-            ],
-            "<h3>Overidentification and Endogeneity: data and setup</h3>": [
-                "<h3>过度识别与内生性：数据与设置</h3>"
-            ],
-            "<p>Tests whether the instruments are valid and whether the regressors need instrumenting at all.</p>": [
-                "<p>检验工具变量是否有效，以及这些变量是否真的需要用工具变量来处理。</p>"
-            ],
-            "<p>A variable can be in one box only: put the instruments you trust under Excluded instruments and the ones you want to test under Instruments to test; both groups are used as instruments. The same holds for Regressors to test.</p>": [
-                "<p>同一个变量只能放在一个框中：把你信任的工具变量放在“被排除的工具变量”下，把想检验的放在“要检验的工具变量”下；两组都会被用作工具变量。“要检验的变量”也是同样的做法。</p>"
-            ],
-            "<p>The simulated instrument z3 is correlated with the error, so the overidentification test should reject and the C test for z3 should flag it.</p>": [
-                "<p>模拟的工具变量 z3 与误差相关，因此过度识别检验应当拒绝，z3 的 C 检验应当把它标出来。</p>"
-            ],
-            "<h3>Marginal Treatment Effects: data and setup</h3>": [
-                "<h3>边际处理效应：数据与设置</h3>"
-            ],
-            "<p>When people choose the treatment, the effect differs between people and the ones at the margin of choosing differ from the rest. The marginal treatment effect (MTE; Heckman and Vytlacil, 2005) is the average effect for people who are just indifferent between treatment and no treatment, as a function of their unobserved <i>resistance</i> u to treatment (u near 0: those who take the treatment even if it is unattractive to most). It needs a binary treatment and instruments that move the propensity to take it over a wide range. The treatment effect parameters (ATE, ATT, ATUT) are averages of the MTE.</p>": [
-                "<p>当人们自己选择是否接受处理时，效应因人而异，处在选择边缘的人也不同于其他人。边际处理效应（MTE；Heckman and Vytlacil, 2005）是刚好对是否接受处理无差异的人的平均效应，表示为其不可观测的处理<i>阻力</i> u 的函数（u 接近 0：即使处理对大多数人没有吸引力也会接受处理的人）。它需要二元处理，以及能在较大范围内改变接受处理概率的工具变量。处理效应参数（ATE、ATT、ATUT）是 MTE 的平均。</p>"
-            ],
-            "Probit": [
-                "Probit"
-            ],
-            "<p>6,000 people, 54% go to college; returns fall with the unobserved resistance to going (the true marginal effect is 0.45 + 0.10 score - 0.30 times the normal quantile of u, so the true ATE is 0.453, the ATT about 0.65 and the ATUT about 0.22). Expected: the propensity score has mean 0.540 (treated 0.660, untreated 0.398) and ranges from 0.000 to 0.995. ATE 0.455 (s.e. 0.041, interval 0.376 to 0.535), ATT 0.610 (0.068), ATUT 0.274 (0.091), 2SLS 0.498 (0.044). The marginal effect falls from 0.762 at u = 0.05 to 0.626 at 0.25, 0.455 at 0.50, 0.285 at 0.75 and 0.149 at 0.95. Test of essential heterogeneity: chi-square 4.14, p 0.042; of observed heterogeneity: p 0.001. With the degree 2 polynomial: ATE 0.440 (s.e. 0.070), ATT 0.601, ATUT 0.251 and the test of essential heterogeneity has p 0.12: higher degrees are less precise and need more data.</p>": [
-                "<p>6,000 人，54% 上了大学；收益随着不可观测的上学阻力上升而下降（真实边际效应为 0.45 + 0.10 score − 0.30 乘以 u 的正态分位数，所以真实 ATE 为 0.453，ATT 约为 0.65，ATUT 约为 0.22）。预期结果：倾向得分的均值为 0.540（已处理 0.660，未处理 0.398），范围为 0.000 到 0.995。ATE 为 0.455（标准误 0.041，区间 0.376 到 0.535），ATT 为 0.610（0.068），ATUT 为 0.274（0.091），2SLS 为 0.498（0.044）。边际效应从 u = 0.05 处的 0.762，下降到 0.25 处的 0.626、0.50 处的 0.455、0.75 处的 0.285 和 0.95 处的 0.149。本质异质性检验：卡方 4.14，p 0.042；可观测异质性检验：p 0.001。用二次多项式时：ATE 为 0.440（标准误 0.070），ATT 为 0.601，ATUT 为 0.251，本质异质性检验的 p 为 0.12：次数越高精度越低，也需要更多数据。</p>"
-            ],
-            "<h4>Data layout</h4><p>One row per person. The treatment is 0/1 (or two-level text, the second level being treated). Instruments must not affect the outcome except through the treatment and must be unrelated to the unobserved resistance, given the covariates. Rows with missing values are dropped.</p>": [
-                "<h4>数据布局</h4><p>每人一行。处理为 0/1（或有两个水平的文本，第二个水平视为已处理）。工具变量除了通过处理之外不得影响结果变量，并且在给定协变量的条件下，必须与不可观测的阻力无关。有缺失值的行会被剔除。</p>"
-            ],
-            "<h3>Shift-Share (Bartik) IV: data and setup</h3>": [
-                "<h3>移位-份额（Bartik）工具变量：数据与设置</h3>"
-            ],
-            "<p>IV regression where the instrument is built from sector-level shocks and each region's exposure to them, with standard errors that allow for the correlation this creates between regions that have similar exposure (Adao, Kolesar and Morales, 2019).</p>": [
-                "<p>工具变量由部门层面的冲击和各地区对这些冲击的暴露构造出来的 IV 回归，其标准误允许暴露相近的地区之间由此产生的相关性（Adao, Kolesar and Morales, 2019）。</p>"
-            ],
-            "<h4>Sample data: simulated regions and sectors</h4>": [
-                "<h4>示例数据：模拟的地区与部门</h4>"
-            ],
-            "<p>500 regions, 40 sectors, 8 sectors per region (4,000 rows); the true coefficient is 0.5. Expected: IV coefficient 0.513; standard errors 0.124 (homoskedastic), 0.145 (robust), 0.104 (state clusters), 0.188 (AKM, 8 sector groups) and AKM0 confidence set 0.046 to 1.583; first stage coefficient 0.938 with AKM s.e. 0.065 (F 207); the effective number of sectors is 39.2. OLS is -0.20 because the unobserved regional factor drives both regressor and outcome. The standard errors that ignore the shift-share structure are too small.</p>": [
-                "<p>500 个地区、40 个部门，每个地区 8 个部门（4,000 行）；真实系数为 0.5。预期结果：IV 系数 0.513；标准误为 0.124（同方差）、0.145（稳健）、0.104（按州聚类）、0.188（AKM，8 个部门组），AKM0 置信集为 0.046 到 1.583；第一阶段系数 0.938，AKM 标准误 0.065（F 为 207）；部门的有效个数为 39.2。OLS 为 −0.20，因为不可观测的地区因素同时驱动内生变量和结果变量。忽略移位-份额结构的标准误太小。</p>"
-            ],
-            "<h4>Data layout</h4><p><b>Long form: one row per region and sector</b> that has a positive exposure share. Illustrative example:</p>": [
-                "<h4>数据布局</h4><p><b>长格式：每个“地区 × 部门”一行</b>，只包含暴露份额为正的组合。示例：</p>"
-            ],
-            "<ul><li>Region-level variables (outcome, regressor, controls, weights, region cluster) repeat on every row of a region; the shock and the sector cluster repeat on every row of a sector. The module checks this.</li>": [
-                "<ul><li>地区层面的变量（结果变量、内生变量、控制变量、权重、地区聚类）在同一地区的每一行重复；冲击和部门聚类在同一部门的每一行重复。模块会检查这一点。</li>"
-            ],
-            "<li>The instrument of region l is the sum over its sectors of share times shock. Sectors with no exposure need no row.</li>": [
-                "<li>地区 l 的工具变量是其各部门“份额乘以冲击”之和；没有暴露的部门不需要行。</li>"
-            ],
-            "<li>If the shares do not add up to the same number in every region, tick <i>Control for the sum of the shares</i>.</li>": [
-                "<li>如果各地区的份额之和不相同，请勾选<i>控制份额之和</i>。</li>"
-            ],
-            "<li>Rows with missing values are dropped; a region with a missing region-level value is dropped whole.</li></ul>": [
-                "<li>有缺失值的行会被剔除；地区层面取值缺失的地区会被整个剔除。</li></ul>"
-            ],
-            "<h3>IV Regression: method notes</h3>": [
-                "<h3>工具变量回归：方法说明</h3>"
-            ],
-            "<h4>What it does</h4><p>Instrumental-variable regression estimates the coefficients of endogenous regressors using excluded instruments. The table of second-stage estimates shows the endogenous regressors and, if ticked, the controls. With one binary instrument for a binary treatment, the estimate is a local average treatment effect for compliers.</p>": [
-                "<h4>功能</h4><p>工具变量回归利用被排除的工具变量来估计内生变量的系数。第二阶段估计值表显示内生变量，勾选后还显示控制变量。当二元处理只有一个二元工具变量时，估计值就是对依从者的局部平均处理效应。</p>"
-            ],
-            "<h4>Options</h4><ul>": [
-                "<h4>选项</h4><ul>"
-            ],
-            "<li><b>Estimator</b>: 2SLS; LIML (less biased with many or weak instruments); Fuller with parameter alpha (alpha = 1 is the usual choice); a general k-class (k = 1 is 2SLS, k = 0 is OLS); two-step efficient GMM (needs robust or cluster-robust errors).</li>": [
-                "<li><b>估计量</b>：2SLS；LIML（工具变量很多或很弱时偏误更小）；带参数 alpha 的 Fuller（通常取 alpha = 1）；一般的 k-class（k = 1 即 2SLS，k = 0 即 OLS）；两步有效 GMM（需要稳健或聚类稳健误差）。</li>"
-            ],
-            "<li><b>Standard errors</b>: classical; robust (HC1); cluster-robust on the first cluster variable; two-way cluster-robust using both. With few clusters (about 30 or fewer) cluster-robust errors can be unreliable.</li>": [
-                "<li><b>标准误</b>：经典；稳健（HC1）；按第一个聚类变量的聚类稳健；同时使用两个聚类变量的双向聚类稳健。聚类很少（约 30 个或更少）时，聚类稳健误差可能不可靠。</li>"
-            ],
-            "<li><b>Small-sample corrections</b>: on, the variance is scaled as in Stata's <i>small</i> option and tests use t and F distributions; off, large-sample normal and chi-square.</li>": [
-                "<li><b>小样本修正</b>：开启时，方差按 Stata 的 <i>small</i> 选项缩放，检验使用 t 分布和 F 分布；关闭时，使用大样本的正态分布和卡方分布。</li>"
-            ],
-            "<li><b>Absorbed fixed effects</b>: one or two sets, removed by within transformation; their degrees of freedom are counted except when nested in the first cluster variable.</li>": [
-                "<li><b>吸收的固定效应</b>：一组或两组，通过组内变换去除；除非嵌套在第一个聚类变量之内，它们占用的自由度会被计入。</li>"
-            ],
-            "<li><b>Weights</b>: analytic weights.</li></ul>": [
-                "<li><b>权重</b>：分析权重。</li></ul>"
-            ],
-            "<h4>How to read the results</h4><ul>": [
-                "<h4>如何阅读结果</h4><ul>"
-            ],
-            "<li><b>OLS compared with IV</b>: a large difference suggests the regressor is endogenous (or the instrument is weak or invalid).</li>": [
-                "<li><b>OLS 与 IV 的比较</b>：差异很大，提示该变量是内生的（或工具变量较弱、无效）。</li>"
-            ],
-            "<li><b>First stage</b>: F tests the excluded instruments jointly. Below about 10 the instruments are weak and 2SLS can be badly biased; use the weak-instrument-robust analyses (planned) or LIML/Fuller.</li>": [
-                "<li><b>第一阶段</b>：F 检验被排除的工具变量是否联合为零。低于约 10 时工具变量较弱，2SLS 可能有很大偏误；请使用弱工具变量稳健的分析（计划中）或 LIML/Fuller。</li>"
-            ],
-            "<li><b>Overidentification test</b>: Sargan with classical errors, Hansen J with robust or cluster errors. Rejection says that at least one instrument is invalid or the effects differ across instruments; it cannot say which. It is shown only when there are more instruments than endogenous regressors and, for cluster errors, more clusters than instruments.</li></ul>": [
-                "<li><b>过度识别检验</b>：经典误差下用 Sargan，稳健或聚类误差下用 Hansen J。拒绝说明至少有一个工具变量无效，或不同工具变量对应的效应不同，但无法说明是哪一个。只有工具变量多于内生变量时才会显示；使用聚类误差时，还要求聚类数多于工具变量个数。</li></ul>"
-            ],
-            "<h4>Limits</h4><p>Instrument validity (independence and the exclusion restriction) cannot be tested, only probed. Not included yet: weak-instrument-robust confidence sets, Kleibergen-Paap and effective F statistics, endogeneity tests and sensitivity to exclusion-restriction violations.</p>": [
-                "<h4>局限</h4><p>工具变量的有效性（独立性和排他性约束）无法检验，只能探查。尚未包含：弱工具变量稳健置信集、Kleibergen-Paap 和有效 F 统计量、内生性检验，以及对排他性约束被违反的敏感性分析。</p>"
-            ],
-            "<h3>First Stage and Weak Instruments: method notes</h3>": [
-                "<h3>第一阶段与弱工具变量：方法说明</h3>"
-            ],
-            "<h4>What it does</h4><p>Instruments are weak when they explain little of the endogenous regressors once the controls are removed. Weak instruments make 2SLS biased towards OLS and its standard errors and tests unreliable.</p>": [
-                "<h4>功能</h4><p>工具变量较弱，是指在扣除控制变量之后，它们几乎无法解释内生变量。工具变量较弱会使 2SLS 向 OLS 的方向产生偏误，使标准误和检验不可靠。</p>"
-            ],
-            "<h4>Statistics</h4><ul>": [
-                "<h4>统计量</h4><ul>"
-            ],
-            "<li><b>F (one regressor at a time)</b>: Wald test that the excluded instruments are jointly zero in the first stage, using the chosen standard errors. <b>Partial R2</b> is the share of the regressor's variation explained by the excluded instruments after the controls.</li>": [
-                "<li><b>F（逐个内生变量）</b>：使用所选的标准误，检验第一阶段中被排除的工具变量是否联合为零的 Wald 检验。<b>偏 R2</b> 是在扣除控制变量之后，被排除工具变量所解释的该内生变量变动的比例。</li>"
-            ],
-            "<li><b>Conditional F (Sanderson-Windmeijer)</b>: with several endogenous regressors a large joint statistic can hide a regressor that is not separately identified; this F removes the other regressors first.</li>": [
-                "<li><b>条件 F（Sanderson-Windmeijer）</b>：有多个内生变量时，较大的联合统计量可能掩盖某个无法单独识别的变量；这个 F 会先扣除其他内生变量。</li>"
-            ],
-            "<li><b>Cragg-Donald Wald F</b>: the smallest eigenvalue of the first-stage F matrix under homoskedastic errors; equals the first-stage F with one regressor.</li>": [
-                "<li><b>Cragg-Donald Wald F</b>：同方差误差下第一阶段 F 矩阵的最小特征值；只有一个内生变量时，它等于第一阶段 F。</li>"
-            ],
-            "<li><b>Kleibergen-Paap rk Wald F</b>: the analogue allowing heteroskedastic or cluster errors (shown with robust or cluster standard errors). The chi-square version tests underidentification.</li>": [
-                "<li><b>Kleibergen-Paap rk Wald F</b>：允许异方差或聚类误差的对应统计量（在稳健或聚类稳健标准误下显示）；其卡方版本检验识别不足。</li>"
-            ],
-            "<li><b>Effective F (Montiel Olea and Pflueger)</b>: a heteroskedasticity-robust F for one endogenous regressor whose critical values do not depend on the error structure. The simplified critical values (valid for 2SLS and LIML, 5% level, bias thresholds 5, 10, 20 and 30% of the benchmark) are shown; the sharper 2SLS- and LIML-specific values are not computed.</li></ul>": [
-                "<li><b>有效 F（Montiel Olea and Pflueger）</b>：针对一个内生变量的异方差稳健 F，其临界值不依赖于误差结构。这里给出简化的临界值（对 2SLS 和 LIML 都成立，5% 水平，偏误阈值为基准的 5%、10%、20% 和 30%）；2SLS 和 LIML 各自更精确的临界值没有计算。</li></ul>"
-            ],
-            "<h4>Reduced form</h4><p>The outcome regressed on the excluded instruments and controls. If the reduced form is weak or zero, an IV estimate is not informative.</p>": [
-                "<h4>简约式</h4><p>把结果变量对被排除的工具变量和控制变量做回归。如果简约式很弱或为零，IV 估计值就没有信息量。</p>"
-            ],
-            "<h4>Limits</h4><p>Stock-Yogo critical values and weak-instrument-robust confidence sets (Anderson-Rubin, CLR) are not part of this analysis.</p>": [
-                "<h4>局限</h4><p>这个分析不包含 Stock-Yogo 临界值和弱工具变量稳健置信集（Anderson-Rubin、CLR）。</p>"
-            ],
-            "<h3>Weak-Instrument-Robust Inference: method notes</h3>": [
-                "<h3>弱工具变量稳健推断：方法说明</h3>"
-            ],
-            "<h4>What it does</h4><p>With weak instruments the usual 2SLS t test and interval are unreliable. The tests here keep their size whatever the instrument strength. The confidence set is every coefficient value that the test does not reject.</p>": [
-                "<h4>功能</h4><p>工具变量较弱时，通常的 2SLS t 检验和区间并不可靠。这里的检验无论工具变量强弱，都能保持名义水平。置信集就是检验不拒绝的所有系数取值。</p>"
-            ],
-            "<h4>Tests</h4><ul>": [
-                "<h4>检验</h4><ul>"
-            ],
-            "<li><b>Anderson-Rubin (AR)</b>: tests that the instruments are uncorrelated with y - b x. Valid under weak identification and robust to which instruments are weak, but loses power when there are many instruments.</li>": [
-                "<li><b>Anderson-Rubin（AR）</b>：检验工具变量是否与 y − b x 不相关。在弱识别下仍然有效，也不受“哪些工具变量较弱”的影响，但工具变量很多时检验力会下降。</li>"
-            ],
-            "<li><b>Kleibergen (K)</b>: a score test with one degree of freedom; more powerful than AR with many instruments but can lose power at some coefficient values, producing odd sets.</li>": [
-                "<li><b>Kleibergen（K）</b>：自由度为 1 的得分检验；工具变量很多时比 AR 更有检验力，但在某些系数取值上可能失去检验力，产生奇怪的集合。</li>"
-            ],
-            "<li><b>Conditional likelihood ratio (CLR)</b>: combines AR and K; its p-value is computed conditional on the rank statistic. It is the usual recommendation with heteroskedastic or clustered errors as well, using the same conditional p-value function as an approximation.</li></ul>": [
-                "<li><b>条件似然比（CLR）</b>：把 AR 和 K 结合起来，其 p 值以秩统计量为条件计算。对异方差或聚类误差，通常的做法也是采用同一个条件 p 值函数作为近似。</li></ul>"
-            ],
-            "<li><b>Hypothesised coefficient</b>: the value tested in the first table.</li>": [
-                "<li><b>假设的系数</b>：第一张表中被检验的取值。</li>"
-            ],
-            "<li><b>Standard errors</b>: classical, robust or cluster-robust moment covariances (the small-sample option affects only the 2SLS Wald interval).</li>": [
-                "<li><b>标准误</b>：经典、稳健或聚类稳健的矩协方差（小样本选项只影响 2SLS 的 Wald 区间）。</li>"
-            ],
-            "<li><b>Grid half-width</b>: the sets are found by evaluating the tests on a grid around the 2SLS estimate; widen the grid if a bound is shown as Inf.</li></ul>": [
-                "<li><b>网格半宽</b>：集合是通过在 2SLS 估计值周围的网格上计算检验得到的；若端点显示为 Inf，请加宽网格。</li></ul>"
-            ],
-            "<h4>Limits</h4><p>One endogenous regressor only. The sets can be wide, disjoint or unbounded; that is information about weak identification, not an error. tF adjustments are not included.</p>": [
-                "<h4>局限</h4><p>只适用于一个内生变量。集合可能很宽、不连通或无界；这是关于弱识别的信息，而不是错误。不包含 tF 调整。</p>"
-            ],
-            "<h3>Compare IV Estimators: method notes</h3>": [
-                "<h3>比较工具变量估计量：方法说明</h3>"
-            ],
-            "<h4>What it does</h4><p>Estimates the same equation with OLS, 2SLS, LIML, Fuller (modified LIML) and optionally two-step GMM, with the chosen standard errors, and reports the endogenous coefficients and intervals in a table and a forest plot.</p>": [
-                "<h4>功能</h4><p>用 OLS、2SLS、LIML、Fuller（修正的 LIML），以及可选的两步 GMM，在所选标准误下估计同一个方程，并用表和森林图报告内生变量的系数与区间。</p>"
-            ],
-            "<h4>How to read it</h4><ul><li>OLS versus IV: a large gap suggests endogeneity (or invalid or weak instruments).</li>": [
-                "<h4>如何阅读</h4><ul><li>OLS 与 IV：差距很大，提示存在内生性（或工具变量无效、较弱）。</li>"
-            ],
-            "<li>2SLS versus LIML and Fuller: LIML and Fuller are less biased with many or weak instruments; a large gap warns that the instruments are weak.</li>": [
-                "<li>2SLS 与 LIML、Fuller：工具变量很多或很弱时，LIML 和 Fuller 的偏误更小；差距很大，警示工具变量较弱。</li>"
-            ],
-            "<li>The last column gives the overidentification test of each IV estimator where it is defined (2SLS and two-step GMM).</li></ul>": [
-                "<li>最后一列给出各 IV 估计量的过度识别检验（在有定义时，即 2SLS 和两步 GMM）。</li></ul>"
-            ],
-            "<h3>Binary Instrument and LATE: method notes</h3>": [
-                "<h3>二元工具变量与 LATE：方法说明</h3>"
-            ],
-            "<h4>What it does</h4><p>With a binary treatment D and a binary instrument Z, the Wald ratio (reduced form / first stage), which equals the 2SLS estimate, is the average effect for compliers if the instrument is as good as randomly assigned, affects the outcome only through the treatment, and never pushes anyone out of treatment (monotonicity).</p>": [
-                "<h4>功能</h4><p>在二元处理 D 和二元工具变量 Z 下，Wald 比值（简约式 / 第一阶段）等于 2SLS 估计值；如果工具变量近似随机分配、只通过处理影响结果变量，并且不会把任何人推出处理状态（单调性），它就是对依从者的平均效应。</p>"
-            ],
-            "<h4>Groups</h4><ul><li><b>Always-takers</b> are treated whatever the instrument; their share is the treatment rate when the instrument is off.</li>": [
-                "<h4>分组</h4><ul><li><b>始终接受者（always-takers）</b>无论工具变量如何都接受处理，其比例等于工具变量关闭时的处理率。</li>"
-            ],
-            "<li><b>Never-takers</b> are untreated whatever the instrument; their share is the untreated rate when the instrument is on.</li>": [
-                "<li><b>从不接受者（never-takers）</b>无论工具变量如何都不接受处理，其比例等于工具变量开启时的未处理率。</li>"
-            ],
-            "<li><b>Compliers</b> are treated only when the instrument is on; their share is the first-stage effect.</li></ul>": [
-                "<li><b>依从者（compliers）</b>只有在工具变量开启时才接受处理，其比例就是第一阶段的效应。</li></ul>"
-            ],
-            "<h4>Covariate means</h4><p>Always- and never-taker means are observed directly; complier means follow from the overall mean (Abadie 2003). They show whom the LATE speaks for. Controls change the reduced form, first stage and LATE, but not the shares and means.</p>": [
-                "<h4>协变量均值</h4><p>始终接受者和从不接受者的均值可以直接观测到，依从者的均值则由总体均值推出（Abadie 2003）。它们显示 LATE 说的是哪些人。控制变量会改变简约式、第一阶段和 LATE，但不改变各比例和均值。</p>"
-            ],
-            "<h4>Limits</h4><p>Monotonicity and the exclusion restriction cannot be tested here. A negative estimated share points to a violation.</p>": [
-                "<h4>局限</h4><p>单调性和排他性约束在这里无法检验。估计的比例为负，说明它们被违反了。</p>"
-            ],
-            "<h3>Plausibly Exogenous Instruments: method notes</h3>": [
-                "<h3>近似外生工具变量：方法说明</h3>"
-            ],
-            "<h4>What it does</h4><p>The exclusion restriction says the instruments affect the outcome only through the endogenous regressors. If each instrument instead has a direct effect g, the 2SLS coefficient shifts by a known amount per unit of g. Following Conley, Hansen and Rossi (2012) this shows how conclusions change when g is allowed to be non-zero.</p>": [
-                "<h4>功能</h4><p>排他性约束是指，工具变量只通过内生变量影响结果变量。如果每个工具变量其实有直接效应 g，2SLS 系数就会按 g 的每一单位平移一个已知的量。依照 Conley, Hansen and Rossi (2012)，这里展示当允许 g 不为零时，结论会如何变化。</p>"
-            ],
-            "<h4>Results</h4><ul><li><b>Tipping delta</b>: the smallest bound on the direct effects (every instrument between -delta and delta) for which the union of confidence intervals contains zero. Judge it against the size of a direct effect you think plausible.</li>": [
-                "<h4>结果</h4><ul><li><b>临界 delta</b>：使置信区间并集包含零的、对直接效应范围（每个工具变量都在 −delta 与 delta 之间）的最小上界。请把它与你认为合理的直接效应大小相比较。</li>"
-            ],
-            "<li><b>Union of confidence intervals</b>: the union over all direct effects in the box of the confidence intervals, computed at the corners of the box with the chosen standard errors (as the Stata command plausexog does); it widens roughly linearly with delta.</li>": [
-                "<li><b>置信区间并集</b>：对范围内所有直接效应的置信区间取并集，在范围的各顶点处用所选标准误计算（与 Stata 的 plausexog 命令相同）；它大致随 delta 线性变宽。</li>"
-            ],
-            "<li><b>Local-to-zero approximation</b>: direct effects are treated as normal with a given mean and standard deviation; the estimate is shifted by the implied bias and the variance is enlarged. It gives a narrower interval than the union when the prior is informative.</li></ul>": [
-                "<li><b>局部趋零近似</b>：把直接效应视为服从给定均值和标准差的正态分布，估计值按相应的偏误平移，方差则变大。当先验有信息量时，它给出的区间比并集更窄。</li></ul>"
-            ],
-            "<h4>Limits</h4><p>Normal critical values are used. All excluded instruments share the same bound; one endogenous regressor is the usual case but several are reported separately.</p>": [
-                "<h4>局限</h4><p>使用正态临界值。所有被排除的工具变量共用同一个上界；通常是一个内生变量的情形，有多个时则分别报告。</p>"
-            ],
-            "<h3>Overidentification and Endogeneity: method notes</h3>": [
-                "<h3>过度识别与内生性：方法说明</h3>"
-            ],
-            "<h4>What it does</h4><ul>": [
-                "<h4>功能</h4><ul>"
-            ],
-            "<li><b>Sargan / Hansen J</b>: with more instruments than endogenous regressors, tests that all instruments are valid. Sargan under classical errors, Hansen J (robust to heteroskedasticity or clusters) otherwise.</li>": [
-                "<li><b>Sargan / Hansen J</b>：工具变量多于内生变量时，检验所有工具变量是否有效。经典误差下用 Sargan，否则用 Hansen J（对异方差或聚类稳健）。</li>"
-            ],
-            "<li><b>C test (difference in Hansen)</b>: tests the instruments listed under Instruments to test (they are used as instruments as well) while assuming the others are valid. It needs enough remaining instruments to identify the model.</li>": [
-                "<li><b>C 检验（Hansen 之差）</b>：在假定其余工具变量有效的前提下，检验“要检验的工具变量”下列出的那些变量（它们同时也作为工具变量使用）。它要求剩下的工具变量足以识别模型。</li>"
-            ],
-            "<li><b>Endogeneity test</b>: compares the model that treats the chosen regressors as endogenous with one that treats them as exogenous. Rejection says OLS and IV differ systematically. It is the heteroskedasticity-robust version of the Durbin-Wu-Hausman test.</li>": [
-                "<li><b>内生性检验</b>：比较把所选变量当作内生变量的模型与当作外生变量的模型。拒绝说明 OLS 与 IV 存在系统性差异。这是 Durbin-Wu-Hausman 检验的异方差稳健版本。</li>"
-            ],
-            "<li><b>Drop each instrument in turn</b>: a C test per instrument, useful to spot a single suspect instrument.</li></ul>": [
-                "<li><b>逐个去掉工具变量</b>：对每个工具变量各做一次 C 检验，有助于发现某个可疑的工具变量。</li></ul>"
-            ],
-            "<h4>How to read the results</h4><p>All tests are chi-square tests built as differences of Hansen J statistics and so are never negative. They need the remaining instruments to be valid; a rejection says something is wrong, not which instrument. A test that does not reject is weak evidence of validity, because these tests have low power when the instruments are weak.</p>": [
-                "<h4>如何阅读结果</h4><p>所有检验都是以 Hansen J 统计量之差构造的卡方检验，所以不会为负。它们要求其余的工具变量有效；拒绝说明哪里出了问题，但不能说明是哪个工具变量。不拒绝只是有效性的微弱证据，因为在工具变量较弱时，这些检验的检验力很低。</p>"
-            ],
-            "<h3>Marginal Treatment Effects: method notes</h3>": [
-                "<h3>边际处理效应：方法说明</h3>"
-            ],
-            "<h4>The model</h4><p>The treatment is taken when the propensity score P(Z, X) exceeds an unobserved resistance U uniformly distributed on (0, 1). The marginal treatment effect MTE(x, u) is the average effect for people with covariates x and resistance u. Under the instrument assumptions it is the derivative of the mean outcome with respect to the propensity score (local instrumental variables). Following the Stata command mtefe, the mean outcome is modelled as E[Y | X, P = p] = X b0 + p X (b1 - b0) + K(p), K(p) a polynomial in p from the power 2 to the power L + 1, so that MTE(x, u) = x (b1 - b0) + k(u) is a polynomial of degree L in u that is the same for all x (separability).</p>": [
-                "<h4>模型</h4><p>当倾向得分 P(Z, X) 超过服从 (0, 1) 均匀分布的不可观测阻力 U 时，个体接受处理。边际处理效应 MTE(x, u) 是协变量为 x、阻力为 u 的人的平均效应。在工具变量假设下，它是平均结果变量对倾向得分的导数（局部工具变量法）。依照 Stata 命令 mtefe，平均结果变量建模为 E[Y | X, P = p] = X b0 + p X (b1 − b0) + K(p)，其中 K(p) 是 p 的二次到 L + 1 次的多项式，于是 MTE(x, u) = x (b1 − b0) + k(u) 是 u 的 L 次多项式，对所有 x 相同（可分性）。</p>"
-            ],
-            "<h4>Parameters</h4><ul><li><b>ATE</b>: the average of the MTE over u from 0.01 to 0.99 at the mean of the covariates. <b>ATT</b> and <b>ATUT</b>: averages with weights Pr(P &gt; u) / E[P] and Pr(P &le; u) / (1 - E[P]) at the mean of the covariates among the treated and the untreated (weights p and 1 - p).</li>": [
-                "<h4>参数</h4><ul><li><b>ATE</b>：在协变量均值处，u 从 0.01 到 0.99 上 MTE 的平均。<b>ATT</b> 和 <b>ATUT</b>：在已处理者和未处理者的协变量均值处，用权重 Pr(P &gt; u) / E[P] 和 Pr(P &le; u) / (1 − E[P]) 取的平均（权重为 p 和 1 − p）。</li>"
-            ],
-            "<li><b>2SLS</b> is shown for comparison: it is a weighted average of the marginal effects, with weights that depend on the instruments, and generally differs from the ATE.</li></ul>": [
-                "<li><b>2SLS</b> 用于比较：它是边际效应的加权平均，权重取决于工具变量，一般与 ATE 不同。</li></ul>"
-            ],
-            "<h4>Inference</h4><p>A bootstrap of units (or of clusters) repeats the first stage and the second stage; standard errors and normal intervals come from it. The tests are Wald tests with the bootstrap covariance matrix: essential heterogeneity (the coefficients of the polynomial K(p)) and observed heterogeneity (the covariates in b1 - b0). A flat MTE means that all parameters coincide with the 2SLS estimate.</p>": [
-                "<h4>推断</h4><p>对个体（或聚类）做自助法，重复第一阶段和第二阶段，由此得到标准误和正态区间。检验是使用自助法协方差矩阵的 Wald 检验：本质异质性（多项式 K(p) 的系数）和可观测异质性（b1 − b0 中的协变量）。MTE 为平坦时，所有参数都与 2SLS 估计值一致。</p>"
-            ],
-            "<h4>Limits</h4><p>The MTE is identified only over the range of the propensity score; outside the range the curve extrapolates the polynomial (dashed in the plot), and the ATE, ATT and ATUT rely on that extrapolation when the instruments are not strong enough to push the scores close to 0 and 1. Higher degrees are more flexible and less precise. Use strong, valid instruments with a continuous component; the method does not test their validity. Binary treatment only; no sampling weights. The point estimates are those of mtefe for the polynomial model (probit first stage by default); bootstrap standard errors differ from its robust ones, which ignore the first stage.</p>": [
-                "<h4>局限</h4><p>MTE 只在倾向得分的范围内才能识别；范围之外，曲线是对多项式的外推（图中的虚线），当工具变量不够强、无法把得分推到接近 0 和 1 时，ATE、ATT 和 ATUT 就依赖这种外推。次数越高越灵活，但精度越低。请使用带有连续成分的强且有效的工具变量；该方法不检验其有效性。仅限二元处理，不支持抽样权重。点估计与 mtefe 对多项式模型（默认第一阶段为 probit）的结果相同；自助法标准误不同于忽略第一阶段的 mtefe 稳健标准误。</p>"
-            ],
-            "<h3>Shift-Share (Bartik) IV: method notes</h3>": [
-                "<h3>移位-份额（Bartik）工具变量：方法说明</h3>"
-            ],
-            "<h4>What it does</h4><p>A shift-share instrument combines sector-level shocks g(k) with the exposure shares s(l,k) of each region l: z(l) = sum over k of s(l,k) g(k). The coefficient is estimated by two-stage least squares with z as the instrument for the endogenous regressor, with the controls (and the weights) in both stages. Identification comes either from the exogeneity of the shares (Goldsmith-Pinkham, Sorkin and Swift, 2020) or from the quasi-random assignment of the shocks (Borusyak, Hull and Jaravel, 2022).</p>": [
-                "<h4>功能</h4><p>移位-份额工具变量把部门层面的冲击 g(k) 与各地区 l 的暴露份额 s(l,k) 结合起来：z(l) = 对 k 求 s(l,k) g(k) 之和。系数用两阶段最小二乘估计，以 z 作为内生变量的工具变量，两个阶段都包含控制变量（和权重）。识别来自份额的外生性（Goldsmith-Pinkham, Sorkin and Swift, 2020），或来自冲击的准随机分配（Borusyak, Hull and Jaravel, 2022）。</p>"
-            ],
-            "<h4>Standard errors</h4><ul>": [
-                "<h4>标准误</h4><ul>"
-            ],
-            "<li><b>Homoskedastic, robust, region cluster</b>: treat regions (or clusters of regions) as independent. Regions that load on the same sectors share the same shocks, so their errors are correlated and these standard errors are typically too small.</li>": [
-                "<li><b>同方差、稳健、地区聚类</b>：把地区（或地区聚类）视为相互独立。暴露于相同部门的地区共享相同的冲击，所以它们的误差相关，这些标准误通常偏小。</li>"
-            ],
-            "<li><b>AKM</b> (Adao, Kolesar and Morales, 2019): the variance is built from sums over sectors of the share-weighted residuals, so it allows the errors of regions with similar exposure to be correlated. Use it for inference. If you give a <b>sector cluster</b> (for example a broader industry group), the sums are taken over the groups, which also allows the shock errors of related sectors to be correlated.</li>": [
-                "<li><b>AKM</b>（Adao, Kolesar and Morales, 2019）：方差由“按份额加权的残差”在各部门上的求和构成，因此允许暴露相近的地区之间误差相关。请用它来做推断。若指定了<b>部门聚类</b>（例如更宽泛的行业组），求和就按组进行，这也允许相关部门的冲击误差相关。</li>"
-            ],
-            "<li><b>AKM0</b>: the confidence set that imposes the null value of the coefficient in the variance; it has better coverage when the instrument is weak and can be unbounded.</li></ul>": [
-                "<li><b>AKM0</b>：在方差中施加系数原假设值的置信集；工具变量较弱时覆盖率更好，但可能是无界的。</li></ul>"
-            ],
-            "<li><b>Control for the sum of the shares</b>: when shares do not add up to one (or to the same number) the instrument also moves with the total exposure; Borusyak et al. recommend controlling for it.</li>": [
-                "<li><b>控制份额之和</b>：当份额之和不等于 1（或不相同）时，工具变量也会随总暴露量而变动；Borusyak et al. 建议对它加以控制。</li>"
-            ],
-            "<li><b>Value of the coefficient under the null</b>: the p-values test this value (default 0); AKM0 imposes it.</li>": [
-                "<li><b>原假设下的系数取值</b>：p 值检验的就是这个值（默认 0）；AKM0 会把它施加进去。</li>"
-            ],
-            "<li><b>First stage and reduced form</b>: the regressions of the endogenous regressor and of the outcome on the instrument, with robust and AKM standard errors; F (AKM) is the squared t statistic of the first stage with the AKM s.e.</li></ul>": [
-                "<li><b>第一阶段与简约式</b>：内生变量和结果变量对工具变量的回归，附稳健标准误和 AKM 标准误；F（AKM）是用 AKM 标准误算出的第一阶段 t 统计量的平方。</li></ul>"
-            ],
-            "<li>Compare the AKM s.e. with the robust s.e.: a much larger AKM s.e. means the shift-share structure matters.</li>": [
-                "<li>请比较 AKM 标准误与稳健标准误：AKM 标准误大得多，说明移位-份额结构很重要。</li>"
-            ],
-            "<li>The <b>effective number of sectors</b> is the inverse Herfindahl index of the sector exposure weights. Few effective sectors (say below 20) means the asymptotic approximations may be poor.</li></ul>": [
-                "<li><b>部门的有效个数</b>是各部门暴露权重的逆赫芬达尔指数。有效部门很少（例如少于 20）时，渐近近似可能不好。</li></ul>"
-            ],
-            "<h4>Limits</h4><p>One endogenous regressor and one shift-share instrument. Sector-level shocks must be exogenous (or the shares must be); the module does not test this. Results equal the R package ShiftShareSE and the Stata command ivreg_ss.</p>": [
-                "<h4>局限</h4><p>仅限一个内生变量和一个移位-份额工具变量。部门层面的冲击必须是外生的（或份额是外生的）；模块不检验这一点。结果与 R 包 ShiftShareSE 及 Stata 命令 ivreg_ss 一致。</p>"
-            ],
-            "Dataset": [
-                "数据集"
-            ],
-            "Field": [
-                "字段"
-            ],
-            "Set to": [
-                "设置为"
-            ],
-            "Binary treatment": [
-                "二元处理"
-            ],
-            "Binary instrument": [
-                "二元工具变量"
-            ],
-            "Covariates to compare": [
-                "要比较的协变量"
-            ],
-            "Instruments to test": [
-                "要检验的工具变量"
-            ],
-            "Instruments": [
-                "工具变量"
-            ],
-            "Covariates": [
-                "协变量"
-            ],
-            "Degree of the polynomial": [
-                "多项式次数"
-            ],
-            "First stage": [
-                "第一阶段"
-            ],
-            "Exposure share": [
-                "暴露份额"
-            ],
-            "Shock": [
-                "冲击"
-            ],
-            "Controls": [
-                "控制变量"
-            ],
-            "Region cluster": [
-                "地区聚类"
-            ],
-            "Sector cluster": [
-                "部门聚类"
-            ],
-            "<p><i>Open the sample data from File &gt; Open &gt; Data Library &gt; Instrumental Variables Family; the library lists each data set by the bold name below.</i></p>": [
-                "<p><i>示例数据请从 文件 &gt; 打开 &gt; 数据库 &gt; Instrumental Variables Family 中打开；库中各数据集以下面的粗体名称列出。</i></p>"
+            "yes": [
+                "是"
+            ],
+            "no": [
+                "否"
             ]
         }
     }

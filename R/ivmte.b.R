@@ -5,15 +5,24 @@ ivmteClass <- R6::R6Class(
     inherit = ivmteBase,
     private = list(
 
+        .init = function() {
+            iv_tr_set(self)
+            o <- self$options
+            if (is.null(o$outcome) || is.null(o$treat) || length(o$instruments) == 0) { iv_prompt(self, xl("<p>Select the outcome, a binary treatment and at least one instrument to begin. Covariates are optional.</p>")); for (nm in c("support", "pars", "tests", "curve")) self$results[[nm]]$setVisible(FALSE); return() }
+            iv_prompt(self, NULL)
+            iv_ci_titles(self$results$pars, o$level)
+            iv_ci_titles(self$results$curve, o$level)
+        },
+
         .run = function() {
             iv_tr_set(self)
             o <- self$options
-            iv_show_text(self$results, o, "ivmte")
             if (is.null(o$outcome) || is.null(o$treat) || length(o$instruments) == 0) {
-                self$results$notes$setContent(xl("<p>Select the outcome, a binary treatment and at least one instrument to begin. Covariates are optional.</p>"))
+                iv_prompt(self, xl("<p>Select the outcome, a binary treatment and at least one instrument to begin. Covariates are optional.</p>"))
                 for (nm in c("support", "pars", "tests", "curve")) self$results[[nm]]$setVisible(FALSE)
                 return()
             }
+            iv_prompt(self, NULL)
             if (anyDuplicated(c(o$outcome, o$treat, o$instruments, o$covs, o$cluster))) jmvcore::reject(xl("A variable can sit in one box only."))
             dat <- self$data
             tv <- dat[[o$treat]]
@@ -38,28 +47,28 @@ ivmteClass <- R6::R6Class(
             est <- res$est
             sb <- self$results$support
             for (g in list(list("All", rep(TRUE, length(d))), list(xl("Treated"), d == 1), list(xl("Untreated"), d == 0)))
-                sb$addRow(rowKey = g[[1]], values = list(group = g[[1]], n = sum(g[[2]]), mean = mean(est$p[g[[2]]]), min = min(est$p[g[[2]]]), max = max(est$p[g[[2]]])))
+                iv_set(sb, g[[1]], list(group = g[[1]], n = sum(g[[2]]), mean = mean(est$p[g[[2]]]), min = min(est$p[g[[2]]]), max = max(est$p[g[[2]]])))
             sb$setNote("a", sprintf(xl("The marginal treatment effect is identified only where the propensity score varies; between the lowest and the highest score above the curve is an extrapolation of the polynomial. %s%% of the units have a score below 0.01 or above 0.99."), iv_fmt(100 * est$support$share_outside, 1)))
             pb <- self$results$pars
             labs <- c(ATE = xl("Average treatment effect (ATE)"), ATT = xl("Effect on the treated (ATT)"), ATUT = xl("Effect on the untreated (ATUT)"), `2SLS` = xl("2SLS estimate (a weighted average of marginal effects)"))
             for (i in seq_len(nrow(res$parameters))) {
                 pr <- res$parameters[i, ]
-                pb$addRow(rowKey = i, values = list(what = labs[[rownames(res$parameters)[i]]], est = pr[["estimate"]], se = pr[["se"]], lo = pr[["lo"]], hi = pr[["hi"]], p = pr[["p"]]))
+                iv_set(pb, i, list(what = labs[[rownames(res$parameters)[i]]], est = pr[["estimate"]], se = pr[["se"]], lo = pr[["lo"]], hi = pr[["hi"]], p = pr[["p"]]))
             }
             pb$setNote("a", sprintf(xl("Standard errors and intervals from %d bootstrap samples that repeat the first stage and the second stage. The parameters average the marginal effect over the resistance to treatment u = 0.01, ..., 0.99, with the weights of Heckman and Vytlacil as in Stata mtefe."), res$nboot))
             tb <- self$results$tests
             tu <- res$test_unobserved; to <- res$test_observed
-            tb$addRow(rowKey = 1, values = list(what = xl("Essential heterogeneity: does the effect vary with the unobserved resistance u?"), chisq = tu[["chisq"]], df = tu[["df"]], p = tu[["p"]]))
-            if (to[["df"]] > 0) tb$addRow(rowKey = 2, values = list(what = xl("Observed heterogeneity: does the effect vary with the covariates?"), chisq = to[["chisq"]], df = to[["df"]], p = to[["p"]]))
+            iv_set(tb, 1, list(what = xl("Essential heterogeneity: does the effect vary with the unobserved resistance u?"), chisq = tu[["chisq"]], df = tu[["df"]], p = tu[["p"]]))
+            if (to[["df"]] > 0) iv_set(tb, 2, list(what = xl("Observed heterogeneity: does the effect vary with the covariates?"), chisq = to[["chisq"]], df = to[["df"]], p = to[["p"]]))
             tb$setNote("a", xl("Wald tests with the bootstrap covariance matrix. If the first is not rejected the marginal effect is flat in u: the effect does not depend on how reluctant people are, and ATE, ATT, ATUT and the 2SLS estimate coincide."))
             cb <- self$results$curve
             sh <- which(abs(res$curve[, "u"] * 20 - round(res$curve[, "u"] * 20)) < 1e-9)
-            for (j in seq_along(sh)) { r <- res$curve[sh[j], ]; cb$addRow(rowKey = j, values = list(u = r[["u"]], mte = r[["mte"]], se = r[["se"]], lo = r[["lo"]], hi = r[["hi"]])) }
+            for (j in seq_along(sh)) { r <- res$curve[sh[j], ]; iv_set(cb, j, list(u = r[["u"]], mte = r[["mte"]], se = r[["se"]], lo = r[["lo"]], hi = r[["hi"]])) }
             cb$setNote("a", xl("The effect at the mean of the covariates for people who are just indifferent between treatment and no treatment when their resistance to treatment is u: small u means those who take the treatment even when it is unattractive to most."))
             notes <- sprintf(xl("%d units (%d treated). Polynomial of degree %d in u (the outcome equation has the propensity score up to the power %d); %s first stage."), length(y), sum(d == 1), o$degree, o$degree + 1, if (o$link == "probit") "probit" else "logit")
             if (n_drop > 0) notes <- c(notes, sprintf(xl("%d observation(s) with missing values were dropped."), n_drop))
-            if (est$support$share_outside > 0.1) notes <- c(notes, xl("Many scores are close to 0 or 1: the instruments are very strong or the model separates the groups, which makes the extremes of the curve rely on few units."))
-            self$results$notes$setContent(paste0("<p>", paste(notes, collapse = " "), "</p>"))
+            if (est$support$share_outside > 0.1) notes <- c(notes, warning = xl("Many scores are close to 0 or 1: the instruments are very strong or the model separates the groups, which makes the extremes of the curve rely on few units."))
+            iv_notices(self, notes)
             if (isTRUE(o$plot)) {
                 self$results$mtePlot$setState(list(curve = res$curve, rng = est$support$all, ate = res$parameters["ATE", "estimate"]))
                 self$results$psPlot$setState(list(p = est$p, d = d))

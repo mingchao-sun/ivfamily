@@ -1,6 +1,7 @@
 # ivfamily 1.0.0
 
 * First public release (jamovi library submission). Contains everything listed below; the earlier 0.x entries are development history.
+* Reworked to the library requirements: guides and method notes moved to `docs/{en,ja,zh}`; messages are Notices; tables are declared in `.init()` and filled in `.run()`; interval columns are Lower/Upper under an "x% Confidence Interval" super-title; exact `clearWith`; Title Case labels; a Plots box; reference links; progress checkpoints; a testthat suite (`tests/testthat.R`); Japanese and Chinese translations of all menus and results.
 
 # ivfamily 0.3.0
 

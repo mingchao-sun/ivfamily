@@ -16,9 +16,7 @@ ivmteOptions <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
             nboot = 300,
             level = 95,
             seed = 1234,
-            plot = TRUE,
-            showHelp = FALSE,
-            showGuide = FALSE, ...) {
+            plot = TRUE, ...) {
 
             super$initialize(
                 package="ivfamily",
@@ -103,14 +101,6 @@ ivmteOptions <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
                 "plot",
                 plot,
                 default=TRUE)
-            private$..showHelp <- jmvcore::OptionBool$new(
-                "showHelp",
-                showHelp,
-                default=FALSE)
-            private$..showGuide <- jmvcore::OptionBool$new(
-                "showGuide",
-                showGuide,
-                default=FALSE)
 
             self$.addOption(private$..outcome)
             self$.addOption(private$..treat)
@@ -123,8 +113,6 @@ ivmteOptions <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
             self$.addOption(private$..level)
             self$.addOption(private$..seed)
             self$.addOption(private$..plot)
-            self$.addOption(private$..showHelp)
-            self$.addOption(private$..showGuide)
         }),
     active = list(
         outcome = function() private$..outcome$value,
@@ -137,9 +125,7 @@ ivmteOptions <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
         nboot = function() private$..nboot$value,
         level = function() private$..level$value,
         seed = function() private$..seed$value,
-        plot = function() private$..plot$value,
-        showHelp = function() private$..showHelp$value,
-        showGuide = function() private$..showGuide$value),
+        plot = function() private$..plot$value),
     private = list(
         ..outcome = NA,
         ..treat = NA,
@@ -151,17 +137,13 @@ ivmteOptions <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
         ..nboot = NA,
         ..level = NA,
         ..seed = NA,
-        ..plot = NA,
-        ..showHelp = NA,
-        ..showGuide = NA)
+        ..plot = NA)
 )
 
 ivmteResults <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
     "ivmteResults",
     inherit = jmvcore::Group,
     active = list(
-        guide = function() private$.items[["guide"]],
-        helpText = function() private$.items[["helpText"]],
         notes = function() private$.items[["notes"]],
         support = function() private$.items[["support"]],
         pars = function() private$.items[["pars"]],
@@ -181,23 +163,13 @@ ivmteResults <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
                     "andresen2018"))
             self$add(jmvcore::Html$new(
                 options=options,
-                name="guide",
-                title="Data and setup guide",
-                visible="(showGuide)"))
-            self$add(jmvcore::Html$new(
-                options=options,
-                name="helpText",
-                title="Method notes",
-                visible="(showHelp)"))
-            self$add(jmvcore::Html$new(
-                options=options,
                 name="notes",
                 title="Notes",
                 visible=TRUE))
             self$add(jmvcore::Table$new(
                 options=options,
                 name="support",
-                title="Propensity score and common support",
+                title="Propensity Score and Common Support",
                 rows=0,
                 clearWith=list(
                     "outcome",
@@ -234,7 +206,7 @@ ivmteResults <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
             self$add(jmvcore::Table$new(
                 options=options,
                 name="pars",
-                title="Treatment effect parameters",
+                title="Treatment Effect Parameters",
                 rows=0,
                 clearWith=list(
                     "outcome",
@@ -262,11 +234,11 @@ ivmteResults <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
                         `type`="number"),
                     list(
                         `name`="lo", 
-                        `title`="CI lower", 
+                        `title`="Lower", 
                         `type`="number"),
                     list(
                         `name`="hi", 
-                        `title`="CI upper", 
+                        `title`="Upper", 
                         `type`="number"),
                     list(
                         `name`="p", 
@@ -276,7 +248,7 @@ ivmteResults <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
             self$add(jmvcore::Table$new(
                 options=options,
                 name="tests",
-                title="Tests of heterogeneity",
+                title="Tests of Heterogeneity",
                 rows=0,
                 clearWith=list(
                     "outcome",
@@ -310,7 +282,7 @@ ivmteResults <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
             self$add(jmvcore::Table$new(
                 options=options,
                 name="curve",
-                title="Marginal treatment effect by resistance to treatment",
+                title="Marginal Treatment Effect by Resistance to Treatment",
                 rows=0,
                 clearWith=list(
                     "outcome",
@@ -338,16 +310,16 @@ ivmteResults <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
                         `type`="number"),
                     list(
                         `name`="lo", 
-                        `title`="CI lower", 
+                        `title`="Lower", 
                         `type`="number"),
                     list(
                         `name`="hi", 
-                        `title`="CI upper", 
+                        `title`="Upper", 
                         `type`="number"))))
             self$add(jmvcore::Image$new(
                 options=options,
                 name="mtePlot",
-                title="Marginal treatment effect",
+                title="Marginal Treatment Effect",
                 width=560,
                 height=380,
                 renderFun=".plotMte",
@@ -362,11 +334,12 @@ ivmteResults <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
                     "link",
                     "nboot",
                     "level",
-                    "seed")))
+                    "seed",
+                    "plot")))
             self$add(jmvcore::Image$new(
                 options=options,
                 name="psPlot",
-                title="Propensity score by treatment",
+                title="Propensity Score by Treatment",
                 width=560,
                 height=340,
                 renderFun=".plotPs",
@@ -381,7 +354,8 @@ ivmteResults <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
                     "link",
                     "nboot",
                     "level",
-                    "seed")))}))
+                    "seed",
+                    "plot")))}))
 
 ivmteBase <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
     "ivmteBase",
@@ -419,12 +393,8 @@ ivmteBase <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
 #' @param level .
 #' @param seed .
 #' @param plot .
-#' @param showHelp .
-#' @param showGuide .
 #' @return A results object containing:
 #' \tabular{llllll}{
-#'   \code{results$guide} \tab \tab \tab \tab \tab a html \cr
-#'   \code{results$helpText} \tab \tab \tab \tab \tab a html \cr
 #'   \code{results$notes} \tab \tab \tab \tab \tab a html \cr
 #'   \code{results$support} \tab \tab \tab \tab \tab a table \cr
 #'   \code{results$pars} \tab \tab \tab \tab \tab a table \cr
@@ -453,9 +423,7 @@ ivmte <- function(
     nboot = 300,
     level = 95,
     seed = 1234,
-    plot = TRUE,
-    showHelp = FALSE,
-    showGuide = FALSE) {
+    plot = TRUE) {
 
     if ( ! requireNamespace("jmvcore", quietly=TRUE))
         stop("ivmte requires jmvcore to be installed (restart may be required)")
@@ -486,9 +454,7 @@ ivmte <- function(
         nboot = nboot,
         level = level,
         seed = seed,
-        plot = plot,
-        showHelp = showHelp,
-        showGuide = showGuide)
+        plot = plot)
 
     analysis <- ivmteClass$new(
         options = options,

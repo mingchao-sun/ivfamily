@@ -1,7 +1,7 @@
 # Shift-share IV: the engine against the R package ShiftShareSE (ADH China-shock data and the sample data), then the jamovi
 # analysis headless on the sample data and edge cases. Run from the module root:  Rscript tests/shiftshare.R
 suppressMessages({library(jmvcore); library(R6); library(ggplot2)})
-for (f in c("R/00jmv.R", "R/common.R", "R/engine_ss.R", "R/guide.R", "R/shiftshare.h.R", "R/shiftshare.b.R")) source(f)
+for (f in c("R/00jmv.R", "R/common.R", "R/engine_ss.R", "R/shiftshare.h.R", "R/shiftshare.b.R")) source(f)
 nfail <- 0
 chk <- function(name, got, want, tol) {
     d <- max(abs(got - want), na.rm = TRUE); ok <- is.finite(d) && d < tol
@@ -50,7 +50,7 @@ base <- list(outcome = "y", endog = "d", region = "region", sector = "sector", s
 opt <- list(controls = NULL, weights = NULL, regionCluster = NULL, sectorCluster = NULL)
 call <- function(label, data, expect_error = FALSE, ...) { a <- modifyList(c(base, opt), list(...), keep.null = TRUE); do.call(run, c(list(label, data, expect_error), a)) }
 call("minimal", d)
-call("all options", d, controls = "x1", weights = "pop", regionCluster = "state", sectorCluster = "sector_group", showGuide = TRUE, showHelp = TRUE)
+call("all options", d, controls = "x1", weights = "pop", regionCluster = "state", sectorCluster = "sector_group")
 call("sum of shares control, h0 = 0.5, 90%", d, controls = "x1", sumShares = TRUE, h0 = 0.5, level = 90)
 call("no stages table", d, showStages = FALSE)
 d2 <- d; d2$y[d2$region == 3] <- NA

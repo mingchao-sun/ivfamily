@@ -5,14 +5,25 @@ ivweakClass <- R6::R6Class(
     inherit = ivweakBase,
     private = list(
 
+        .init = function() {
+            iv_tr_set(self)
+            opts <- self$options
+            if (!iv_ready(opts)) { iv_prompt(self, xl("<p>Select an outcome, one endogenous regressor and at least one excluded instrument.</p>")); return() }
+            iv_prompt(self, NULL)
+            labs <- c(xl("Anderson-Rubin (AR)"), xl("Kleibergen (K)"), xl("Conditional likelihood ratio (CLR)"))
+            for (i in 1:3) iv_add(self$results$tests, i, list(test = labs[i]))
+            cl <- c(xl("Wald (2SLS, not robust to weak instruments)"), labs)
+            for (i in 1:4) iv_add(self$results$csets, i, list(test = cl[i]))
+        },
+
         .run = function() {
             iv_tr_set(self)
             opts <- self$options
-            iv_show_text(self$results, opts, "ivweak")
             if (!iv_ready(opts)) {
-                self$results$notes$setContent(xl("<p>Select an outcome, one endogenous regressor and at least one excluded instrument.</p>"))
+                iv_prompt(self, xl("<p>Select an outcome, one endogenous regressor and at least one excluded instrument.</p>"))
                 return()
             }
+            iv_prompt(self, NULL)
             if (length(opts$endog) != 1)
                 jmvcore::reject(xl("The weak-instrument-robust tests are available for one endogenous regressor."))
             st <- iv_setup(opts, self$data)
@@ -22,9 +33,9 @@ ivweakClass <- R6::R6Class(
             tt <- iv_guard(iv_weak_tests(a, b0))
 
             tb <- self$results$tests
-            tb$addRow(rowKey = 1, values = list(test = xl("Anderson-Rubin (AR)"), stat = tt$AR, df = tt$df, p = tt$p_ar))
-            tb$addRow(rowKey = 2, values = list(test = xl("Kleibergen (K)"), stat = tt$K, df = 1L, p = tt$p_k))
-            tb$addRow(rowKey = 3, values = list(test = xl("Conditional likelihood ratio (CLR)"), stat = tt$CLR, df = tt$df, p = tt$p_clr))
+            iv_set(tb, 1, list(test = xl("Anderson-Rubin (AR)"), stat = tt$AR, df = tt$df, p = tt$p_ar))
+            iv_set(tb, 2, list(test = xl("Kleibergen (K)"), stat = tt$K, df = 1L, p = tt$p_k))
+            iv_set(tb, 3, list(test = xl("Conditional likelihood ratio (CLR)"), stat = tt$CLR, df = tt$df, p = tt$p_clr))
             tb$setNote("h0", sprintf(xl("H0: the coefficient of %s equals %s. AR is chi-square with %d df; K with 1 df; the CLR p-value is conditional on the rank statistic (rk = %s)."),
                                      res$endog, iv_fmt(b0, 4), tt$df, iv_fmt(tt$rk, 3)))
 
@@ -34,7 +45,7 @@ ivweakClass <- R6::R6Class(
             ct <- self$results$csets
             ci <- iv_coef_table(res, opts$level)
             ci <- ci[ci$term == res$endog, ]
-            ct$addRow(rowKey = 1, values = list(test = xl("Wald (2SLS, not robust to weak instruments)"), set = sprintf("[%s, %s]", iv_fmt(ci$lo, 3), iv_fmt(ci$hi, 3))))
+            iv_set(ct, 1, list(test = xl("Wald (2SLS, not robust to weak instruments)"), set = sprintf("[%s, %s]", iv_fmt(ci$lo, 3), iv_fmt(ci$hi, 3))))
             sets <- list(AR = "p_ar", K = "p_k", CLR = "p_clr")
             labs <- c(AR = xl("Anderson-Rubin (AR)"), K = xl("Kleibergen (K)"), CLR = xl("Conditional likelihood ratio (CLR)"))
             k <- 1
@@ -42,7 +53,7 @@ ivweakClass <- R6::R6Class(
                 private$.checkpoint()
                 cs <- iv_guard(iv_cset(function(b) iv_weak_tests(a, b)[[sets[[nm]]]], grid, alpha))
                 k <- k + 1
-                ct$addRow(rowKey = k, values = list(test = labs[[nm]], set = iv_cset_text(cs)))
+                iv_set(ct, k, list(test = labs[[nm]], set = iv_cset_text(cs)))
             }
             ct$setNote("g", sprintf(xl("Sets of coefficients not rejected at the %s%% level, found by inverting the tests on a grid of %s to %s (2SLS estimate +/- %s standard errors). "),
                                     iv_fmt(opts$level, 1), iv_fmt(grid[1], 2), iv_fmt(grid[length(grid)], 2), iv_fmt(opts$gridWidth, 0)))
@@ -58,7 +69,7 @@ ivweakClass <- R6::R6Class(
             if (pp$n_drop > 0) notes <- c(notes, sprintf(xl("%d observation(s) with missing values were dropped."), pp$n_drop))
             fs <- iv_first_stage(pp, res, res$endog)
             if (fs$F > 20) notes <- c(notes, xl("The instruments look strong (first-stage F above 20); the robust sets should be close to the conventional interval."))
-            self$results$notes$setContent(if (length(notes)) paste0("<p>", paste(notes, collapse = " "), "</p>") else "<p></p>")
+            iv_notices(self, notes)
         },
 
         .plotP = function(image, ggtheme, theme, ...) {

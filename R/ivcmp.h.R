@@ -21,9 +21,7 @@ ivcmpOptions <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
             showLiml = TRUE,
             showFuller = TRUE,
             showGmm = FALSE,
-            plot = TRUE,
-            showHelp = FALSE,
-            showGuide = FALSE, ...) {
+            plot = TRUE, ...) {
 
             super$initialize(
                 package="ivfamily",
@@ -120,14 +118,6 @@ ivcmpOptions <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
                 "plot",
                 plot,
                 default=TRUE)
-            private$..showHelp <- jmvcore::OptionBool$new(
-                "showHelp",
-                showHelp,
-                default=FALSE)
-            private$..showGuide <- jmvcore::OptionBool$new(
-                "showGuide",
-                showGuide,
-                default=FALSE)
 
             self$.addOption(private$..outcome)
             self$.addOption(private$..endog)
@@ -145,8 +135,6 @@ ivcmpOptions <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
             self$.addOption(private$..showFuller)
             self$.addOption(private$..showGmm)
             self$.addOption(private$..plot)
-            self$.addOption(private$..showHelp)
-            self$.addOption(private$..showGuide)
         }),
     active = list(
         outcome = function() private$..outcome$value,
@@ -164,9 +152,7 @@ ivcmpOptions <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
         showLiml = function() private$..showLiml$value,
         showFuller = function() private$..showFuller$value,
         showGmm = function() private$..showGmm$value,
-        plot = function() private$..plot$value,
-        showHelp = function() private$..showHelp$value,
-        showGuide = function() private$..showGuide$value),
+        plot = function() private$..plot$value),
     private = list(
         ..outcome = NA,
         ..endog = NA,
@@ -183,17 +169,13 @@ ivcmpOptions <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
         ..showLiml = NA,
         ..showFuller = NA,
         ..showGmm = NA,
-        ..plot = NA,
-        ..showHelp = NA,
-        ..showGuide = NA)
+        ..plot = NA)
 )
 
 ivcmpResults <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
     "ivcmpResults",
     inherit = jmvcore::Group,
     active = list(
-        guide = function() private$.items[["guide"]],
-        helpText = function() private$.items[["helpText"]],
         notes = function() private$.items[["notes"]],
         est = function() private$.items[["est"]],
         cmpPlot = function() private$.items[["cmpPlot"]]),
@@ -206,23 +188,13 @@ ivcmpResults <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
                 title="Compare IV Estimators")
             self$add(jmvcore::Html$new(
                 options=options,
-                name="guide",
-                title="Data and setup guide",
-                visible="(showGuide)"))
-            self$add(jmvcore::Html$new(
-                options=options,
-                name="helpText",
-                title="Method notes",
-                visible="(showHelp)"))
-            self$add(jmvcore::Html$new(
-                options=options,
                 name="notes",
                 title="Notes",
                 visible=TRUE))
             self$add(jmvcore::Table$new(
                 options=options,
                 name="est",
-                title="Estimates of the endogenous regressors",
+                title="Estimates of the Endogenous Regressors",
                 visible=TRUE,
                 clearWith=list(
                     "outcome",
@@ -259,11 +231,11 @@ ivcmpResults <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
                         `type`="number"),
                     list(
                         `name`="lo", 
-                        `title`="CI lower", 
+                        `title`="Lower", 
                         `type`="number"),
                     list(
                         `name`="hi", 
-                        `title`="CI upper", 
+                        `title`="Upper", 
                         `type`="number"),
                     list(
                         `name`="j", 
@@ -272,7 +244,7 @@ ivcmpResults <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
             self$add(jmvcore::Image$new(
                 options=options,
                 name="cmpPlot",
-                title="Estimates with confidence intervals",
+                title="Estimates with Confidence Intervals",
                 width=640,
                 height=380,
                 renderFun=".plotCmp",
@@ -292,7 +264,8 @@ ivcmpResults <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
                     "showOls",
                     "showLiml",
                     "showFuller",
-                    "showGmm")))}))
+                    "showGmm",
+                    "plot")))}))
 
 ivcmpBase <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
     "ivcmpBase",
@@ -302,7 +275,7 @@ ivcmpBase <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
             super$initialize(
                 package = "ivfamily",
                 name = "ivcmp",
-                version = c(0,1,0),
+                version = c(1,0,0),
                 options = options,
                 results = ivcmpResults$new(options=options),
                 data = data,
@@ -335,12 +308,8 @@ ivcmpBase <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
 #' @param showFuller .
 #' @param showGmm .
 #' @param plot .
-#' @param showHelp .
-#' @param showGuide .
 #' @return A results object containing:
 #' \tabular{llllll}{
-#'   \code{results$guide} \tab \tab \tab \tab \tab a html \cr
-#'   \code{results$helpText} \tab \tab \tab \tab \tab a html \cr
 #'   \code{results$notes} \tab \tab \tab \tab \tab a html \cr
 #'   \code{results$est} \tab \tab \tab \tab \tab a table \cr
 #'   \code{results$cmpPlot} \tab \tab \tab \tab \tab an image \cr
@@ -370,9 +339,7 @@ ivcmp <- function(
     showLiml = TRUE,
     showFuller = TRUE,
     showGmm = FALSE,
-    plot = TRUE,
-    showHelp = FALSE,
-    showGuide = FALSE) {
+    plot = TRUE) {
 
     if ( ! requireNamespace("jmvcore", quietly=TRUE))
         stop("ivcmp requires jmvcore to be installed (restart may be required)")
@@ -412,9 +379,7 @@ ivcmp <- function(
         showLiml = showLiml,
         showFuller = showFuller,
         showGmm = showGmm,
-        plot = plot,
-        showHelp = showHelp,
-        showGuide = showGuide)
+        plot = plot)
 
     analysis <- ivcmpClass$new(
         options = options,

@@ -8,14 +8,11 @@
                 "lang": "ja",
                 "plural_forms": "nplurals=2; plural=(n!=1);"
             },
-            "Direct effect of each instrument lies in": [
-                "各操作変数の直接効果は次の範囲にある"
-            ],
-            "Union of confidence intervals for direct effects in": [
-                "直接効果が範囲内にあるときの信頼区間の和集合"
-            ],
             "254,654 mothers (Fertility, AER package): outcome weeks, binary treatment morekids, binary instrument samesex, covariates age, boy1, afam, hispanic, other. Use for Binary Instrument and LATE.": [
                 "254,654人の母親（Fertility、AERパッケージ）：結果変数weeks、2値の処置morekids、2値の操作変数samesex、共変量age、boy1、afam、hispanic、other。「2値の操作変数とLATE」で使います。"
+            ],
+            "2SLS": [
+                "2SLS"
             ],
             "2SLS estimate": [
                 "2SLS推定値"
@@ -29,13 +26,13 @@
             "48 US states in 1995 (CigarettesSW, AER package). Outcome lq (log packs per capita), endogenous regressor lp (log real price), control li (log real income), instruments tdiff (real sales tax) and tax_r (real cigarette excise tax).": [
                 "1995年の米国48州（CigarettesSW、AERパッケージ）。結果変数lq（1人あたりの箱数の対数）、内生変数lp（実質価格の対数）、統制変数li（実質所得の対数）、操作変数tdiff（実質売上税）とtax_r（実質たばこ個別消費税）。"
             ],
-            "Absorbed fixed effects": [
+            "Absorbed Fixed Effects": [
                 "吸収する固定効果"
             ],
-            "Absorbed fixed effects (max 2)": [
+            "Absorbed Fixed Effects (max 2)": [
                 "吸収する固定効果（最大2つ）"
             ],
-            "Absorbed fixed effects (up to two)": [
+            "Absorbed Fixed Effects (up to two)": [
                 "吸収する固定効果（2つまで）"
             ],
             "Adjusted estimate": [
@@ -47,32 +44,29 @@
             "Always-takers": [
                 "オールウェイズテイカー（always-takers）"
             ],
-            "Binary instrument (0/1)": [
+            "Binary Instrument (0/1)": [
                 "2値の操作変数（0/1）"
             ],
             "Binary Instrument and LATE": [
                 "2値の操作変数とLATE"
             ],
-            "Binary treatment (0/1)": [
+            "Binary Treatment (0/1)": [
                 "2値の処置（0/1）"
             ],
-            "Bootstrap samples": [
+            "Bootstrap Samples": [
                 "ブートストラップの標本数"
             ],
-            "Bounds of the union interval against delta": [
+            "Bounds of the Union Interval against Delta": [
                 "deltaに対する和集合区間の端点"
             ],
-            "C test dropping each excluded instrument in turn": [
+            "C Test Dropping Each Excluded Instrument in Turn": [
                 "除外した操作変数を1つずつ外したC検定"
             ],
             "Chi-square": [
                 "カイ2乗"
             ],
-            "CI lower": [
-                "信頼区間の下限"
-            ],
-            "CI upper": [
-                "信頼区間の上限"
+            "Cigarette demand (Stock and Watson)": [
+                "たばこの需要（Stock and Watson）"
             ],
             "Classical": [
                 "古典的"
@@ -80,16 +74,16 @@
             "Cluster (optional)": [
                 "クラスター（任意）"
             ],
-            "Cluster variable": [
+            "Cluster Variable": [
                 "クラスターの変数"
             ],
-            "Cluster variables": [
+            "Cluster Variables": [
                 "クラスターの変数"
             ],
-            "Cluster variables (max 2)": [
+            "Cluster Variables (max 2)": [
                 "クラスターの変数（最大2つ）"
             ],
-            "Cluster variables (up to two)": [
+            "Cluster Variables (up to two)": [
                 "クラスターの変数（2つまで）"
             ],
             "Cluster-robust": [
@@ -98,10 +92,13 @@
             "Coefficient": [
                 "係数"
             ],
+            "College distance and wages": [
+                "大学までの距離と賃金"
+            ],
             "Compare IV Estimators": [
                 "操作変数推定量の比較"
             ],
-            "Compliance groups": [
+            "Compliance Groups": [
                 "遵守のグループ"
             ],
             "Compliers": [
@@ -119,16 +116,16 @@
             "Conditional F (Sanderson-Windmeijer)": [
                 "条件付きF（Sanderson-Windmeijer）"
             ],
-            "Confidence level (%)": [
+            "Confidence Level (%)": [
                 "信頼水準（%）"
             ],
-            "Confidence sets": [
+            "Confidence Sets": [
                 "信頼集合"
             ],
             "Contains zero": [
                 "0を含む"
             ],
-            "Control for the sum of the shares": [
+            "Control for the Sum of the Shares": [
                 "シェアの合計を統制する"
             ],
             "Controls (region level)": [
@@ -137,52 +134,64 @@
             "Covariate": [
                 "共変量"
             ],
-            "Covariate means by compliance group": [
+            "Covariate Means by Compliance Group": [
                 "遵守のグループごとの共変量の平均"
             ],
             "Covariates (optional)": [
                 "共変量（任意）"
             ],
-            "Covariates to compare across groups": [
+            "Covariates to Compare Across Groups": [
                 "グループ間で比べる共変量"
             ],
-            "Data and setup guide": [
-                "データと設定のガイド"
-            ],
-            "Degree of the polynomial in the marginal treatment effect": [
+            "Degree of the Polynomial in the Marginal Treatment Effect": [
                 "限界処置効果の多項式の次数"
             ],
-            "delta (direct effect in [-delta, delta])": [
-                "delta（直接効果は[−delta, delta]の範囲）"
+            "delta": [
+                "delta"
+            ],
+            "Delta (Direct Effect Within ±delta)": [
+                "delta（直接効果は ±delta の範囲内）"
+            ],
+            "df": [
+                "df"
+            ],
+            "df1": [
+                "df1"
+            ],
+            "df2": [
+                "df2"
             ],
             "Diagnostics": [
                 "診断"
             ],
-            "Direct effects": [
+            "Direct Effect of Each Instrument Within ±Delta": [
+                "各操作変数の直接効果は ±delta の範囲内"
+            ],
+            "Direct Effects": [
                 "直接効果"
             ],
-            "Drop each instrument in turn": [
+            "Drop Each Instrument in Turn": [
                 "操作変数を1つずつ外す"
             ],
-            "Endogeneity test (C test)": [
+            "Endogeneity Test (C test)": [
                 "内生性の検定（C検定）"
             ],
             "Endogenous regressor": [
                 "内生変数"
             ],
-            "Endogenous regressor (region level)": [
+            "Endogenous Regressor (region level)": [
                 "内生変数（地域レベル）"
             ],
-            "Endogenous regressors": [
+            "Endogenous Regressors": [
                 "内生変数"
             ],
             "Estimate": [
                 "推定値"
             ],
-            "Estimates of the endogenous regressors": [
+            "Estimates of the Endogenous Regressors": [
                 "内生変数の推定値"
             ],
-            "Estimates with confidence intervals": [
+            "Estimates with Confidence Intervals": [
                 "推定値と信頼区間"
             ],
             "Estimation": [
@@ -194,13 +203,13 @@
             "Estimators": [
                 "推定量"
             ],
-            "Excluded instruments": [
+            "Excluded Instruments": [
                 "除外された操作変数"
             ],
-            "Exogenous controls": [
+            "Exogenous Controls": [
                 "外生的な統制変数"
             ],
-            "Exposure share (region by sector)": [
+            "Exposure Share (region by sector)": [
                 "曝露シェア（地域 × 部門）"
             ],
             "Exposure-robust standard errors (Adao, Kolesar and Morales)": [
@@ -209,37 +218,43 @@
             "F (AKM)": [
                 "F（AKM）"
             ],
-            "First stage (propensity score)": [
+            "Family size and labour supply (Angrist and Evans)": [
+                "家族の人数と労働供給（Angrist and Evans）"
+            ],
+            "First Stage (propensity score)": [
                 "第1段階（傾向スコア）"
             ],
-            "First stage and reduced form": [
+            "First Stage and Reduced Form": [
                 "第1段階と誘導形"
             ],
-            "First stage and reduced form (shift-share instrument)": [
+            "First Stage and Reduced Form (shift-share instrument)": [
                 "第1段階と誘導形（シフトシェア操作変数）"
             ],
             "First Stage and Weak Instruments": [
                 "第1段階と弱操作変数"
             ],
-            "First stage, excluded instruments": [
+            "First Stage, Excluded Instruments": [
                 "第1段階、除外された操作変数"
             ],
-            "First stage, one endogenous regressor at a time": [
+            "First Stage, One Endogenous Regressor at a Time": [
                 "第1段階、内生変数を1つずつ"
             ],
-            "First-stage coefficients of the excluded instruments": [
+            "First-stage Coefficients of the Excluded Instruments": [
                 "除外された操作変数の第1段階の係数"
             ],
-            "First-stage regressions": [
+            "First-stage Regressions": [
                 "第1段階の回帰"
             ],
-            "Forest plot": [
+            "Forest Plot": [
                 "フォレストプロット"
+            ],
+            "Fuller": [
+                "Fuller"
             ],
             "Fuller (modified LIML)": [
                 "Fuller（修正LIML）"
             ],
-            "Fuller alpha": [
+            "Fuller Alpha": [
                 "Fullerのalpha"
             ],
             "Grid half-width (2SLS standard errors)": [
@@ -257,7 +272,7 @@
             "Highest": [
                 "最高"
             ],
-            "Hypothesised coefficient (H0)": [
+            "Hypothesised Coefficient (H0)": [
                 "仮説の係数（H0）"
             ],
             "Inference": [
@@ -281,10 +296,13 @@
             "Instruments tested": [
                 "検定した操作変数"
             ],
-            "Instruments to test (also used as instruments)": [
+            "Instruments to Test (also used as instruments)": [
                 "検定する操作変数（操作変数としても使う）"
             ],
-            "IV estimate with exposure-robust inference": [
+            "IV": [
+                "IV"
+            ],
+            "IV Estimate with exposure-robust Inference": [
                 "曝露に頑健な推測つきのIV推定"
             ],
             "IV minus OLS": [
@@ -296,10 +314,16 @@
             "IV s.e.": [
                 "IVの標準誤差"
             ],
-            "Joint statistics for all endogenous regressors": [
+            "Joint Statistics for All Endogenous Regressors": [
                 "すべての内生変数に対する結合統計量"
             ],
-            "Local-to-zero approximation": [
+            "k-class": [
+                "k-class"
+            ],
+            "LIML": [
+                "LIML"
+            ],
+            "Local-to-zero Approximation": [
                 "ゼロ近傍の近似（Local-to-zero）"
             ],
             "Logit": [
@@ -311,25 +335,25 @@
             "Lowest": [
                 "最低"
             ],
-            "LTZ prior mean": [
+            "LTZ Prior Mean": [
                 "LTZの事前分布の平均"
             ],
-            "LTZ prior mean of the direct effects": [
+            "LTZ Prior Mean of the Direct Effects": [
                 "直接効果のLTZの事前分布の平均"
             ],
-            "LTZ prior standard deviation (0 = no LTZ)": [
+            "LTZ Prior Standard Deviation (0 = no LTZ)": [
                 "LTZの事前分布の標準偏差（0 = LTZなし）"
             ],
-            "LTZ prior standard deviation (0 = off)": [
+            "LTZ Prior Standard Deviation (0 = off)": [
                 "LTZの事前分布の標準偏差（0 = オフ）"
             ],
-            "Marginal treatment effect": [
+            "Marginal Treatment Effect": [
                 "限界処置効果"
             ],
-            "Marginal treatment effect by resistance to treatment": [
+            "Marginal Treatment Effect by Resistance to Treatment": [
                 "処置への抵抗ごとの限界処置効果"
             ],
-            "Marginal treatment effect plot": [
+            "Marginal Treatment Effect Plot": [
                 "限界処置効果のプロット"
             ],
             "Marginal Treatment Effects": [
@@ -341,14 +365,14 @@
             "Method": [
                 "手法"
             ],
-            "Method notes": [
-                "手法の注記"
-            ],
             "Model": [
                 "モデル"
             ],
-            "Model summary": [
+            "Model Summary": [
                 "モデルの要約"
+            ],
+            "MTE": [
+                "MTE"
             ],
             "Never-takers": [
                 "ネバーテイカー（never-takers）"
@@ -356,16 +380,19 @@
             "Notes": [
                 "注記"
             ],
-            "OLS compared with IV": [
+            "OLS": [
+                "OLS"
+            ],
+            "OLS Compared with IV": [
                 "OLSとIVの比較"
             ],
-            "OLS comparison": [
+            "OLS Comparison": [
                 "OLSとの比較"
             ],
             "OLS s.e.": [
                 "OLSの標準誤差"
             ],
-            "Orthogonality of the selected instruments (C test)": [
+            "Orthogonality of the Selected Instruments (C test)": [
                 "選んだ操作変数の直交性（C検定）"
             ],
             "Outcome": [
@@ -374,22 +401,19 @@
             "Outcome (region level)": [
                 "結果変数（地域レベル）"
             ],
-            "Output": [
-                "出力"
-            ],
             "Overid. test": [
                 "過剰識別の検定"
             ],
             "Overidentification and Endogeneity": [
                 "過剰識別と内生性"
             ],
-            "Overidentification test (Sargan / Hansen J)": [
+            "Overidentification Test (Sargan / Hansen J)": [
                 "過剰識別の検定（Sargan / Hansen J）"
             ],
-            "P-value plot": [
+            "P-value Plot": [
                 "p値のプロット"
             ],
-            "P-values of the tests against the coefficient": [
+            "P-values of the Tests against the Coefficient": [
                 "係数の値に対する検定のp値"
             ],
             "Partial R2": [
@@ -401,40 +425,43 @@
             "Plausibly Exogenous Instruments": [
                 "ほぼ外生とみなせる操作変数（Plausibly Exogenous）"
             ],
-            "Plot of the bounds against delta": [
+            "Plot of the Bounds against Delta": [
                 "deltaに対する端点のプロット"
+            ],
+            "Plots": [
+                "プロット"
             ],
             "Probit": [
                 "プロビット"
             ],
-            "Propensity score and common support": [
+            "Propensity Score and Common Support": [
                 "傾向スコアと共通のサポート"
             ],
-            "Propensity score by treatment": [
+            "Propensity Score by Treatment": [
                 "処置ごとの傾向スコア"
             ],
-            "Random seed": [
+            "Random Seed": [
                 "乱数のシード"
             ],
-            "Reduced form of the outcome on the excluded instruments": [
+            "Reduced Form of the Outcome on the Excluded Instruments": [
                 "結果変数を除外された操作変数に回帰した誘導形"
             ],
-            "Reduced form, first stage and LATE": [
+            "Reduced Form, First Stage and LATE": [
                 "誘導形、第1段階、LATE"
             ],
-            "Reduced form: outcome on the excluded instruments": [
+            "Reduced Form: Outcome on the Excluded Instruments": [
                 "誘導形：結果変数を除外された操作変数に回帰"
             ],
             "Region": [
                 "地域"
             ],
-            "Region cluster (for example state)": [
+            "Region Cluster (for example state)": [
                 "地域のクラスター（例：州）"
             ],
             "Regressors tested": [
                 "検定した内生変数"
             ],
-            "Regressors to test (also endogenous; empty = all)": [
+            "Regressors to Test (also endogenous; empty = all)": [
                 "検定する変数（内生変数でもある。空欄 = すべて）"
             ],
             "Resistance u": [
@@ -452,16 +479,16 @@
             "S.e. (robust)": [
                 "標準誤差（頑健）"
             ],
-            "Sample and instrument": [
+            "Sample and Instrument": [
                 "標本と操作変数"
             ],
-            "Second-stage estimates": [
+            "Second-stage Estimates": [
                 "第2段階の推定値"
             ],
             "Sector (shock)": [
                 "部門（ショック）"
             ],
-            "Sector cluster (for example industry group)": [
+            "Sector Cluster (for example industry group)": [
                 "部門のクラスター（例：産業グループ）"
             ],
             "Set": [
@@ -476,8 +503,20 @@
             "Shock (sector level)": [
                 "ショック（部門レベル）"
             ],
-            "Show coefficients of controls": [
+            "Show Coefficients of Controls": [
                 "統制変数の係数を表示"
+            ],
+            "Simulated schooling choice (marginal treatment effects)": [
+                "シミュレーションデータ：進学の選択（限界処置効果）"
+            ],
+            "Simulated shift-share design": [
+                "シミュレーションデータ：シフトシェア・デザイン"
+            ],
+            "Simulated two endogenous regressors": [
+                "シミュレーションデータ：内生変数が2つ"
+            ],
+            "Simulated weak instruments": [
+                "シミュレーションデータ：弱い操作変数"
             ],
             "Simulated, 2,000 rows and 100 clusters (g): outcome y, endogenous regressors x1 and x2, control w, instruments z1 to z4 (z3 is mildly invalid and, with z4, drives x2). Heteroskedastic errors. Use for First Stage and Weak Instruments and for Overidentification and Endogeneity.": [
                 "シミュレーション：2,000行、100クラスター（g）。結果変数y、内生変数x1とx2、統制変数w、操作変数z1〜z4（z3はやや妥当でなく、z4とともにx2を動かします）。不均一分散の誤差。「第1段階と弱操作変数」と「過剰識別と内生性」で使います。"
@@ -491,10 +530,13 @@
             "Simulated, 6,000 people: logwage, college (yes or no), score, female and the instruments distance and tuition. Returns to college fall with the unobserved resistance to going: the marginal treatment effect is 0.45 + 0.10 score - 0.30 times the normal quantile of u. Use for Marginal Treatment Effects.": [
                 "シミュレーション：6,000人。logwage、college（進学したか）、score、female、操作変数distanceとtuition。大学進学の収益は、進学への観測されない抵抗が大きいほど下がります。限界処置効果は 0.45 + 0.10 score − 0.30 × uの正規分位点です。「限界処置効果」で使います。"
             ],
-            "Small-sample corrections (t and F distributions)": [
+            "Small-sample Corrections (t and F distributions)": [
                 "小標本の補正（t分布とF分布）"
             ],
             "Standard errors": [
+                "標準誤差"
+            ],
+            "Standard Errors": [
                 "標準誤差"
             ],
             "Statistic": [
@@ -502,6 +544,12 @@
             ],
             "Std. error": [
                 "標準誤差"
+            ],
+            "t (AKM)": [
+                "t (AKM)"
+            ],
+            "t / z": [
+                "t / z"
             ],
             "Tables": [
                 "表"
@@ -512,19 +560,19 @@
             "Tests": [
                 "検定"
             ],
-            "Tests of heterogeneity": [
+            "Tests of Heterogeneity": [
                 "異質性の検定"
             ],
-            "Tests of the hypothesised coefficient": [
+            "Tests of the Hypothesised Coefficient": [
                 "仮説の係数の検定"
             ],
             "Tipping delta": [
                 "転換点のdelta"
             ],
-            "Tipping point: smallest delta whose union interval contains zero": [
+            "Tipping Point: Smallest Delta Whose Union Interval Contains Zero": [
                 "転換点：和集合区間が0を含む最小のdelta"
             ],
-            "Treatment effect parameters": [
+            "Treatment Effect Parameters": [
                 "処置効果のパラメータ"
             ],
             "Two-step GMM": [
@@ -536,13 +584,16 @@
             "Two-way cluster-robust": [
                 "2方向のクラスター頑健"
             ],
+            "Union of Confidence Intervals for Direct Effects Within ±Delta": [
+                "直接効果が ±delta の範囲内にあるときの信頼区間の和集合"
+            ],
             "Upper": [
                 "上限"
             ],
             "Value": [
                 "値"
             ],
-            "Value of the coefficient under the null": [
+            "Value of the Coefficient Under the Null": [
                 "帰無仮説での係数の値"
             ],
             "Variable": [
@@ -556,6 +607,9 @@
             ],
             "Weights (region level)": [
                 "重み（地域レベル）"
+            ],
+            "The model could not be estimated; the variables may be perfectly collinear or have no variation.": [
+                "モデルを推定できませんでした。変数が完全な共線になっているか、変動がない可能性があります。"
             ],
             "LIML (k = %s)": [
                 "LIML（k = %s）"
@@ -586,6 +640,9 @@
             ],
             "Select a cluster variable for cluster-robust standard errors.": [
                 "クラスター頑健な標準誤差には、クラスターの変数を選んでください。"
+            ],
+            "%s%% Confidence Interval": [
+                "%s%% 信頼区間"
             ],
             "The weak-instrument-robust tests are available for one endogenous regressor.": [
                 "弱操作変数に頑健な検定は、内生変数が1つの場合に使えます。"
@@ -716,6 +773,9 @@
             "Clusters": [
                 "クラスター数"
             ],
+            "Absorbed fixed effects": [
+                "吸収する固定効果"
+            ],
             "Overidentification test": [
                 "過剰識別の検定"
             ],
@@ -773,12 +833,6 @@
             "<p>Select an outcome, a binary treatment and a binary instrument.</p>": [
                 "<p>結果変数、2値の処置、2値の操作変数を選んでください。</p>"
             ],
-            "%s must have exactly two values.": [
-                "%sには、ちょうど2つの値が必要です。"
-            ],
-            "%s: '%s' is coded 0 and '%s' is coded 1.": [
-                "%s：「%s」が0、「%s」が1として扱われます。"
-            ],
             "Reduced form: effect of the instrument on the outcome": [
                 "誘導形：操作変数の結果変数への効果"
             ],
@@ -787,6 +841,12 @@
             ],
             "LATE: effect of the treatment for compliers (Wald / 2SLS)": [
                 "LATE：コンプライヤーに対する処置の効果（Wald / 2SLS）"
+            ],
+            "%s must have exactly two values.": [
+                "%sには、ちょうど2つの値が必要です。"
+            ],
+            "%s: '%s' is coded 0 and '%s' is coded 1.": [
+                "%s：「%s」が0、「%s」が1として扱われます。"
             ],
             "LATE = reduced form / first stage, the 2SLS estimate with a binary treatment and a binary instrument. It describes compliers, the people whose treatment is moved by the instrument.": [
                 "LATE = 誘導形 / 第1段階。2値の処置と2値の操作変数のときの2SLS推定値です。操作変数によって処置が動かされる人々、つまりコンプライヤーを表します。"
@@ -869,6 +929,9 @@
             "Resistance to treatment u": [
                 "処置への抵抗u"
             ],
+            "Marginal treatment effect": [
+                "限界処置効果"
+            ],
             "Solid: within the range of the propensity score; dashed: extrapolated. Orange: ATE": [
                 "実線：傾向スコアの範囲内、破線：外挿。オレンジ：ATE"
             ],
@@ -929,11 +992,11 @@
             "Conditional likelihood ratio (CLR)": [
                 "条件付き尤度比（CLR）"
             ],
-            "H0: the coefficient of %s equals %s. AR is chi-square with %d df; K with 1 df; the CLR p-value is conditional on the rank statistic (rk = %s).": [
-                "H0：%sの係数は%sに等しい。ARは自由度%dのカイ2乗、Kは自由度1、CLRのp値はランク統計量（rk = %s）を条件とします。"
-            ],
             "Wald (2SLS, not robust to weak instruments)": [
                 "Wald（2SLS、弱操作変数には頑健でない）"
+            ],
+            "H0: the coefficient of %s equals %s. AR is chi-square with %d df; K with 1 df; the CLR p-value is conditional on the rank statistic (rk = %s).": [
+                "H0：%sの係数は%sに等しい。ARは自由度%dのカイ2乗、Kは自由度1、CLRのp値はランク統計量（rk = %s）を条件とします。"
             ],
             "Sets of coefficients not rejected at the %s%% level, found by inverting the tests on a grid of %s to %s (2SLS estimate +/- %s standard errors). ": [
                 "%s%%水準で棄却されない係数の集合。検定を反転して、%sから%s（2SLS推定値 ± %s標準誤差）の格子上で求めています。"
@@ -995,428 +1058,11 @@
             "F (AKM) is the squared t statistic with the AKM standard error: an exposure-robust F for the strength of the instrument. The IV coefficient is the ratio of the two coefficients.": [
                 "F（AKM）は、AKM標準誤差を使ったt統計量の2乗で、操作変数の強さについての、曝露に頑健なFです。IVの係数は、2つの係数の比です。"
             ],
-            "The model could not be estimated; the variables may be perfectly collinear or have no variation.": [
-                "モデルを推定できませんでした。変数が完全な共線になっているか、変動がない可能性があります。"
-            ],
-            "<h3>IV Regression: data and setup</h3>": [
-                "<h3>操作変数回帰：データと設定</h3>"
-            ],
-            "<p>Estimates the effect of one or more endogenous regressors on an outcome, using excluded instruments that move the regressors but affect the outcome only through them.</p>": [
-                "<p>1つ以上の内生変数が結果変数に与える効果を、内生変数を動かすが、結果変数にはそれらを通してしか影響しない、除外された操作変数を使って推定します。</p>"
-            ],
-            "<h4>Sample data 1: cigarette demand</h4>": [
-                "<h4>サンプルデータ1：たばこの需要</h4>"
-            ],
-            "<p>Expected: the price elasticity is -1.277 with robust s.e. 0.250, the robust first-stage F is about 210, and the overidentification test does not reject (Hansen J = 0.361, p = 0.548).</p>": [
-                "<p>期待される結果：価格弾力性は−1.277（頑健標準誤差0.250）、頑健な第1段階のFは約210で、過剰識別の検定は棄却されません（Hansen J = 0.361、p = 0.548）。</p>"
-            ],
-            "<h4>Sample data 2: returns to schooling</h4>": [
-                "<h4>サンプルデータ2：教育の収益率</h4>"
-            ],
-            "gender, ethnicity (Nominal), unemp": [
-                "gender、ethnicity（名義）、unemp"
-            ],
-            "<p>Expected: the IV estimate of the return to a year of education is 0.915 (robust s.e. 0.163) against 0.0055 for OLS, and the Hansen J test rejects strongly (J = 111.6): at least one of the two instruments is not valid for this outcome.</p>": [
-                "<p>期待される結果：教育1年あたりの収益率のIV推定値は0.915（頑健標準誤差0.163）で、OLSの0.0055と大きく異なります。Hansen J検定は強く棄却されます（J = 111.6）。2つの操作変数の少なくとも一方は、この結果変数に対して妥当ではありません。</p>"
-            ],
-            "<h4>Data layout</h4><p>One row per observation. Outcome, endogenous regressors and instruments must be numeric. Controls may be numeric or nominal (nominal variables become dummies). Absorbed fixed effects and cluster variables may be nominal, ID or numeric.</p>": [
-                "<h4>データの構造</h4><p>観測ごとに1行です。結果変数、内生変数、操作変数は数値でなければなりません。統制変数は数値でも名義でもよく（名義の変数はダミー変数になります）、吸収する固定効果とクラスターの変数は、名義、ID、数値のどれでもかまいません。</p>"
-            ],
-            "<ul><li>You need at least as many excluded instruments as endogenous regressors.</li>": [
-                "<ul><li>除外された操作変数は、内生変数と同数以上が必要です。</li>"
-            ],
-            "<li>Rows with a missing value in any used variable are dropped and counted.</li>": [
-                "<li>使う変数のどれかに欠測のある行は除かれ、その数が表示されます。</li>"
-            ],
-            "<li>Weights are analytic weights (as in Stata's <i>aweight</i>): rescaling them changes nothing.</li></ul>": [
-                "<li>重みは分析用の重み（Stataの<i>aweight</i>と同じ）です。重みの尺度を変えても、結果は変わりません。</li></ul>"
-            ],
-            "<h3>First Stage and Weak Instruments: data and setup</h3>": [
-                "<h3>第1段階と弱操作変数：データと設定</h3>"
-            ],
-            "<p>Checks whether the excluded instruments are strong enough to identify the endogenous regressors.</p>": [
-                "<p>除外された操作変数が、内生変数を識別できるだけ強いかを確かめます。</p>"
-            ],
-            "<h4>Sample data</h4>": [
-                "<h4>サンプルデータ</h4>"
-            ],
-            "<p>Same variable roles as IV Regression. Rows with missing values are dropped.</p>": [
-                "<p>変数の役割は、操作変数回帰と同じです。欠測のある行は除かれます。</p>"
-            ],
-            "<h3>Weak-Instrument-Robust Inference: data and setup</h3>": [
-                "<h3>弱操作変数に頑健な推測：データと設定</h3>"
-            ],
-            "<p>Tests and confidence sets for the coefficient of one endogenous regressor that stay valid when the instruments are weak.</p>": [
-                "<p>操作変数が弱くても妥当性を保つ、1つの内生変数の係数についての検定と信頼集合です。</p>"
-            ],
-            "<p>The first-stage F is about 5. The true coefficient is 0.5; the conventional 2SLS interval is too narrow, the robust sets are wider.</p>": [
-                "<p>第1段階のFは約5です。真の係数は0.5で、従来の2SLSの区間は狭すぎ、頑健な集合はそれより広くなります。</p>"
-            ],
-            "<h3>Compare IV Estimators: data and setup</h3>": [
-                "<h3>操作変数推定量の比較：データと設定</h3>"
-            ],
-            "<p>Runs several estimators on the same data and shows them side by side.</p>": [
-                "<p>同じデータに複数の推定量を実行し、並べて示します。</p>"
-            ],
-            "<p>With weak instruments 2SLS is pulled towards OLS and LIML and Fuller differ from it; with the true coefficient 0.5 the estimators spread out.</p>": [
-                "<p>操作変数が弱いと、2SLSはOLSに引き寄せられ、LIMLやFullerはそれと違う値になります。真の係数は0.5で、推定量の間で値が散らばります。</p>"
-            ],
-            "<h3>Binary Instrument and LATE: data and setup</h3>": [
-                "<h3>2値の操作変数とLATE：データと設定</h3>"
-            ],
-            "<p>For a binary treatment moved by a binary instrument: the local average treatment effect for compliers, the shares of always-takers, never-takers and compliers, and how they differ in covariates.</p>": [
-                "<p>2値の操作変数が2値の処置を動かす場合の、コンプライヤーに対する局所平均処置効果、オールウェイズテイカー、ネバーテイカー、コンプライヤーの割合、そして共変量での違いを求めます。</p>"
-            ],
-            "morekids (more than two children)": [
-                "morekids（子どもが3人以上）"
-            ],
-            "samesex (first two children of the same sex)": [
-                "samesex（最初の2人の子どもが同性）"
-            ],
-            "<p>Expected: LATE -6.31 weeks (robust s.e. 1.27); first stage 0.0675, so 6.8% compliers, 34.6% always-takers and 58.6% never-takers; OLS would give -5.39.</p>": [
-                "<p>期待される結果：LATEは−6.31週（頑健標準誤差1.27）、第1段階は0.0675なので、コンプライヤーは6.8%、オールウェイズテイカーは34.6%、ネバーテイカーは58.6%です。OLSでは−5.39になります。</p>"
-            ],
-            "<p>Treatment and instrument must be coded 0/1. A variable with two named levels is recoded with the second level as 1.</p>": [
-                "<p>処置と操作変数は0/1でなければなりません。名前のついた2つの水準を持つ変数は、2番目の水準が1に変換されます。</p>"
-            ],
-            "<h3>Plausibly Exogenous Instruments: data and setup</h3>": [
-                "<h3>ほぼ外生とみなせる操作変数：データと設定</h3>"
-            ],
-            "<p>Shows how far the exclusion restriction can fail before the conclusion changes.</p>": [
-                "<p>除外制約がどこまで成り立たなくても、結論が変わらないかを示します。</p>"
-            ],
-            "<p>Expected: the 2SLS estimate is -1.277; with direct effects up to 0.05 per instrument the union interval is [-7.00, 4.76]; the tipping delta is 0.0074.</p>": [
-                "<p>期待される結果：2SLS推定値は−1.277で、操作変数1つあたりの直接効果が0.05までなら、和集合区間は [−7.00, 4.76]、転換点のdeltaは0.0074です。</p>"
-            ],
-            "<h3>Overidentification and Endogeneity: data and setup</h3>": [
-                "<h3>過剰識別と内生性：データと設定</h3>"
-            ],
-            "<p>Tests whether the instruments are valid and whether the regressors need instrumenting at all.</p>": [
-                "<p>操作変数が妥当か、そもそも内生変数を操作変数で扱う必要があるかを検定します。</p>"
-            ],
-            "<p>A variable can be in one box only: put the instruments you trust under Excluded instruments and the ones you want to test under Instruments to test; both groups are used as instruments. The same holds for Regressors to test.</p>": [
-                "<p>1つの変数は、1つのボックスにしか入れられません。信頼できる操作変数は「除外された操作変数」に、検定したいものは「検定する操作変数」に入れてください。どちらのグループも操作変数として使われます。「検定する変数」でも同じです。</p>"
-            ],
-            "<p>The simulated instrument z3 is correlated with the error, so the overidentification test should reject and the C test for z3 should flag it.</p>": [
-                "<p>シミュレーションの操作変数z3は誤差と相関しているので、過剰識別の検定は棄却されるはずで、z3のC検定がそれを指摘するはずです。</p>"
-            ],
-            "<h3>Marginal Treatment Effects: data and setup</h3>": [
-                "<h3>限界処置効果：データと設定</h3>"
-            ],
-            "<p>When people choose the treatment, the effect differs between people and the ones at the margin of choosing differ from the rest. The marginal treatment effect (MTE; Heckman and Vytlacil, 2005) is the average effect for people who are just indifferent between treatment and no treatment, as a function of their unobserved <i>resistance</i> u to treatment (u near 0: those who take the treatment even if it is unattractive to most). It needs a binary treatment and instruments that move the propensity to take it over a wide range. The treatment effect parameters (ATE, ATT, ATUT) are averages of the MTE.</p>": [
-                "<p>人々が処置を自分で選ぶとき、効果は人によって違い、選ぶかどうかの境目にいる人は、ほかの人と異なります。限界処置効果（MTE；Heckman and Vytlacil, 2005）は、処置を受けるかどうかちょうど無差別な人々の平均効果を、観測されない処置への<i>抵抗</i>uの関数として表したものです（uが0に近いのは、多くの人にとって魅力がなくても処置を受ける人々）。2値の処置と、処置を受ける確率を広い範囲で動かす操作変数が必要です。処置効果のパラメータ（ATE、ATT、ATUT）は、MTEの平均です。</p>"
-            ],
-            "<p>6,000 people, 54% go to college; returns fall with the unobserved resistance to going (the true marginal effect is 0.45 + 0.10 score - 0.30 times the normal quantile of u, so the true ATE is 0.453, the ATT about 0.65 and the ATUT about 0.22). Expected: the propensity score has mean 0.540 (treated 0.660, untreated 0.398) and ranges from 0.000 to 0.995. ATE 0.455 (s.e. 0.041, interval 0.376 to 0.535), ATT 0.610 (0.068), ATUT 0.274 (0.091), 2SLS 0.498 (0.044). The marginal effect falls from 0.762 at u = 0.05 to 0.626 at 0.25, 0.455 at 0.50, 0.285 at 0.75 and 0.149 at 0.95. Test of essential heterogeneity: chi-square 4.14, p 0.042; of observed heterogeneity: p 0.001. With the degree 2 polynomial: ATE 0.440 (s.e. 0.070), ATT 0.601, ATUT 0.251 and the test of essential heterogeneity has p 0.12: higher degrees are less precise and need more data.</p>": [
-                "<p>6,000人で、54%が大学に進学します。収益は、進学への観測されない抵抗が大きいほど下がります（真の限界効果は 0.45 + 0.10 score − 0.30 × uの正規分位点で、真のATEは0.453、ATTは約0.65、ATUTは約0.22）。期待される結果：傾向スコアの平均は0.540（処置あり0.660、処置なし0.398）で、範囲は0.000〜0.995です。ATEは0.455（標準誤差0.041、区間0.376〜0.535）、ATTは0.610（0.068）、ATUTは0.274（0.091）、2SLSは0.498（0.044）です。限界効果は、u = 0.05で0.762、0.25で0.626、0.50で0.455、0.75で0.285、0.95で0.149と下がります。本質的な異質性の検定：カイ2乗4.14、p 0.042。観測された異質性の検定：p 0.001。2次の多項式では、ATEは0.440（標準誤差0.070）、ATTは0.601、ATUTは0.251で、本質的な異質性の検定はp 0.12です。次数が高いほど精度が下がり、より多くのデータが必要になります。</p>"
-            ],
-            "<h4>Data layout</h4><p>One row per person. The treatment is 0/1 (or two-level text, the second level being treated). Instruments must not affect the outcome except through the treatment and must be unrelated to the unobserved resistance, given the covariates. Rows with missing values are dropped.</p>": [
-                "<h4>データの構造</h4><p>個人ごとに1行です。処置は0/1（または2水準のテキストで、2番目の水準が処置を受けた側）です。操作変数は、処置を通してしか結果変数に影響しない必要があり、共変量を与えたうえで、観測されない抵抗とは無関係でなければなりません。欠測のある行は除かれます。</p>"
-            ],
-            "<h3>Shift-Share (Bartik) IV: data and setup</h3>": [
-                "<h3>シフトシェア（Bartik）操作変数：データと設定</h3>"
-            ],
-            "<p>IV regression where the instrument is built from sector-level shocks and each region's exposure to them, with standard errors that allow for the correlation this creates between regions that have similar exposure (Adao, Kolesar and Morales, 2019).</p>": [
-                "<p>部門レベルのショックと、各地域のそれらへの曝露から操作変数を作る操作変数回帰です。曝露が似た地域の間にこれが作り出す相関を許す標準誤差を使います（Adao, Kolesar and Morales, 2019）。</p>"
-            ],
-            "<h4>Sample data: simulated regions and sectors</h4>": [
-                "<h4>サンプルデータ：シミュレーションの地域と部門</h4>"
-            ],
-            "<p>500 regions, 40 sectors, 8 sectors per region (4,000 rows); the true coefficient is 0.5. Expected: IV coefficient 0.513; standard errors 0.124 (homoskedastic), 0.145 (robust), 0.104 (state clusters), 0.188 (AKM, 8 sector groups) and AKM0 confidence set 0.046 to 1.583; first stage coefficient 0.938 with AKM s.e. 0.065 (F 207); the effective number of sectors is 39.2. OLS is -0.20 because the unobserved regional factor drives both regressor and outcome. The standard errors that ignore the shift-share structure are too small.</p>": [
-                "<p>500地域、40部門、地域あたり8部門（4,000行）で、真の係数は0.5です。期待される結果：IV係数0.513、標準誤差は0.124（均一分散）、0.145（頑健）、0.104（州でクラスタリング）、0.188（AKM、8つの部門グループ）、AKM0の信頼集合は0.046〜1.583、第1段階の係数は0.938（AKM標準誤差0.065、F 207）、部門の有効な数は39.2です。OLSは−0.20で、観測されない地域の要因が、内生変数と結果変数の両方を動かしているためです。シフトシェアの構造を無視した標準誤差は、小さすぎます。</p>"
-            ],
-            "<h4>Data layout</h4><p><b>Long form: one row per region and sector</b> that has a positive exposure share. Illustrative example:</p>": [
-                "<h4>データの構造</h4><p><b>long形式：地域と部門ごとに1行</b>で、曝露シェアが正のものだけを入れます。例：</p>"
-            ],
-            "<ul><li>Region-level variables (outcome, regressor, controls, weights, region cluster) repeat on every row of a region; the shock and the sector cluster repeat on every row of a sector. The module checks this.</li>": [
-                "<ul><li>地域レベルの変数（結果変数、内生変数、統制変数、重み、地域のクラスター）は地域のすべての行で、ショックと部門のクラスターは部門のすべての行で、同じ値を繰り返します。モジュールがこれを確認します。</li>"
-            ],
-            "<li>The instrument of region l is the sum over its sectors of share times shock. Sectors with no exposure need no row.</li>": [
-                "<li>地域lの操作変数は、その部門にわたる「シェア × ショック」の合計です。曝露のない部門に行は要りません。</li>"
-            ],
-            "<li>If the shares do not add up to the same number in every region, tick <i>Control for the sum of the shares</i>.</li>": [
-                "<li>シェアの合計が地域によって同じ数にならないときは、<i>シェアの合計を統制する</i>にチェックを入れます。</li>"
-            ],
-            "<li>Rows with missing values are dropped; a region with a missing region-level value is dropped whole.</li></ul>": [
-                "<li>欠測のある行は除かれます。地域レベルの値が欠測している地域は、その地域全体が除かれます。</li></ul>"
-            ],
-            "<h3>IV Regression: method notes</h3>": [
-                "<h3>操作変数回帰：手法の注記</h3>"
-            ],
-            "<h4>What it does</h4><p>Instrumental-variable regression estimates the coefficients of endogenous regressors using excluded instruments. The table of second-stage estimates shows the endogenous regressors and, if ticked, the controls. With one binary instrument for a binary treatment, the estimate is a local average treatment effect for compliers.</p>": [
-                "<h4>何をするか</h4><p>操作変数回帰は、除外された操作変数を使って、内生変数の係数を推定します。第2段階の推定値の表には、内生変数が示され、チェックを入れれば統制変数も示されます。2値の処置に2値の操作変数が1つあるときは、推定値はコンプライヤーに対する局所平均処置効果です。</p>"
-            ],
-            "<h4>Options</h4><ul>": [
-                "<h4>オプション</h4><ul>"
-            ],
-            "<li><b>Estimator</b>: 2SLS; LIML (less biased with many or weak instruments); Fuller with parameter alpha (alpha = 1 is the usual choice); a general k-class (k = 1 is 2SLS, k = 0 is OLS); two-step efficient GMM (needs robust or cluster-robust errors).</li>": [
-                "<li><b>推定量</b>：2SLS、LIML（操作変数が多い、または弱いときにバイアスが小さい）、パラメータalphaを持つFuller（通常はalpha = 1）、一般のk-class（k = 1が2SLS、k = 0がOLS）、2段階の効率的GMM（頑健またはクラスター頑健な誤差が必要）。</li>"
-            ],
-            "<li><b>Standard errors</b>: classical; robust (HC1); cluster-robust on the first cluster variable; two-way cluster-robust using both. With few clusters (about 30 or fewer) cluster-robust errors can be unreliable.</li>": [
-                "<li><b>標準誤差</b>：古典的、頑健（HC1）、最初のクラスターの変数でのクラスター頑健、2つのクラスターの変数を使う2方向のクラスター頑健。クラスターが少ない（約30以下）と、クラスター頑健な誤差は信頼できないことがあります。</li>"
-            ],
-            "<li><b>Small-sample corrections</b>: on, the variance is scaled as in Stata's <i>small</i> option and tests use t and F distributions; off, large-sample normal and chi-square.</li>": [
-                "<li><b>小標本の補正</b>：オンなら、分散をStataの<i>small</i>オプションと同じく調整し、検定にt分布とF分布を使います。オフなら、大標本の正規分布とカイ2乗分布です。</li>"
-            ],
-            "<li><b>Absorbed fixed effects</b>: one or two sets, removed by within transformation; their degrees of freedom are counted except when nested in the first cluster variable.</li>": [
-                "<li><b>吸収する固定効果</b>：1組または2組を、個体内変換で除きます。最初のクラスターの変数に入れ子になっている場合を除いて、その自由度が数えられます。</li>"
-            ],
-            "<li><b>Weights</b>: analytic weights.</li></ul>": [
-                "<li><b>重み</b>：分析用の重み。</li></ul>"
-            ],
-            "<h4>How to read the results</h4><ul>": [
-                "<h4>結果の読み方</h4><ul>"
-            ],
-            "<li><b>OLS compared with IV</b>: a large difference suggests the regressor is endogenous (or the instrument is weak or invalid).</li>": [
-                "<li><b>OLSとIVの比較</b>：大きな違いがあれば、その変数が内生であること（または操作変数が弱いか妥当でないこと）を示唆します。</li>"
-            ],
-            "<li><b>First stage</b>: F tests the excluded instruments jointly. Below about 10 the instruments are weak and 2SLS can be badly biased; use the weak-instrument-robust analyses (planned) or LIML/Fuller.</li>": [
-                "<li><b>第1段階</b>：Fは、除外された操作変数が同時に0かを検定します。約10を下回ると操作変数は弱く、2SLSは大きくバイアスを受けることがあります。その場合は、弱操作変数に頑健な分析（予定）か、LIML/Fullerを使ってください。</li>"
-            ],
-            "<li><b>Overidentification test</b>: Sargan with classical errors, Hansen J with robust or cluster errors. Rejection says that at least one instrument is invalid or the effects differ across instruments; it cannot say which. It is shown only when there are more instruments than endogenous regressors and, for cluster errors, more clusters than instruments.</li></ul>": [
-                "<li><b>過剰識別の検定</b>：古典的な誤差ではSargan、頑健またはクラスター誤差ではHansen J。棄却は、少なくとも1つの操作変数が妥当でないか、操作変数によって効果が違うことを意味しますが、どれかは分かりません。操作変数が内生変数より多く、クラスター誤差ではクラスターが操作変数より多いときだけ、表示されます。</li></ul>"
-            ],
-            "<h4>Limits</h4><p>Instrument validity (independence and the exclusion restriction) cannot be tested, only probed. Not included yet: weak-instrument-robust confidence sets, Kleibergen-Paap and effective F statistics, endogeneity tests and sensitivity to exclusion-restriction violations.</p>": [
-                "<h4>限界</h4><p>操作変数の妥当性（独立性と除外制約）は、検定できず、確かめてみることしかできません。まだ含まれていないもの：弱操作変数に頑健な信頼集合、Kleibergen-Paapと有効Fの統計量、内生性の検定、除外制約の違反に対する感度。</p>"
-            ],
-            "<h3>First Stage and Weak Instruments: method notes</h3>": [
-                "<h3>第1段階と弱操作変数：手法の注記</h3>"
-            ],
-            "<h4>What it does</h4><p>Instruments are weak when they explain little of the endogenous regressors once the controls are removed. Weak instruments make 2SLS biased towards OLS and its standard errors and tests unreliable.</p>": [
-                "<h4>何をするか</h4><p>操作変数が弱いとは、統制変数を除いたあとに、内生変数をほとんど説明しないことです。操作変数が弱いと、2SLSはOLSの方向にバイアスを受け、標準誤差と検定は信頼できなくなります。</p>"
-            ],
-            "<h4>Statistics</h4><ul>": [
-                "<h4>統計量</h4><ul>"
-            ],
-            "<li><b>F (one regressor at a time)</b>: Wald test that the excluded instruments are jointly zero in the first stage, using the chosen standard errors. <b>Partial R2</b> is the share of the regressor's variation explained by the excluded instruments after the controls.</li>": [
-                "<li><b>F（内生変数を1つずつ）</b>：選んだ標準誤差を使って、第1段階で除外された操作変数が同時に0かを検定するWald検定。<b>偏R2</b>は、統制変数を除いたあとの内生変数の変動のうち、除外された操作変数が説明する割合です。</li>"
-            ],
-            "<li><b>Conditional F (Sanderson-Windmeijer)</b>: with several endogenous regressors a large joint statistic can hide a regressor that is not separately identified; this F removes the other regressors first.</li>": [
-                "<li><b>条件付きF（Sanderson-Windmeijer）</b>：内生変数が複数あると、大きな結合統計量が、単独では識別されていない変数を隠すことがあります。このFは、先にほかの内生変数を除きます。</li>"
-            ],
-            "<li><b>Cragg-Donald Wald F</b>: the smallest eigenvalue of the first-stage F matrix under homoskedastic errors; equals the first-stage F with one regressor.</li>": [
-                "<li><b>Cragg-Donald Wald F</b>：均一分散の誤差のもとでの、第1段階のF行列の最小固有値。内生変数が1つのときは、第1段階のFと一致します。</li>"
-            ],
-            "<li><b>Kleibergen-Paap rk Wald F</b>: the analogue allowing heteroskedastic or cluster errors (shown with robust or cluster standard errors). The chi-square version tests underidentification.</li>": [
-                "<li><b>Kleibergen-Paap rk Wald F</b>：不均一分散やクラスター誤差を許す対応物です（頑健またはクラスター頑健な標準誤差のときに表示）。カイ2乗版は、不足識別を検定します。</li>"
-            ],
-            "<li><b>Effective F (Montiel Olea and Pflueger)</b>: a heteroskedasticity-robust F for one endogenous regressor whose critical values do not depend on the error structure. The simplified critical values (valid for 2SLS and LIML, 5% level, bias thresholds 5, 10, 20 and 30% of the benchmark) are shown; the sharper 2SLS- and LIML-specific values are not computed.</li></ul>": [
-                "<li><b>有効F（Montiel Olea and Pflueger）</b>：内生変数が1つのときの、不均一分散に頑健なFで、臨界値が誤差の構造に依存しません。簡略化した臨界値（2SLSとLIMLに成り立ち、5%水準、バイアスの閾値は基準の5、10、20、30%）を示します。2SLS用、LIML用のより精密な値は計算しません。</li></ul>"
-            ],
-            "<h4>Reduced form</h4><p>The outcome regressed on the excluded instruments and controls. If the reduced form is weak or zero, an IV estimate is not informative.</p>": [
-                "<h4>誘導形</h4><p>結果変数を、除外された操作変数と統制変数に回帰したものです。誘導形が弱いか0なら、IV推定値は役に立ちません。</p>"
-            ],
-            "<h4>Limits</h4><p>Stock-Yogo critical values and weak-instrument-robust confidence sets (Anderson-Rubin, CLR) are not part of this analysis.</p>": [
-                "<h4>限界</h4><p>Stock-Yogoの臨界値と、弱操作変数に頑健な信頼集合（Anderson-Rubin、CLR）は、この分析には含まれません。</p>"
-            ],
-            "<h3>Weak-Instrument-Robust Inference: method notes</h3>": [
-                "<h3>弱操作変数に頑健な推測：手法の注記</h3>"
-            ],
-            "<h4>What it does</h4><p>With weak instruments the usual 2SLS t test and interval are unreliable. The tests here keep their size whatever the instrument strength. The confidence set is every coefficient value that the test does not reject.</p>": [
-                "<h4>何をするか</h4><p>操作変数が弱いと、通常の2SLSのt検定と区間は信頼できません。ここでの検定は、操作変数の強さによらず、有意水準を保ちます。信頼集合は、検定が棄却しない係数の値すべてです。</p>"
-            ],
-            "<h4>Tests</h4><ul>": [
-                "<h4>検定</h4><ul>"
-            ],
-            "<li><b>Anderson-Rubin (AR)</b>: tests that the instruments are uncorrelated with y - b x. Valid under weak identification and robust to which instruments are weak, but loses power when there are many instruments.</li>": [
-                "<li><b>Anderson-Rubin（AR）</b>：操作変数が y − b x と無相関かを検定します。弱い識別のもとでも妥当で、どの操作変数が弱いかにも頑健ですが、操作変数が多いと検出力が下がります。</li>"
-            ],
-            "<li><b>Kleibergen (K)</b>: a score test with one degree of freedom; more powerful than AR with many instruments but can lose power at some coefficient values, producing odd sets.</li>": [
-                "<li><b>Kleibergen（K）</b>：自由度1のスコア検定です。操作変数が多いときはARより検出力が高いですが、係数の値によっては検出力を失い、奇妙な集合になることがあります。</li>"
-            ],
-            "<li><b>Conditional likelihood ratio (CLR)</b>: combines AR and K; its p-value is computed conditional on the rank statistic. It is the usual recommendation with heteroskedastic or clustered errors as well, using the same conditional p-value function as an approximation.</li></ul>": [
-                "<li><b>条件付き尤度比（CLR）</b>：ARとKを組み合わせたもので、p値はランク統計量を条件として計算します。不均一分散やクラスター誤差でも、同じ条件付きp値の関数を近似として使うのが、通常の推奨です。</li></ul>"
-            ],
-            "<li><b>Hypothesised coefficient</b>: the value tested in the first table.</li>": [
-                "<li><b>仮説の係数</b>：最初の表で検定する値。</li>"
-            ],
-            "<li><b>Standard errors</b>: classical, robust or cluster-robust moment covariances (the small-sample option affects only the 2SLS Wald interval).</li>": [
-                "<li><b>標準誤差</b>：古典的、頑健、クラスター頑健のモーメントの共分散（小標本のオプションは、2SLSのWald区間にだけ影響します）。</li>"
-            ],
-            "<li><b>Grid half-width</b>: the sets are found by evaluating the tests on a grid around the 2SLS estimate; widen the grid if a bound is shown as Inf.</li></ul>": [
-                "<li><b>格子の半幅</b>：集合は、2SLS推定値のまわりの格子上で検定を評価して求めます。端点がInfと表示されたら、格子を広げてください。</li></ul>"
-            ],
-            "<h4>Limits</h4><p>One endogenous regressor only. The sets can be wide, disjoint or unbounded; that is information about weak identification, not an error. tF adjustments are not included.</p>": [
-                "<h4>限界</h4><p>内生変数は1つだけです。集合は、広く、離れ離れで、上限・下限がないことがありますが、それは弱い識別についての情報であり、誤りではありません。tFの調整は含まれません。</p>"
-            ],
-            "<h3>Compare IV Estimators: method notes</h3>": [
-                "<h3>操作変数推定量の比較：手法の注記</h3>"
-            ],
-            "<h4>What it does</h4><p>Estimates the same equation with OLS, 2SLS, LIML, Fuller (modified LIML) and optionally two-step GMM, with the chosen standard errors, and reports the endogenous coefficients and intervals in a table and a forest plot.</p>": [
-                "<h4>何をするか</h4><p>同じ式を、OLS、2SLS、LIML、Fuller（修正LIML）、任意で2段階GMMで、選んだ標準誤差を使って推定し、内生変数の係数と区間を、表とフォレストプロットで示します。</p>"
-            ],
-            "<h4>How to read it</h4><ul><li>OLS versus IV: a large gap suggests endogeneity (or invalid or weak instruments).</li>": [
-                "<h4>読み方</h4><ul><li>OLSとIV：大きな差があれば、内生性（または操作変数が妥当でない、弱い）を示唆します。</li>"
-            ],
-            "<li>2SLS versus LIML and Fuller: LIML and Fuller are less biased with many or weak instruments; a large gap warns that the instruments are weak.</li>": [
-                "<li>2SLSとLIML・Fuller：操作変数が多い、または弱いとき、LIMLとFullerはバイアスが小さくなります。大きな差は、操作変数が弱いという警告です。</li>"
-            ],
-            "<li>The last column gives the overidentification test of each IV estimator where it is defined (2SLS and two-step GMM).</li></ul>": [
-                "<li>最後の列には、各IV推定量の過剰識別の検定が、定義されている場合に示されます（2SLSと2段階GMM）。</li></ul>"
-            ],
-            "<h3>Binary Instrument and LATE: method notes</h3>": [
-                "<h3>2値の操作変数とLATE：手法の注記</h3>"
-            ],
-            "<h4>What it does</h4><p>With a binary treatment D and a binary instrument Z, the Wald ratio (reduced form / first stage), which equals the 2SLS estimate, is the average effect for compliers if the instrument is as good as randomly assigned, affects the outcome only through the treatment, and never pushes anyone out of treatment (monotonicity).</p>": [
-                "<h4>何をするか</h4><p>2値の処置Dと2値の操作変数Zがあるとき、Wald比（誘導形 / 第1段階）は2SLS推定値に等しく、操作変数がランダムに割り当てられたも同然で、処置を通してしか結果変数に影響せず、誰も処置から押し出さない（単調性）なら、コンプライヤーに対する平均効果です。</p>"
-            ],
-            "<h4>Groups</h4><ul><li><b>Always-takers</b> are treated whatever the instrument; their share is the treatment rate when the instrument is off.</li>": [
-                "<h4>グループ</h4><ul><li><b>オールウェイズテイカー</b>は、操作変数によらず処置を受ける人で、その割合は、操作変数がオフのときの処置率です。</li>"
-            ],
-            "<li><b>Never-takers</b> are untreated whatever the instrument; their share is the untreated rate when the instrument is on.</li>": [
-                "<li><b>ネバーテイカー</b>は、操作変数によらず処置を受けない人で、その割合は、操作変数がオンのときの未処置率です。</li>"
-            ],
-            "<li><b>Compliers</b> are treated only when the instrument is on; their share is the first-stage effect.</li></ul>": [
-                "<li><b>コンプライヤー</b>は、操作変数がオンのときだけ処置を受ける人で、その割合は第1段階の効果です。</li></ul>"
-            ],
-            "<h4>Covariate means</h4><p>Always- and never-taker means are observed directly; complier means follow from the overall mean (Abadie 2003). They show whom the LATE speaks for. Controls change the reduced form, first stage and LATE, but not the shares and means.</p>": [
-                "<h4>共変量の平均</h4><p>オールウェイズテイカーとネバーテイカーの平均は直接観測され、コンプライヤーの平均は全体の平均から導かれます（Abadie 2003）。LATEが誰について語っているかが分かります。統制変数は、誘導形、第1段階、LATEを変えますが、割合と平均は変えません。</p>"
-            ],
-            "<h4>Limits</h4><p>Monotonicity and the exclusion restriction cannot be tested here. A negative estimated share points to a violation.</p>": [
-                "<h4>限界</h4><p>単調性と除外制約は、ここでは検定できません。推定した割合が負なら、違反を示します。</p>"
-            ],
-            "<h3>Plausibly Exogenous Instruments: method notes</h3>": [
-                "<h3>ほぼ外生とみなせる操作変数：手法の注記</h3>"
-            ],
-            "<h4>What it does</h4><p>The exclusion restriction says the instruments affect the outcome only through the endogenous regressors. If each instrument instead has a direct effect g, the 2SLS coefficient shifts by a known amount per unit of g. Following Conley, Hansen and Rossi (2012) this shows how conclusions change when g is allowed to be non-zero.</p>": [
-                "<h4>何をするか</h4><p>除外制約は、操作変数が内生変数を通してしか結果変数に影響しない、というものです。各操作変数に直接効果gがあるとすると、2SLS係数は、gの1単位あたり決まった量だけずれます。Conley, Hansen and Rossi (2012)に従い、gが0でないことを許したときに、結論がどう変わるかを示します。</p>"
-            ],
-            "<h4>Results</h4><ul><li><b>Tipping delta</b>: the smallest bound on the direct effects (every instrument between -delta and delta) for which the union of confidence intervals contains zero. Judge it against the size of a direct effect you think plausible.</li>": [
-                "<h4>結果</h4><ul><li><b>転換点のdelta</b>：信頼区間の和集合が0を含むような、直接効果の範囲（どの操作変数も−deltaからdeltaの間）の、最小の上限。あなたが妥当と考える直接効果の大きさと比べて判断してください。</li>"
-            ],
-            "<li><b>Union of confidence intervals</b>: the union over all direct effects in the box of the confidence intervals, computed at the corners of the box with the chosen standard errors (as the Stata command plausexog does); it widens roughly linearly with delta.</li>": [
-                "<li><b>信頼区間の和集合</b>：範囲内のすべての直接効果にわたる信頼区間の和集合を、選んだ標準誤差で、範囲の頂点で計算します（Stataのplausexogコマンドと同じ）。deltaとともに、おおよそ線形に広がります。</li>"
-            ],
-            "<li><b>Local-to-zero approximation</b>: direct effects are treated as normal with a given mean and standard deviation; the estimate is shifted by the implied bias and the variance is enlarged. It gives a narrower interval than the union when the prior is informative.</li></ul>": [
-                "<li><b>ゼロ近傍の近似</b>：直接効果を、与えた平均と標準偏差の正規分布に従うものとして扱い、推定値をそれに対応するバイアスだけずらし、分散を大きくします。事前分布に情報があるときは、和集合より狭い区間になります。</li></ul>"
-            ],
-            "<h4>Limits</h4><p>Normal critical values are used. All excluded instruments share the same bound; one endogenous regressor is the usual case but several are reported separately.</p>": [
-                "<h4>限界</h4><p>正規分布の臨界値を使います。除外されたすべての操作変数が同じ上限を共有します。内生変数が1つの場合が通常ですが、複数あるときは別々に報告します。</p>"
-            ],
-            "<h3>Overidentification and Endogeneity: method notes</h3>": [
-                "<h3>過剰識別と内生性：手法の注記</h3>"
-            ],
-            "<h4>What it does</h4><ul>": [
-                "<h4>何をするか</h4><ul>"
-            ],
-            "<li><b>Sargan / Hansen J</b>: with more instruments than endogenous regressors, tests that all instruments are valid. Sargan under classical errors, Hansen J (robust to heteroskedasticity or clusters) otherwise.</li>": [
-                "<li><b>Sargan / Hansen J</b>：操作変数が内生変数より多いとき、すべての操作変数が妥当かを検定します。古典的な誤差ではSargan、それ以外（不均一分散やクラスターに頑健）ではHansen Jです。</li>"
-            ],
-            "<li><b>C test (difference in Hansen)</b>: tests the instruments listed under Instruments to test (they are used as instruments as well) while assuming the others are valid. It needs enough remaining instruments to identify the model.</li>": [
-                "<li><b>C検定（Hansenの差）</b>：「検定する操作変数」に入れた操作変数（それらも操作変数として使われます）を、ほかの操作変数が妥当だと仮定して検定します。モデルを識別するのに、残りの操作変数が足りている必要があります。</li>"
-            ],
-            "<li><b>Endogeneity test</b>: compares the model that treats the chosen regressors as endogenous with one that treats them as exogenous. Rejection says OLS and IV differ systematically. It is the heteroskedasticity-robust version of the Durbin-Wu-Hausman test.</li>": [
-                "<li><b>内生性の検定</b>：選んだ変数を内生として扱うモデルと、外生として扱うモデルを比べます。棄却は、OLSとIVが系統的に異なることを意味します。Durbin-Wu-Hausman検定の、不均一分散に頑健な版です。</li>"
-            ],
-            "<li><b>Drop each instrument in turn</b>: a C test per instrument, useful to spot a single suspect instrument.</li></ul>": [
-                "<li><b>操作変数を1つずつ外す</b>：操作変数ごとのC検定で、疑わしい操作変数が1つだけのときに見つけるのに役立ちます。</li></ul>"
-            ],
-            "<h4>How to read the results</h4><p>All tests are chi-square tests built as differences of Hansen J statistics and so are never negative. They need the remaining instruments to be valid; a rejection says something is wrong, not which instrument. A test that does not reject is weak evidence of validity, because these tests have low power when the instruments are weak.</p>": [
-                "<h4>結果の読み方</h4><p>すべての検定は、Hansen Jの統計量の差として作ったカイ2乗検定なので、負にはなりません。残りの操作変数が妥当であることが必要で、棄却は何かがおかしいことを示しますが、どの操作変数かは分かりません。棄却されなくても、妥当性の弱い証拠にしかなりません。操作変数が弱いと、これらの検定は検出力が低いからです。</p>"
-            ],
-            "<h3>Marginal Treatment Effects: method notes</h3>": [
-                "<h3>限界処置効果：手法の注記</h3>"
-            ],
-            "<h4>The model</h4><p>The treatment is taken when the propensity score P(Z, X) exceeds an unobserved resistance U uniformly distributed on (0, 1). The marginal treatment effect MTE(x, u) is the average effect for people with covariates x and resistance u. Under the instrument assumptions it is the derivative of the mean outcome with respect to the propensity score (local instrumental variables). Following the Stata command mtefe, the mean outcome is modelled as E[Y | X, P = p] = X b0 + p X (b1 - b0) + K(p), K(p) a polynomial in p from the power 2 to the power L + 1, so that MTE(x, u) = x (b1 - b0) + k(u) is a polynomial of degree L in u that is the same for all x (separability).</p>": [
-                "<h4>モデル</h4><p>傾向スコアP(Z, X)が、(0, 1)の一様分布に従う観測されない抵抗Uを超えると、処置を受けます。限界処置効果MTE(x, u)は、共変量x、抵抗uを持つ人々の平均効果です。操作変数の仮定のもとでは、平均結果変数を傾向スコアで微分したものです（局所操作変数法）。Stataのコマンドmtefeに従い、平均結果変数を E[Y | X, P = p] = X b0 + p X (b1 − b0) + K(p) とモデル化します。K(p)は、pの2乗からL + 1乗までの多項式で、MTE(x, u) = x (b1 − b0) + k(u) は、すべてのxで共通のuのL次多項式になります（分離可能性）。</p>"
-            ],
-            "<h4>Parameters</h4><ul><li><b>ATE</b>: the average of the MTE over u from 0.01 to 0.99 at the mean of the covariates. <b>ATT</b> and <b>ATUT</b>: averages with weights Pr(P &gt; u) / E[P] and Pr(P &le; u) / (1 - E[P]) at the mean of the covariates among the treated and the untreated (weights p and 1 - p).</li>": [
-                "<h4>パラメータ</h4><ul><li><b>ATE</b>：共変量の平均でのMTEを、uが0.01から0.99にわたって平均したもの。<b>ATT</b>と<b>ATUT</b>：処置を受けた人、受けなかった人での共変量の平均で、重みPr(P &gt; u) / E[P]とPr(P &le; u) / (1 − E[P])を使った平均です（重みはpと1 − p）。</li>"
-            ],
-            "<li><b>2SLS</b> is shown for comparison: it is a weighted average of the marginal effects, with weights that depend on the instruments, and generally differs from the ATE.</li></ul>": [
-                "<li><b>2SLS</b>は比較のために示します。操作変数に依存する重みでの限界効果の加重平均で、一般にATEとは異なります。</li></ul>"
-            ],
-            "<h4>Inference</h4><p>A bootstrap of units (or of clusters) repeats the first stage and the second stage; standard errors and normal intervals come from it. The tests are Wald tests with the bootstrap covariance matrix: essential heterogeneity (the coefficients of the polynomial K(p)) and observed heterogeneity (the covariates in b1 - b0). A flat MTE means that all parameters coincide with the 2SLS estimate.</p>": [
-                "<h4>推測</h4><p>個体（またはクラスター）のブートストラップで、第1段階と第2段階を繰り返し、標準誤差と正規近似の区間を求めます。検定は、ブートストラップの共分散行列を使ったWald検定で、本質的な異質性（多項式K(p)の係数）と、観測された異質性（b1 − b0の共変量）を調べます。MTEが平らなら、すべてのパラメータが2SLS推定値と一致します。</p>"
-            ],
-            "<h4>Limits</h4><p>The MTE is identified only over the range of the propensity score; outside the range the curve extrapolates the polynomial (dashed in the plot), and the ATE, ATT and ATUT rely on that extrapolation when the instruments are not strong enough to push the scores close to 0 and 1. Higher degrees are more flexible and less precise. Use strong, valid instruments with a continuous component; the method does not test their validity. Binary treatment only; no sampling weights. The point estimates are those of mtefe for the polynomial model (probit first stage by default); bootstrap standard errors differ from its robust ones, which ignore the first stage.</p>": [
-                "<h4>限界</h4><p>MTEは、傾向スコアの範囲でのみ識別されます。範囲の外では、曲線は多項式を外挿したもの（プロットの破線）で、操作変数がスコアを0や1の近くまで動かせるほど強くないと、ATE、ATT、ATUTはその外挿に頼ります。次数が高いほど柔軟ですが、精度は下がります。連続の成分を持つ、強く妥当な操作変数を使ってください。この方法は、妥当性を検定しません。2値の処置のみで、標本の重みは使えません。点推定値は、多項式モデル（既定は第1段階がプロビット）でのmtefeと同じで、ブートストラップ標準誤差は、第1段階を無視するmtefeの頑健標準誤差とは異なります。</p>"
-            ],
-            "<h3>Shift-Share (Bartik) IV: method notes</h3>": [
-                "<h3>シフトシェア（Bartik）操作変数：手法の注記</h3>"
-            ],
-            "<h4>What it does</h4><p>A shift-share instrument combines sector-level shocks g(k) with the exposure shares s(l,k) of each region l: z(l) = sum over k of s(l,k) g(k). The coefficient is estimated by two-stage least squares with z as the instrument for the endogenous regressor, with the controls (and the weights) in both stages. Identification comes either from the exogeneity of the shares (Goldsmith-Pinkham, Sorkin and Swift, 2020) or from the quasi-random assignment of the shocks (Borusyak, Hull and Jaravel, 2022).</p>": [
-                "<h4>何をするか</h4><p>シフトシェア操作変数は、部門レベルのショックg(k)と、各地域lの曝露シェアs(l,k)を組み合わせます：z(l) = kにわたる s(l,k) g(k) の和。係数は、zを内生変数の操作変数とし、統制変数（と重み）を両方の段階に入れた2段階最小二乗法で推定します。識別は、シェアの外生性（Goldsmith-Pinkham, Sorkin and Swift, 2020）か、ショックの準ランダムな割り当て（Borusyak, Hull and Jaravel, 2022）のどちらかから得られます。</p>"
-            ],
-            "<h4>Standard errors</h4><ul>": [
-                "<h4>標準誤差</h4><ul>"
-            ],
-            "<li><b>Homoskedastic, robust, region cluster</b>: treat regions (or clusters of regions) as independent. Regions that load on the same sectors share the same shocks, so their errors are correlated and these standard errors are typically too small.</li>": [
-                "<li><b>均一分散、頑健、地域のクラスター</b>：地域（または地域のクラスター）を独立とみなします。同じ部門に曝露した地域は同じショックを共有するので、誤差が相関し、これらの標準誤差は通常、小さすぎます。</li>"
-            ],
-            "<li><b>AKM</b> (Adao, Kolesar and Morales, 2019): the variance is built from sums over sectors of the share-weighted residuals, so it allows the errors of regions with similar exposure to be correlated. Use it for inference. If you give a <b>sector cluster</b> (for example a broader industry group), the sums are taken over the groups, which also allows the shock errors of related sectors to be correlated.</li>": [
-                "<li><b>AKM</b>（Adao, Kolesar and Morales, 2019）：シェアで重みづけした残差の、部門にわたる和から分散を作るので、曝露が似た地域の誤差が相関することを許します。推測にはこれを使います。<b>部門のクラスター</b>（例：より広い産業グループ）を指定すると、和はグループにわたってとられ、関連する部門のショックの誤差が相関することも許します。</li>"
-            ],
-            "<li><b>AKM0</b>: the confidence set that imposes the null value of the coefficient in the variance; it has better coverage when the instrument is weak and can be unbounded.</li></ul>": [
-                "<li><b>AKM0</b>：分散に係数の帰無値を課した信頼集合です。操作変数が弱いときに被覆率が高くなりますが、上限・下限がないこともあります。</li></ul>"
-            ],
-            "<li><b>Control for the sum of the shares</b>: when shares do not add up to one (or to the same number) the instrument also moves with the total exposure; Borusyak et al. recommend controlling for it.</li>": [
-                "<li><b>シェアの合計を統制する</b>：シェアの合計が1（または同じ数）にならないと、操作変数は総曝露量にも連動します。Borusyak et al.は、それを統制することを勧めています。</li>"
-            ],
-            "<li><b>Value of the coefficient under the null</b>: the p-values test this value (default 0); AKM0 imposes it.</li>": [
-                "<li><b>帰無仮説での係数の値</b>：p値はこの値（既定は0）を検定します。AKM0はこれを課します。</li>"
-            ],
-            "<li><b>First stage and reduced form</b>: the regressions of the endogenous regressor and of the outcome on the instrument, with robust and AKM standard errors; F (AKM) is the squared t statistic of the first stage with the AKM s.e.</li></ul>": [
-                "<li><b>第1段階と誘導形</b>：内生変数と結果変数を操作変数に回帰したもので、頑健標準誤差とAKM標準誤差を併記します。F（AKM）は、第1段階のt統計量（AKM標準誤差を使用）の2乗です。</li></ul>"
-            ],
-            "<li>Compare the AKM s.e. with the robust s.e.: a much larger AKM s.e. means the shift-share structure matters.</li>": [
-                "<li>AKM標準誤差と頑健標準誤差を比べてください。AKM標準誤差がずっと大きければ、シフトシェアの構造が効いています。</li>"
-            ],
-            "<li>The <b>effective number of sectors</b> is the inverse Herfindahl index of the sector exposure weights. Few effective sectors (say below 20) means the asymptotic approximations may be poor.</li></ul>": [
-                "<li><b>部門の有効な数</b>は、部門の曝露の重みの、逆ハーフィンダール指数です。有効な部門が少ない（20未満など）と、漸近近似がよくないことがあります。</li></ul>"
-            ],
-            "<h4>Limits</h4><p>One endogenous regressor and one shift-share instrument. Sector-level shocks must be exogenous (or the shares must be); the module does not test this. Results equal the R package ShiftShareSE and the Stata command ivreg_ss.</p>": [
-                "<h4>限界</h4><p>内生変数1つとシフトシェア操作変数1つのみです。部門レベルのショックが外生（またはシェアが外生）である必要があり、モジュールはこれを検定しません。結果は、RパッケージShiftShareSEとStataのコマンドivreg_ssと一致します。</p>"
-            ],
-            "Dataset": [
-                "データセット"
-            ],
-            "Field": [
-                "項目"
-            ],
-            "Set to": [
-                "設定値"
-            ],
-            "Binary treatment": [
-                "2値の処置"
-            ],
-            "Binary instrument": [
-                "2値の操作変数"
-            ],
-            "Covariates to compare": [
-                "比べる共変量"
-            ],
-            "Instruments to test": [
-                "検定する操作変数"
-            ],
-            "Instruments": [
-                "操作変数"
-            ],
-            "Covariates": [
-                "共変量"
-            ],
-            "Degree of the polynomial": [
-                "多項式の次数"
-            ],
-            "First stage": [
-                "第1段階"
-            ],
-            "Exposure share": [
-                "曝露シェア"
-            ],
-            "Shock": [
-                "ショック"
-            ],
-            "Controls": [
-                "統制変数"
-            ],
-            "Region cluster": [
-                "地域のクラスター"
-            ],
-            "Sector cluster": [
-                "部門のクラスター"
-            ],
-            "<p><i>Open the sample data from File &gt; Open &gt; Data Library &gt; Instrumental Variables Family; the library lists each data set by the bold name below.</i></p>": [
-                "<p><i>サンプルデータは、ファイル ＞ 開く ＞ データライブラリ ＞ Instrumental Variables Family から開きます。ライブラリでは、各データセットが下の太字の名前で並んでいます。</i></p>"
+            "yes": [
+                "はい"
+            ],
+            "no": [
+                "いいえ"
             ]
         }
     }

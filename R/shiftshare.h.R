@@ -19,9 +19,7 @@ shiftshareOptions <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
             sumShares = FALSE,
             h0 = 0,
             level = 95,
-            showStages = TRUE,
-            showHelp = FALSE,
-            showGuide = FALSE, ...) {
+            showStages = TRUE, ...) {
 
             super$initialize(
                 package="ivfamily",
@@ -119,14 +117,6 @@ shiftshareOptions <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
                 "showStages",
                 showStages,
                 default=TRUE)
-            private$..showHelp <- jmvcore::OptionBool$new(
-                "showHelp",
-                showHelp,
-                default=FALSE)
-            private$..showGuide <- jmvcore::OptionBool$new(
-                "showGuide",
-                showGuide,
-                default=FALSE)
 
             self$.addOption(private$..outcome)
             self$.addOption(private$..endog)
@@ -142,8 +132,6 @@ shiftshareOptions <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
             self$.addOption(private$..h0)
             self$.addOption(private$..level)
             self$.addOption(private$..showStages)
-            self$.addOption(private$..showHelp)
-            self$.addOption(private$..showGuide)
         }),
     active = list(
         outcome = function() private$..outcome$value,
@@ -159,9 +147,7 @@ shiftshareOptions <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
         sumShares = function() private$..sumShares$value,
         h0 = function() private$..h0$value,
         level = function() private$..level$value,
-        showStages = function() private$..showStages$value,
-        showHelp = function() private$..showHelp$value,
-        showGuide = function() private$..showGuide$value),
+        showStages = function() private$..showStages$value),
     private = list(
         ..outcome = NA,
         ..endog = NA,
@@ -176,17 +162,13 @@ shiftshareOptions <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
         ..sumShares = NA,
         ..h0 = NA,
         ..level = NA,
-        ..showStages = NA,
-        ..showHelp = NA,
-        ..showGuide = NA)
+        ..showStages = NA)
 )
 
 shiftshareResults <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
     "shiftshareResults",
     inherit = jmvcore::Group,
     active = list(
-        guide = function() private$.items[["guide"]],
-        helpText = function() private$.items[["helpText"]],
         notes = function() private$.items[["notes"]],
         info = function() private$.items[["info"]],
         iv = function() private$.items[["iv"]],
@@ -204,23 +186,13 @@ shiftshareResults <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
                     "shiftsharese"))
             self$add(jmvcore::Html$new(
                 options=options,
-                name="guide",
-                title="Data and setup guide",
-                visible="(showGuide)"))
-            self$add(jmvcore::Html$new(
-                options=options,
-                name="helpText",
-                title="Method notes",
-                visible="(showHelp)"))
-            self$add(jmvcore::Html$new(
-                options=options,
                 name="notes",
                 title="Notes",
                 visible=TRUE))
             self$add(jmvcore::Table$new(
                 options=options,
                 name="info",
-                title="Sample and instrument",
+                title="Sample and Instrument",
                 rows=0,
                 clearWith=list(
                     "outcome",
@@ -244,7 +216,7 @@ shiftshareResults <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
             self$add(jmvcore::Table$new(
                 options=options,
                 name="iv",
-                title="IV estimate with exposure-robust inference",
+                title="IV Estimate with exposure-robust Inference",
                 rows=0,
                 clearWith=list(
                     "outcome",
@@ -280,16 +252,16 @@ shiftshareResults <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
                         `format`="zto,pvalue"),
                     list(
                         `name`="lo", 
-                        `title`="CI lower", 
+                        `title`="Lower", 
                         `type`="number"),
                     list(
                         `name`="hi", 
-                        `title`="CI upper", 
+                        `title`="Upper", 
                         `type`="number"))))
             self$add(jmvcore::Table$new(
                 options=options,
                 name="stages",
-                title="First stage and reduced form (shift-share instrument)",
+                title="First Stage and Reduced Form (shift-share instrument)",
                 rows=0,
                 visible="(showStages)",
                 clearWith=list(
@@ -374,12 +346,8 @@ shiftshareBase <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
 #' @param h0 .
 #' @param level .
 #' @param showStages .
-#' @param showHelp .
-#' @param showGuide .
 #' @return A results object containing:
 #' \tabular{llllll}{
-#'   \code{results$guide} \tab \tab \tab \tab \tab a html \cr
-#'   \code{results$helpText} \tab \tab \tab \tab \tab a html \cr
 #'   \code{results$notes} \tab \tab \tab \tab \tab a html \cr
 #'   \code{results$info} \tab \tab \tab \tab \tab a table \cr
 #'   \code{results$iv} \tab \tab \tab \tab \tab a table \cr
@@ -408,9 +376,7 @@ shiftshare <- function(
     sumShares = FALSE,
     h0 = 0,
     level = 95,
-    showStages = TRUE,
-    showHelp = FALSE,
-    showGuide = FALSE) {
+    showStages = TRUE) {
 
     if ( ! requireNamespace("jmvcore", quietly=TRUE))
         stop("shiftshare requires jmvcore to be installed (restart may be required)")
@@ -454,9 +420,7 @@ shiftshare <- function(
         sumShares = sumShares,
         h0 = h0,
         level = level,
-        showStages = showStages,
-        showHelp = showHelp,
-        showGuide = showGuide)
+        showStages = showStages)
 
     analysis <- shiftshareClass$new(
         options = options,

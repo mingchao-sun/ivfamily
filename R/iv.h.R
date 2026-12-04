@@ -21,9 +21,7 @@ ivOptions <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
             level = 95,
             showOls = TRUE,
             showFirst = TRUE,
-            showControls = TRUE,
-            showHelp = FALSE,
-            showGuide = FALSE, ...) {
+            showControls = TRUE, ...) {
 
             super$initialize(
                 package="ivfamily",
@@ -127,14 +125,6 @@ ivOptions <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
                 "showControls",
                 showControls,
                 default=TRUE)
-            private$..showHelp <- jmvcore::OptionBool$new(
-                "showHelp",
-                showHelp,
-                default=FALSE)
-            private$..showGuide <- jmvcore::OptionBool$new(
-                "showGuide",
-                showGuide,
-                default=FALSE)
 
             self$.addOption(private$..outcome)
             self$.addOption(private$..endog)
@@ -152,8 +142,6 @@ ivOptions <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
             self$.addOption(private$..showOls)
             self$.addOption(private$..showFirst)
             self$.addOption(private$..showControls)
-            self$.addOption(private$..showHelp)
-            self$.addOption(private$..showGuide)
         }),
     active = list(
         outcome = function() private$..outcome$value,
@@ -171,9 +159,7 @@ ivOptions <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
         level = function() private$..level$value,
         showOls = function() private$..showOls$value,
         showFirst = function() private$..showFirst$value,
-        showControls = function() private$..showControls$value,
-        showHelp = function() private$..showHelp$value,
-        showGuide = function() private$..showGuide$value),
+        showControls = function() private$..showControls$value),
     private = list(
         ..outcome = NA,
         ..endog = NA,
@@ -190,17 +176,13 @@ ivOptions <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
         ..level = NA,
         ..showOls = NA,
         ..showFirst = NA,
-        ..showControls = NA,
-        ..showHelp = NA,
-        ..showGuide = NA)
+        ..showControls = NA)
 )
 
 ivResults <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
     "ivResults",
     inherit = jmvcore::Group,
     active = list(
-        guide = function() private$.items[["guide"]],
-        helpText = function() private$.items[["helpText"]],
         notes = function() private$.items[["notes"]],
         coef = function() private$.items[["coef"]],
         ols = function() private$.items[["ols"]],
@@ -216,23 +198,13 @@ ivResults <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
                 title="IV Regression")
             self$add(jmvcore::Html$new(
                 options=options,
-                name="guide",
-                title="Data and setup guide",
-                visible="(showGuide)"))
-            self$add(jmvcore::Html$new(
-                options=options,
-                name="helpText",
-                title="Method notes",
-                visible="(showHelp)"))
-            self$add(jmvcore::Html$new(
-                options=options,
                 name="notes",
                 title="Notes",
                 visible=TRUE))
             self$add(jmvcore::Table$new(
                 options=options,
                 name="coef",
-                title="Second-stage estimates",
+                title="Second-stage Estimates",
                 visible=TRUE,
                 refs=list(
                     "stockwatson2019",
@@ -280,16 +252,16 @@ ivResults <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
                         `format`="zto,pvalue"),
                     list(
                         `name`="lo", 
-                        `title`="CI lower", 
+                        `title`="Lower", 
                         `type`="number"),
                     list(
                         `name`="hi", 
-                        `title`="CI upper", 
+                        `title`="Upper", 
                         `type`="number"))))
             self$add(jmvcore::Table$new(
                 options=options,
                 name="ols",
-                title="OLS compared with IV",
+                title="OLS Compared with IV",
                 visible="(showOls)",
                 clearWith=list(
                     "outcome",
@@ -303,7 +275,9 @@ ivResults <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
                     "alpha",
                     "kvalue",
                     "vce",
-                    "small"),
+                    "small",
+                    "level",
+                    "showOls"),
                 columns=list(
                     list(
                         `name`="term", 
@@ -332,7 +306,7 @@ ivResults <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
             self$add(jmvcore::Table$new(
                 options=options,
                 name="firstF",
-                title="First stage, excluded instruments",
+                title="First Stage, Excluded Instruments",
                 visible=TRUE,
                 clearWith=list(
                     "outcome",
@@ -373,7 +347,7 @@ ivResults <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
             self$add(jmvcore::Table$new(
                 options=options,
                 name="first",
-                title="First-stage coefficients of the excluded instruments",
+                title="First-stage Coefficients of the Excluded Instruments",
                 visible="(showFirst)",
                 clearWith=list(
                     "outcome",
@@ -384,7 +358,8 @@ ivResults <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
                     "cluster",
                     "weights",
                     "vce",
-                    "small"),
+                    "small",
+                    "showFirst"),
                 columns=list(
                     list(
                         `name`="term", 
@@ -405,7 +380,7 @@ ivResults <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
             self$add(jmvcore::Table$new(
                 options=options,
                 name="summary",
-                title="Model summary",
+                title="Model Summary",
                 visible=TRUE,
                 clearWith=list(
                     "outcome",
@@ -438,7 +413,7 @@ ivBase <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
             super$initialize(
                 package = "ivfamily",
                 name = "iv",
-                version = c(0,1,0),
+                version = c(1,0,0),
                 options = options,
                 results = ivResults$new(options=options),
                 data = data,
@@ -471,12 +446,8 @@ ivBase <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
 #' @param showOls .
 #' @param showFirst .
 #' @param showControls .
-#' @param showHelp .
-#' @param showGuide .
 #' @return A results object containing:
 #' \tabular{llllll}{
-#'   \code{results$guide} \tab \tab \tab \tab \tab a html \cr
-#'   \code{results$helpText} \tab \tab \tab \tab \tab a html \cr
 #'   \code{results$notes} \tab \tab \tab \tab \tab a html \cr
 #'   \code{results$coef} \tab \tab \tab \tab \tab a table \cr
 #'   \code{results$ols} \tab \tab \tab \tab \tab a table \cr
@@ -509,9 +480,7 @@ iv <- function(
     level = 95,
     showOls = TRUE,
     showFirst = TRUE,
-    showControls = TRUE,
-    showHelp = FALSE,
-    showGuide = FALSE) {
+    showControls = TRUE) {
 
     if ( ! requireNamespace("jmvcore", quietly=TRUE))
         stop("iv requires jmvcore to be installed (restart may be required)")
@@ -551,9 +520,7 @@ iv <- function(
         level = level,
         showOls = showOls,
         showFirst = showFirst,
-        showControls = showControls,
-        showHelp = showHelp,
-        showGuide = showGuide)
+        showControls = showControls)
 
     analysis <- ivClass$new(
         options = options,

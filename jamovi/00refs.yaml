@@ -6,6 +6,7 @@ refs:
         year: 2019
         title: 'Introduction to Econometrics (4th ed.)'
         publisher: Pearson
+        url: 'https://www.worldcat.org/isbn/9780134461991'
 
     angristpischke2009:
         type: 'book'
@@ -13,6 +14,7 @@ refs:
         year: 2009
         title: 'Mostly Harmless Econometrics'
         publisher: Princeton University Press
+        url: 'https://www.worldcat.org/isbn/9780691120355'
 
     baum2007:
         type: 'article'
@@ -20,6 +22,7 @@ refs:
         year: 2007
         title: 'Enhanced routines for instrumental variables/generalized method of moments estimation and testing'
         publisher: 'The Stata Journal, 7(4), 465-506'
+        url: 'https://doi.org/10.1177/1536867X0700700402'
 
     fuller1977:
         type: 'article'
@@ -27,6 +30,7 @@ refs:
         year: 1977
         title: 'Some properties of a modification of the limited information estimator'
         publisher: 'Econometrica, 45(4), 939-953'
+        url: 'https://doi.org/10.2307/1912683'
 
     hansen1982:
         type: 'article'
@@ -34,6 +38,7 @@ refs:
         year: 1982
         title: 'Large sample properties of generalized method of moments estimators'
         publisher: 'Econometrica, 50(4), 1029-1054'
+        url: 'https://doi.org/10.2307/1912775'
 
     akm2019:
         type: 'article'
@@ -41,6 +46,7 @@ refs:
         year: 2019
         title: 'Shift-share designs: theory and inference'
         publisher: 'Quarterly Journal of Economics, 134(4), 1949-2010'
+        url: 'https://doi.org/10.1093/qje/qjz025'
 
     bhj2022:
         type: 'article'
@@ -48,6 +54,7 @@ refs:
         year: 2022
         title: 'Quasi-experimental shift-share research designs'
         publisher: 'Review of Economic Studies, 89(1), 181-213'
+        url: 'https://doi.org/10.1093/restud/rdab030'
 
     gpss2020:
         type: 'article'
@@ -55,6 +62,7 @@ refs:
         year: 2020
         title: 'Bartik instruments: what, when, why, and how'
         publisher: 'American Economic Review, 110(8), 2586-2624'
+        url: 'https://doi.org/10.1257/aer.20181047'
 
     shiftsharese:
         type: 'software'
@@ -62,6 +70,7 @@ refs:
         year: 2021
         title: 'ShiftShareSE: Inference in shift-share regressions'
         publisher: 'R package'
+        url: 'https://cran.r-project.org/package=ShiftShareSE'
 
     heckmanvytlacil2005:
         type: 'article'
@@ -69,6 +78,7 @@ refs:
         year: 2005
         title: 'Structural equations, treatment effects, and econometric policy evaluation'
         publisher: 'Econometrica, 73(3), 669-738'
+        url: 'https://doi.org/10.1111/j.1468-0262.2005.00594.x'
 
     andresen2018:
         type: 'article'
@@ -76,5 +86,6 @@ refs:
         year: 2018
         title: 'Exploring marginal treatment effects: flexible estimation using Stata'
         publisher: 'The Stata Journal, 18(1), 118-158'
+        url: 'https://doi.org/10.1177/1536867X1801800108'
 
 ...

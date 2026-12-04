@@ -5,14 +5,26 @@ ivplausClass <- R6::R6Class(
     inherit = ivplausBase,
     private = list(
 
+        .init = function() {
+            iv_tr_set(self)
+            opts <- self$options
+            if (!iv_ready(opts)) { iv_prompt(self, xl("<p>Select an outcome, at least one endogenous regressor and at least as many excluded instruments.</p>")); return() }
+            iv_prompt(self, NULL)
+            for (e in opts$endog) iv_add(self$results$tip, e, list(term = e))
+            if (opts$ltzSd > 0) {
+                for (e in opts$endog) iv_add(self$results$ltz, e, list(term = e))
+                iv_ci_titles(self$results$ltz, opts$level)
+            }
+        },
+
         .run = function() {
             iv_tr_set(self)
             opts <- self$options
-            iv_show_text(self$results, opts, "ivplaus")
             if (!iv_ready(opts)) {
-                self$results$notes$setContent(xl("<p>Select an outcome, at least one endogenous regressor and at least as many excluded instruments.</p>"))
+                iv_prompt(self, xl("<p>Select an outcome, at least one endogenous regressor and at least as many excluded instruments.</p>"))
                 return()
             }
+            iv_prompt(self, NULL)
             st <- iv_setup(opts, self$data)
             pp <- st$pp; res <- st$res
             lev <- opts$level
@@ -22,7 +34,7 @@ ivplausClass <- R6::R6Class(
             A <- iv_plaus_A(res)
 
             tt <- self$results$tip
-            for (j in seq_along(tip)) tt$addRow(rowKey = j, values = list(term = res$endog[j], estimate = res$beta[[idx[j]]], tip = tip[j]))
+            for (j in seq_along(tip)) iv_set(tt, res$endog[j], list(term = res$endog[j], estimate = res$beta[[idx[j]]], tip = tip[j]))
             tt$setNote("t", paste0(xl("All excluded instruments are allowed a direct effect on the outcome between -delta and delta (in outcome units per unit of the instrument). At the tipping delta the union of confidence intervals just reaches zero; a zero tipping value means the ordinary interval already contains zero. A direct effect of this size, relative to what you consider plausible, tells you how fragile the result is.")))
 
             deltas <- list()
@@ -33,13 +45,14 @@ ivplausClass <- R6::R6Class(
                 deltas[[j]] <- dj
             }
             ut <- self$results$uci
+            iv_ci_titles(ut, opts$level)
             k <- 0
             for (j in seq_along(tip)) {
                 for (dl in deltas[[j]]) {
                     private$.checkpoint()
                     u <- iv_guard(iv_plaus_uci_exact(pp, res, -dl, dl, lev))[j, ]
                     k <- k + 1
-                    ut$addRow(rowKey = k, values = list(term = res$endog[j], delta = dl, lo = u$lo, hi = u$hi, zero = if (u$lo <= 0 && u$hi >= 0) "yes" else "no"))
+                    iv_set(ut, k, list(term = res$endog[j], delta = dl, lo = u$lo, hi = u$hi, zero = if (u$lo <= 0 && u$hi >= 0) xl("yes") else xl("no")))
                 }
             }
             ut$setNote("u", xl("Conley, Hansen and Rossi (2012): the union, over all direct effects in the box, of the confidence intervals of the 2SLS coefficient; 2SLS and its standard errors are recomputed at every corner of the box. delta = 0 is the conventional interval (normal critical values)."))
@@ -47,7 +60,7 @@ ivplausClass <- R6::R6Class(
             if (opts$ltzSd > 0) {
                 lt <- iv_guard(iv_plaus_ltz(res, opts$ltzMean, opts$ltzSd^2, lev))
                 tb <- self$results$ltz
-                for (j in seq_len(nrow(lt))) tb$addRow(rowKey = j, values = as.list(lt[j, c("term", "estimate", "se", "lo", "hi")]))
+                for (j in seq_len(nrow(lt))) iv_set(tb, lt$term[j], as.list(lt[j, c("term", "estimate", "se", "lo", "hi")]))
                 tb$setNote("l", xl("Direct effects are assumed to be normal with the given mean and standard deviation, the same for every instrument and independent; the estimate shifts by the implied bias and the variance grows."))
             }
 
@@ -61,7 +74,7 @@ ivplausClass <- R6::R6Class(
             if (pp$n_drop > 0) notes <- c(notes, sprintf(xl("%d observation(s) with missing values were dropped."), pp$n_drop))
             if (length(pp$instr) == length(pp$endog))
                 notes <- c(notes, xl("The model is exactly identified; the exclusion restriction cannot be tested, which is when this sensitivity analysis matters most."))
-            self$results$notes$setContent(if (length(notes)) paste0("<p>", paste(notes, collapse = " "), "</p>") else "<p></p>")
+            iv_notices(self, notes)
         },
 
         .plotPlaus = function(image, ggtheme, theme, ...) {

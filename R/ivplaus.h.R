@@ -19,9 +19,7 @@ ivplausOptions <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
             ltzMean = 0,
             ltzSd = 0,
             level = 95,
-            plot = TRUE,
-            showHelp = FALSE,
-            showGuide = FALSE, ...) {
+            plot = TRUE, ...) {
 
             super$initialize(
                 package="ivfamily",
@@ -111,14 +109,6 @@ ivplausOptions <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
                 "plot",
                 plot,
                 default=TRUE)
-            private$..showHelp <- jmvcore::OptionBool$new(
-                "showHelp",
-                showHelp,
-                default=FALSE)
-            private$..showGuide <- jmvcore::OptionBool$new(
-                "showGuide",
-                showGuide,
-                default=FALSE)
 
             self$.addOption(private$..outcome)
             self$.addOption(private$..endog)
@@ -134,8 +124,6 @@ ivplausOptions <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
             self$.addOption(private$..ltzSd)
             self$.addOption(private$..level)
             self$.addOption(private$..plot)
-            self$.addOption(private$..showHelp)
-            self$.addOption(private$..showGuide)
         }),
     active = list(
         outcome = function() private$..outcome$value,
@@ -151,9 +139,7 @@ ivplausOptions <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
         ltzMean = function() private$..ltzMean$value,
         ltzSd = function() private$..ltzSd$value,
         level = function() private$..level$value,
-        plot = function() private$..plot$value,
-        showHelp = function() private$..showHelp$value,
-        showGuide = function() private$..showGuide$value),
+        plot = function() private$..plot$value),
     private = list(
         ..outcome = NA,
         ..endog = NA,
@@ -168,17 +154,13 @@ ivplausOptions <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
         ..ltzMean = NA,
         ..ltzSd = NA,
         ..level = NA,
-        ..plot = NA,
-        ..showHelp = NA,
-        ..showGuide = NA)
+        ..plot = NA)
 )
 
 ivplausResults <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
     "ivplausResults",
     inherit = jmvcore::Group,
     active = list(
-        guide = function() private$.items[["guide"]],
-        helpText = function() private$.items[["helpText"]],
         notes = function() private$.items[["notes"]],
         tip = function() private$.items[["tip"]],
         uci = function() private$.items[["uci"]],
@@ -193,23 +175,13 @@ ivplausResults <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
                 title="Plausibly Exogenous Instruments")
             self$add(jmvcore::Html$new(
                 options=options,
-                name="guide",
-                title="Data and setup guide",
-                visible="(showGuide)"))
-            self$add(jmvcore::Html$new(
-                options=options,
-                name="helpText",
-                title="Method notes",
-                visible="(showHelp)"))
-            self$add(jmvcore::Html$new(
-                options=options,
                 name="notes",
                 title="Notes",
                 visible=TRUE))
             self$add(jmvcore::Table$new(
                 options=options,
                 name="tip",
-                title="Tipping point: smallest delta whose union interval contains zero",
+                title="Tipping Point: Smallest Delta Whose Union Interval Contains Zero",
                 visible=TRUE,
                 clearWith=list(
                     "outcome",
@@ -238,7 +210,7 @@ ivplausResults <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
             self$add(jmvcore::Table$new(
                 options=options,
                 name="uci",
-                title="Union of confidence intervals for direct effects in [-delta, delta]",
+                title="Union of Confidence Intervals for Direct Effects Within \u00B1Delta",
                 visible=TRUE,
                 clearWith=list(
                     "outcome",
@@ -276,8 +248,8 @@ ivplausResults <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
             self$add(jmvcore::Table$new(
                 options=options,
                 name="ltz",
-                title="Local-to-zero approximation",
-                visible="(ltzSd)",
+                title="Local-to-zero Approximation",
+                visible="(ltzSd > 0)",
                 clearWith=list(
                     "outcome",
                     "endog",
@@ -306,16 +278,16 @@ ivplausResults <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
                         `type`="number"),
                     list(
                         `name`="lo", 
-                        `title`="CI lower", 
+                        `title`="Lower", 
                         `type`="number"),
                     list(
                         `name`="hi", 
-                        `title`="CI upper", 
+                        `title`="Upper", 
                         `type`="number"))))
             self$add(jmvcore::Image$new(
                 options=options,
                 name="plausPlot",
-                title="Bounds of the union interval against delta",
+                title="Bounds of the Union Interval against Delta",
                 width=640,
                 height=400,
                 renderFun=".plotPlaus",
@@ -330,7 +302,11 @@ ivplausResults <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
                     "weights",
                     "vce",
                     "small",
-                    "level")))}))
+                    "level",
+                    "delta",
+                    "ltzMean",
+                    "ltzSd",
+                    "plot")))}))
 
 ivplausBase <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
     "ivplausBase",
@@ -340,7 +316,7 @@ ivplausBase <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
             super$initialize(
                 package = "ivfamily",
                 name = "ivplaus",
-                version = c(0,1,0),
+                version = c(1,0,0),
                 options = options,
                 results = ivplausResults$new(options=options),
                 data = data,
@@ -371,12 +347,8 @@ ivplausBase <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
 #' @param ltzSd .
 #' @param level .
 #' @param plot .
-#' @param showHelp .
-#' @param showGuide .
 #' @return A results object containing:
 #' \tabular{llllll}{
-#'   \code{results$guide} \tab \tab \tab \tab \tab a html \cr
-#'   \code{results$helpText} \tab \tab \tab \tab \tab a html \cr
 #'   \code{results$notes} \tab \tab \tab \tab \tab a html \cr
 #'   \code{results$tip} \tab \tab \tab \tab \tab a table \cr
 #'   \code{results$uci} \tab \tab \tab \tab \tab a table \cr
@@ -406,9 +378,7 @@ ivplaus <- function(
     ltzMean = 0,
     ltzSd = 0,
     level = 95,
-    plot = TRUE,
-    showHelp = FALSE,
-    showGuide = FALSE) {
+    plot = TRUE) {
 
     if ( ! requireNamespace("jmvcore", quietly=TRUE))
         stop("ivplaus requires jmvcore to be installed (restart may be required)")
@@ -446,9 +416,7 @@ ivplaus <- function(
         ltzMean = ltzMean,
         ltzSd = ltzSd,
         level = level,
-        plot = plot,
-        showHelp = showHelp,
-        showGuide = showGuide)
+        plot = plot)
 
     analysis <- ivplausClass$new(
         options = options,

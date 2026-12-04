@@ -15,9 +15,7 @@ ivfirstOptions <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
             weights = NULL,
             vce = "classical",
             small = TRUE,
-            showReduced = TRUE,
-            showHelp = FALSE,
-            showGuide = FALSE, ...) {
+            showReduced = TRUE, ...) {
 
             super$initialize(
                 package="ivfamily",
@@ -87,14 +85,6 @@ ivfirstOptions <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
                 "showReduced",
                 showReduced,
                 default=TRUE)
-            private$..showHelp <- jmvcore::OptionBool$new(
-                "showHelp",
-                showHelp,
-                default=FALSE)
-            private$..showGuide <- jmvcore::OptionBool$new(
-                "showGuide",
-                showGuide,
-                default=FALSE)
 
             self$.addOption(private$..outcome)
             self$.addOption(private$..endog)
@@ -106,8 +96,6 @@ ivfirstOptions <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
             self$.addOption(private$..vce)
             self$.addOption(private$..small)
             self$.addOption(private$..showReduced)
-            self$.addOption(private$..showHelp)
-            self$.addOption(private$..showGuide)
         }),
     active = list(
         outcome = function() private$..outcome$value,
@@ -119,9 +107,7 @@ ivfirstOptions <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
         weights = function() private$..weights$value,
         vce = function() private$..vce$value,
         small = function() private$..small$value,
-        showReduced = function() private$..showReduced$value,
-        showHelp = function() private$..showHelp$value,
-        showGuide = function() private$..showGuide$value),
+        showReduced = function() private$..showReduced$value),
     private = list(
         ..outcome = NA,
         ..endog = NA,
@@ -132,17 +118,13 @@ ivfirstOptions <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
         ..weights = NA,
         ..vce = NA,
         ..small = NA,
-        ..showReduced = NA,
-        ..showHelp = NA,
-        ..showGuide = NA)
+        ..showReduced = NA)
 )
 
 ivfirstResults <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
     "ivfirstResults",
     inherit = jmvcore::Group,
     active = list(
-        guide = function() private$.items[["guide"]],
-        helpText = function() private$.items[["helpText"]],
         notes = function() private$.items[["notes"]],
         joint = function() private$.items[["joint"]],
         each = function() private$.items[["each"]],
@@ -156,23 +138,13 @@ ivfirstResults <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
                 title="First Stage and Weak Instruments")
             self$add(jmvcore::Html$new(
                 options=options,
-                name="guide",
-                title="Data and setup guide",
-                visible="(showGuide)"))
-            self$add(jmvcore::Html$new(
-                options=options,
-                name="helpText",
-                title="Method notes",
-                visible="(showHelp)"))
-            self$add(jmvcore::Html$new(
-                options=options,
                 name="notes",
                 title="Notes",
                 visible=TRUE))
             self$add(jmvcore::Table$new(
                 options=options,
                 name="joint",
-                title="Joint statistics for all endogenous regressors",
+                title="Joint Statistics for All Endogenous Regressors",
                 visible=TRUE,
                 clearWith=list(
                     "outcome",
@@ -205,7 +177,7 @@ ivfirstResults <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
             self$add(jmvcore::Table$new(
                 options=options,
                 name="each",
-                title="First stage, one endogenous regressor at a time",
+                title="First Stage, One Endogenous Regressor at a Time",
                 visible=TRUE,
                 clearWith=list(
                     "outcome",
@@ -254,7 +226,7 @@ ivfirstResults <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
             self$add(jmvcore::Table$new(
                 options=options,
                 name="reduced",
-                title="Reduced form: outcome on the excluded instruments",
+                title="Reduced Form: Outcome on the Excluded Instruments",
                 visible="(showReduced)",
                 clearWith=list(
                     "outcome",
@@ -265,7 +237,8 @@ ivfirstResults <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
                     "cluster",
                     "weights",
                     "vce",
-                    "small"),
+                    "small",
+                    "showReduced"),
                 columns=list(
                     list(
                         `name`="term", 
@@ -293,7 +266,7 @@ ivfirstBase <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
             super$initialize(
                 package = "ivfamily",
                 name = "ivfirst",
-                version = c(0,1,0),
+                version = c(1,0,0),
                 options = options,
                 results = ivfirstResults$new(options=options),
                 data = data,
@@ -320,12 +293,8 @@ ivfirstBase <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
 #' @param vce .
 #' @param small .
 #' @param showReduced .
-#' @param showHelp .
-#' @param showGuide .
 #' @return A results object containing:
 #' \tabular{llllll}{
-#'   \code{results$guide} \tab \tab \tab \tab \tab a html \cr
-#'   \code{results$helpText} \tab \tab \tab \tab \tab a html \cr
 #'   \code{results$notes} \tab \tab \tab \tab \tab a html \cr
 #'   \code{results$joint} \tab \tab \tab \tab \tab a table \cr
 #'   \code{results$each} \tab \tab \tab \tab \tab a table \cr
@@ -350,9 +319,7 @@ ivfirst <- function(
     weights,
     vce = "classical",
     small = TRUE,
-    showReduced = TRUE,
-    showHelp = FALSE,
-    showGuide = FALSE) {
+    showReduced = TRUE) {
 
     if ( ! requireNamespace("jmvcore", quietly=TRUE))
         stop("ivfirst requires jmvcore to be installed (restart may be required)")
@@ -386,9 +353,7 @@ ivfirst <- function(
         weights = weights,
         vce = vce,
         small = small,
-        showReduced = showReduced,
-        showHelp = showHelp,
-        showGuide = showGuide)
+        showReduced = showReduced)
 
     analysis <- ivfirstClass$new(
         options = options,

@@ -1,4 +1,4 @@
-# Helpers shared by the IV analyses. Nothing here depends on jamovi except iv_guard() and iv_show_text().
+# Helpers shared by the IV analyses. Nothing here depends on jamovi except iv_guard().
 
 iv_fmt <- function(x, d = 3) formatC(x, format = "f", digits = d, drop0trailing = TRUE)
 
@@ -20,12 +20,6 @@ iv_vce_label <- function(res) {
     base <- switch(res$vce, classical = xl("Classical standard errors."), robust = xl("Heteroskedasticity-robust (HC1) standard errors."),
                    cluster = xl("Cluster-robust standard errors."), cluster2 = xl("Two-way cluster-robust standard errors."))
     if (isTRUE(res$small)) paste(base, xl("Small-sample corrections applied.")) else base
-}
-
-# Guide and method notes shown at the top of the analysis when ticked in the Output section.
-iv_show_text <- function(results, opts, key) {
-    if (isTRUE(opts$showGuide)) results$guide$setContent(iv_guide_html(key))
-    if (isTRUE(opts$showHelp)) results$helpText$setContent(iv_notes_html(key))
 }
 
 # Shared set-up of the diagnostic analyses: validates the selections, builds the sample and fits 2SLS with the chosen errors.
@@ -56,3 +50,48 @@ xl <- function(text) {
     f <- .iv_i18n$f
     if (is.null(f)) text else f(text)
 }
+
+# ---- results helpers -----------------------------------------------------------------------------------------------------------------
+# The "notes" Html item holds only the start-up prompt ("Select ... to begin"); it is hidden once the analysis can run.
+iv_prompt <- function(self, text = NULL) {
+    nt <- self$results$notes
+    if (is.null(text)) nt$setVisible(FALSE) else { nt$setContent(text); nt$setVisible(TRUE) }
+}
+
+# Messages about the state of the results (dropped rows, choices made for the user, warnings) are jmvcore Notices at the top of
+# the results. `notes` is a character vector; an element named "warning" is shown as a warning, the others as information.
+iv_notices <- function(self, notes) {
+    if (length(notes) == 0) return(invisible(NULL))
+    for (i in rev(seq_along(notes))) {
+        ty <- if (identical(names(notes)[i], "warning")) jmvcore::NoticeType$WARNING else jmvcore::NoticeType$INFO
+        self$results$insert(1, jmvcore::Notice$new(self$options, name = paste0(".note", i), type = ty, content = notes[[i]]))
+    }
+    invisible(NULL)
+}
+
+# Fill a row that was declared in .init(); a row that was not declared is added. Missing (NA/NaN) cells stay empty.
+iv_set <- function(tbl, key, values) {
+    v <- nonan(values); key <- iv_key(key)
+    ok <- tryCatch({ tbl$setRow(rowKey = key, values = v); TRUE }, error = function(e) FALSE)
+    if (!ok) tbl$addRow(rowKey = key, values = v)
+    invisible(NULL)
+}
+
+# Super-title "95% Confidence Interval" over the two interval columns of a table.
+iv_ci_titles <- function(tbl, level, lo = "lo", hi = "hi") {
+    st <- sprintf(xl("%s%% Confidence Interval"), iv_fmt(level, 1))
+    for (cn in c(lo, hi)) tbl$getColumn(cn)$setSuperTitle(st)
+    invisible(NULL)
+}
+
+# Names of the coefficients of the exogenous controls (factors become dummies), with the constant unless fixed effects are absorbed.
+iv_control_names <- function(data, controls, absorb = NULL) {
+    nm <- character(0)
+    if (length(controls)) nm <- tryCatch(colnames(iv_design(data, controls)), error = function(e) controls)
+    if (length(absorb) == 0) nm <- c(nm, "(Intercept)")
+    nm
+}
+
+# Row keys are compared with identical(), so 1 and 1L differ: numeric keys are always integers.
+iv_key <- function(key) if (is.numeric(key)) as.integer(key) else key
+iv_add <- function(tbl, key, values = list()) { tbl$addRow(rowKey = iv_key(key), values = values); invisible(NULL) }

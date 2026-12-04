@@ -14,9 +14,7 @@ ivlateOptions <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
             cluster = NULL,
             vce = "robust",
             small = TRUE,
-            level = 95,
-            showHelp = FALSE,
-            showGuide = FALSE, ...) {
+            level = 95, ...) {
 
             super$initialize(
                 package="ivfamily",
@@ -82,14 +80,6 @@ ivlateOptions <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
                 default=95,
                 min=50,
                 max=99.9)
-            private$..showHelp <- jmvcore::OptionBool$new(
-                "showHelp",
-                showHelp,
-                default=FALSE)
-            private$..showGuide <- jmvcore::OptionBool$new(
-                "showGuide",
-                showGuide,
-                default=FALSE)
 
             self$.addOption(private$..outcome)
             self$.addOption(private$..treatment)
@@ -100,8 +90,6 @@ ivlateOptions <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
             self$.addOption(private$..vce)
             self$.addOption(private$..small)
             self$.addOption(private$..level)
-            self$.addOption(private$..showHelp)
-            self$.addOption(private$..showGuide)
         }),
     active = list(
         outcome = function() private$..outcome$value,
@@ -112,9 +100,7 @@ ivlateOptions <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
         cluster = function() private$..cluster$value,
         vce = function() private$..vce$value,
         small = function() private$..small$value,
-        level = function() private$..level$value,
-        showHelp = function() private$..showHelp$value,
-        showGuide = function() private$..showGuide$value),
+        level = function() private$..level$value),
     private = list(
         ..outcome = NA,
         ..treatment = NA,
@@ -124,17 +110,13 @@ ivlateOptions <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
         ..cluster = NA,
         ..vce = NA,
         ..small = NA,
-        ..level = NA,
-        ..showHelp = NA,
-        ..showGuide = NA)
+        ..level = NA)
 )
 
 ivlateResults <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
     "ivlateResults",
     inherit = jmvcore::Group,
     active = list(
-        guide = function() private$.items[["guide"]],
-        helpText = function() private$.items[["helpText"]],
         notes = function() private$.items[["notes"]],
         effects = function() private$.items[["effects"]],
         shares = function() private$.items[["shares"]],
@@ -148,23 +130,13 @@ ivlateResults <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
                 title="Binary Instrument and LATE")
             self$add(jmvcore::Html$new(
                 options=options,
-                name="guide",
-                title="Data and setup guide",
-                visible="(showGuide)"))
-            self$add(jmvcore::Html$new(
-                options=options,
-                name="helpText",
-                title="Method notes",
-                visible="(showHelp)"))
-            self$add(jmvcore::Html$new(
-                options=options,
                 name="notes",
                 title="Notes",
                 visible=TRUE))
             self$add(jmvcore::Table$new(
                 options=options,
                 name="effects",
-                title="Reduced form, first stage and LATE",
+                title="Reduced Form, First Stage and LATE",
                 visible=TRUE,
                 clearWith=list(
                     "outcome",
@@ -195,23 +167,25 @@ ivlateResults <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
                         `format`="zto,pvalue"),
                     list(
                         `name`="lo", 
-                        `title`="CI lower", 
+                        `title`="Lower", 
                         `type`="number"),
                     list(
                         `name`="hi", 
-                        `title`="CI upper", 
+                        `title`="Upper", 
                         `type`="number"))))
             self$add(jmvcore::Table$new(
                 options=options,
                 name="shares",
-                title="Compliance groups",
+                title="Compliance Groups",
                 visible=TRUE,
                 clearWith=list(
                     "outcome",
                     "treatment",
                     "instrument",
                     "controls",
-                    "cluster"),
+                    "cluster",
+                    "vce",
+                    "small"),
                 columns=list(
                     list(
                         `name`="group", 
@@ -229,7 +203,7 @@ ivlateResults <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
             self$add(jmvcore::Table$new(
                 options=options,
                 name="profile",
-                title="Covariate means by compliance group",
+                title="Covariate Means by Compliance Group",
                 visible="(profile)",
                 clearWith=list(
                     "outcome",
@@ -272,7 +246,7 @@ ivlateBase <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
             super$initialize(
                 package = "ivfamily",
                 name = "ivlate",
-                version = c(0,1,0),
+                version = c(1,0,0),
                 options = options,
                 results = ivlateResults$new(options=options),
                 data = data,
@@ -298,12 +272,8 @@ ivlateBase <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
 #' @param vce .
 #' @param small .
 #' @param level .
-#' @param showHelp .
-#' @param showGuide .
 #' @return A results object containing:
 #' \tabular{llllll}{
-#'   \code{results$guide} \tab \tab \tab \tab \tab a html \cr
-#'   \code{results$helpText} \tab \tab \tab \tab \tab a html \cr
 #'   \code{results$notes} \tab \tab \tab \tab \tab a html \cr
 #'   \code{results$effects} \tab \tab \tab \tab \tab a table \cr
 #'   \code{results$shares} \tab \tab \tab \tab \tab a table \cr
@@ -327,9 +297,7 @@ ivlate <- function(
     cluster,
     vce = "robust",
     small = TRUE,
-    level = 95,
-    showHelp = FALSE,
-    showGuide = FALSE) {
+    level = 95) {
 
     if ( ! requireNamespace("jmvcore", quietly=TRUE))
         stop("ivlate requires jmvcore to be installed (restart may be required)")
@@ -360,9 +328,7 @@ ivlate <- function(
         cluster = cluster,
         vce = vce,
         small = small,
-        level = level,
-        showHelp = showHelp,
-        showGuide = showGuide)
+        level = level)
 
     analysis <- ivlateClass$new(
         options = options,

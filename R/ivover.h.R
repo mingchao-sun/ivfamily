@@ -17,9 +17,7 @@ ivoverOptions <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
             small = TRUE,
             suspects = NULL,
             endogTest = NULL,
-            showEach = TRUE,
-            showHelp = FALSE,
-            showGuide = FALSE, ...) {
+            showEach = TRUE, ...) {
 
             super$initialize(
                 package="ivfamily",
@@ -99,14 +97,6 @@ ivoverOptions <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
                 "showEach",
                 showEach,
                 default=TRUE)
-            private$..showHelp <- jmvcore::OptionBool$new(
-                "showHelp",
-                showHelp,
-                default=FALSE)
-            private$..showGuide <- jmvcore::OptionBool$new(
-                "showGuide",
-                showGuide,
-                default=FALSE)
 
             self$.addOption(private$..outcome)
             self$.addOption(private$..endog)
@@ -120,8 +110,6 @@ ivoverOptions <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
             self$.addOption(private$..suspects)
             self$.addOption(private$..endogTest)
             self$.addOption(private$..showEach)
-            self$.addOption(private$..showHelp)
-            self$.addOption(private$..showGuide)
         }),
     active = list(
         outcome = function() private$..outcome$value,
@@ -135,9 +123,7 @@ ivoverOptions <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
         small = function() private$..small$value,
         suspects = function() private$..suspects$value,
         endogTest = function() private$..endogTest$value,
-        showEach = function() private$..showEach$value,
-        showHelp = function() private$..showHelp$value,
-        showGuide = function() private$..showGuide$value),
+        showEach = function() private$..showEach$value),
     private = list(
         ..outcome = NA,
         ..endog = NA,
@@ -150,17 +136,13 @@ ivoverOptions <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
         ..small = NA,
         ..suspects = NA,
         ..endogTest = NA,
-        ..showEach = NA,
-        ..showHelp = NA,
-        ..showGuide = NA)
+        ..showEach = NA)
 )
 
 ivoverResults <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
     "ivoverResults",
     inherit = jmvcore::Group,
     active = list(
-        guide = function() private$.items[["guide"]],
-        helpText = function() private$.items[["helpText"]],
         notes = function() private$.items[["notes"]],
         overid = function() private$.items[["overid"]],
         ctest = function() private$.items[["ctest"]],
@@ -175,23 +157,13 @@ ivoverResults <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
                 title="Overidentification and Endogeneity")
             self$add(jmvcore::Html$new(
                 options=options,
-                name="guide",
-                title="Data and setup guide",
-                visible="(showGuide)"))
-            self$add(jmvcore::Html$new(
-                options=options,
-                name="helpText",
-                title="Method notes",
-                visible="(showHelp)"))
-            self$add(jmvcore::Html$new(
-                options=options,
                 name="notes",
                 title="Notes",
                 visible=TRUE))
             self$add(jmvcore::Table$new(
                 options=options,
                 name="overid",
-                title="Overidentification test (Sargan / Hansen J)",
+                title="Overidentification Test (Sargan / Hansen J)",
                 visible=TRUE,
                 clearWith=list(
                     "outcome",
@@ -202,7 +174,9 @@ ivoverResults <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
                     "cluster",
                     "weights",
                     "vce",
-                    "small"),
+                    "small",
+                    "suspects",
+                    "endogTest"),
                 columns=list(
                     list(
                         `name`="stat", 
@@ -224,7 +198,7 @@ ivoverResults <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
             self$add(jmvcore::Table$new(
                 options=options,
                 name="ctest",
-                title="Orthogonality of the selected instruments (C test)",
+                title="Orthogonality of the Selected Instruments (C test)",
                 visible=TRUE,
                 clearWith=list(
                     "outcome",
@@ -236,7 +210,9 @@ ivoverResults <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
                     "weights",
                     "vce",
                     "small",
-                    "suspects"),
+                    "suspects",
+                    "endogTest",
+                    "showEach"),
                 columns=list(
                     list(
                         `name`="label", 
@@ -258,7 +234,7 @@ ivoverResults <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
             self$add(jmvcore::Table$new(
                 options=options,
                 name="endog",
-                title="Endogeneity test (C test)",
+                title="Endogeneity Test (C test)",
                 visible=TRUE,
                 clearWith=list(
                     "outcome",
@@ -270,7 +246,8 @@ ivoverResults <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
                     "weights",
                     "vce",
                     "small",
-                    "endogTest"),
+                    "endogTest",
+                    "suspects"),
                 columns=list(
                     list(
                         `name`="label", 
@@ -292,7 +269,7 @@ ivoverResults <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
             self$add(jmvcore::Table$new(
                 options=options,
                 name="each",
-                title="C test dropping each excluded instrument in turn",
+                title="C Test Dropping Each Excluded Instrument in Turn",
                 visible="(showEach)",
                 clearWith=list(
                     "outcome",
@@ -303,7 +280,10 @@ ivoverResults <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
                     "cluster",
                     "weights",
                     "vce",
-                    "small"),
+                    "small",
+                    "suspects",
+                    "endogTest",
+                    "showEach"),
                 columns=list(
                     list(
                         `name`="label", 
@@ -331,7 +311,7 @@ ivoverBase <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
             super$initialize(
                 package = "ivfamily",
                 name = "ivover",
-                version = c(0,1,0),
+                version = c(1,0,0),
                 options = options,
                 results = ivoverResults$new(options=options),
                 data = data,
@@ -360,12 +340,8 @@ ivoverBase <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
 #' @param suspects .
 #' @param endogTest .
 #' @param showEach .
-#' @param showHelp .
-#' @param showGuide .
 #' @return A results object containing:
 #' \tabular{llllll}{
-#'   \code{results$guide} \tab \tab \tab \tab \tab a html \cr
-#'   \code{results$helpText} \tab \tab \tab \tab \tab a html \cr
 #'   \code{results$notes} \tab \tab \tab \tab \tab a html \cr
 #'   \code{results$overid} \tab \tab \tab \tab \tab a table \cr
 #'   \code{results$ctest} \tab \tab \tab \tab \tab a table \cr
@@ -393,9 +369,7 @@ ivover <- function(
     small = TRUE,
     suspects,
     endogTest,
-    showEach = TRUE,
-    showHelp = FALSE,
-    showGuide = FALSE) {
+    showEach = TRUE) {
 
     if ( ! requireNamespace("jmvcore", quietly=TRUE))
         stop("ivover requires jmvcore to be installed (restart may be required)")
@@ -435,9 +409,7 @@ ivover <- function(
         small = small,
         suspects = suspects,
         endogTest = endogTest,
-        showEach = showEach,
-        showHelp = showHelp,
-        showGuide = showGuide)
+        showEach = showEach)
 
     analysis <- ivoverClass$new(
         options = options,
