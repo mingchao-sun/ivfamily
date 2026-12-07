@@ -129,6 +129,8 @@ analyses:
     menuSubgroup: Estimation
     menuTitle: Marginal Treatment Effects
     menuSubtitle: 'Heckman and Vytlacil: effects by resistance to treatment, ATE, ATT, ATUT'
+menuIcons:
+  IV: icons/ivfamily.svg
 usesNative: true
 minApp: 1.0.8
 
